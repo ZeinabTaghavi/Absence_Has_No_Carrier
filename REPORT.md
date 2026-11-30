@@ -1,15 +1,27 @@
-STATUS NOW — 2026-11-30 19:20 CET — day 1 of 4 (day-3 runs in progress)
-HEALTH: RED — G1, G2(a) and G2(b) failed on the full day-2 data; days 3–4 still run to test G3.
-FOUND SO FAR: Rewriting raises implicit-unknown κ (pooled 4–11% on raw cards → 20% at depth 1) and decision-probe collapse (1% → 59–66% at depth 4), but only writer 1 passes G1 in IT, the prior gap does not grow (gap(4) − gap(0) = 0.5 [−2.5, 3.7] without sheet copies), and LF raises κ. The writer's background sheet drives the collapse (depth 4: 21.7% with sheet, 6.0% without).
-RULES: kill test pass (+36) | G1 fail (IT 1/3) | G2a fail (+0.5) | G2b fail (LF −28%) | G3a pending | G3b pending
-RUNNING: selector reader-1 probes on GPUs 1, 2, 4; selector reader-2 probes on GPU 3
-WAITING FOR: selector probes and Q-ans, expected 21:00
-NEXT: selector analysis, prompt conditions, LoRA training (GPU 4), LoRA evaluation, size ladder
-LAST FINISHED: day-2 main runs at 18:10; real-data check at 19:05
+STATUS NOW — 2026-11-30 20:45 CET — day 1 of 4 (day-3 runs in progress)
+HEALTH: RED — G1, G2(a), G2(b) and G3(a) failed; G3(b) still runs (LoRA) for the outcome line.
+FOUND SO FAR: Rewriting raises implicit-unknown κ (pooled 4–11% on raw cards → 20% at depth 1) and decision-probe collapse (1% → 59–66% at depth 4), but only writer 1 passes G1 in IT, the prior gap does not grow without sheet copies, LF raises κ, and selecting summaries by reader-1 error does not lower reader-2 κ (−1.0 points vs random). The writer's background sheet drives the collapse.
+RULES: kill test pass (+36) | G1 fail (IT 1/3) | G2a fail (+0.5) | G2b fail (LF −28%) | G3a fail (−1.0) | G3b pending
+RUNNING: prompt conditions SI, COV (writers 1, 2) on GPUs 1–4
+WAITING FOR: prompt-condition probes, expected 21:30; then LoRA training starts on GPU 4 by itself
+NEXT: LoRA training and evaluation (G3b), size ladder, final tables
+LAST FINISHED: selector probes and Q-ans at 20:38; selector analysis at 20:44
 DEVIATIONS SO FAR: 6; newest: run days 3–4 despite STOP
 DOC WRITE: ok
 
 # Log (newest first)
+
+## 2026-11-30 20:45 CET — selection (G3a) fails
+- 400 selector records (200 per domain), writer 1, 16 candidates (8 P1 + 8 COV): 400 depth-1 items plus 200 depth-2 items (first 100 per domain). Variance check: 100% of items have candidates that reader 1 reads differently (≥ 15%), so selection is testable. Picks scored by reader 2 on the selected candidate (600 items).
+
+| selector | κ | φ | κ − Rand |
+|---|---|---|---|
+| E (reader-1 error) | 15.9 | 39.1 | −1.0 [−2.2, 0.4] |
+| J / J3 (judge) | 17.5 / 16.8 | 46.3 / 46.7 | +0.7 / −0.0 |
+| Q-ans | 20.8 | 35.2 | +3.9 [2.6, 5.3] |
+| Rand | 16.9 | 50.7 | 0 |
+
+- G3(a) fails: E is 1.0 points below Rand (rule ≥ 5). E beats Q-ans by 4.9 [3.8, 6.1] and J by 1.6 [0.5, 2.7]. E mainly picks summaries that keep recorded facts (φ −11.6 points), not ones that mark gaps. E picks are 6 tokens longer.
 
 ## 2026-11-30 19:20 CET — day 2 complete: G1, G2(a), G2(b) fail
 - 200 test records × 2 domains × 3 writers (Qwen 7B, Llama 8B, Gemma 9B), P1 and LF, depths 0, 1, 4, reader 1; reader 2 on writers 1, 2; decision probe; depth 7; controls. Note: all models differ in family except that reader 1 and writer 1 are the same model.

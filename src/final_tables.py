@@ -321,5 +321,55 @@ if __name__ == "__main__":
     section_D(S)
     if (S_all.prompt == "SI").any():
         section_E(S_all)
+    sel = section_F()
+    lora = section_G()
+    section_H()
+    section_I()
+    g1df, g1ok = g1(S, ["w1", "w2", "w3"])
+    a, aok = g2a(S)
+    b, bok = g2b(S)
+    rules = []
+    for r in g1df.to_dict("records"):
+        rules.append((f"G1 {r['domain']} {r['writer']}", f"{P(r['diff'])} [{P(r['lo'])}, {P(r['hi'])}] (n={r['n']})", "≥ 10, lo > 0", "pass" if r["ok"] else "fail"))
+    rules.append(("G1 (2 of 3 writers, both domains)", "", "", "PASS" if g1ok else "FAIL"))
+    x = a["nocopy"]
+    rules.append(("G2(a) gap(4), no sheet copy", f"{ci(x['gap4'])} ({x['n_attr']} attr.)", "≥ 8", "pass" if x["gap4"][0] >= .08 else "fail"))
+    rules.append(("G2(a) gap(4) − gap(0), no sheet copy", ci(x["dgap"]), "≥ 4, lo > 0", "pass" if x["dgap"][0] >= .04 and x["dgap"][1] > 0 else "fail"))
+    rules.append(("G2(a) (all pairs, reported)", f"gap(4) {ci(a['all']['gap4'])}; growth {ci(a['all']['dgap'])}", "", "pass" if a["pass_all"] else "fail"))
+    rules.append(("G2(b) explicit cut", f"{ci(b['explicit'])} (n={b['n_ex']})", "≥ 50, lo > 25", "pass" if b["explicit"][0] >= .5 and b["explicit"][1] > .25 else "fail"))
+    rules.append(("G2(b) implicit cut", f"{ci(b['implicit'])} (n={b['n_im']})", "< 20, hi < 35", "pass" if b["implicit"][0] < .2 and b["implicit"][2] < .35 else "fail"))
+    g2ok = aok and bok
+    rules.append(("G2 = G2(a) and G2(b)", "", "", "PASS" if g2ok else "FAIL"))
+    if sel:
+        g3a = sel["G3a_pass"]
+        rules.append(("G3(a) E vs Rand (κ difference)", ci(sel["E"]["kappa_vs_rand"]), "≤ −5, hi < 0", ""))
+        rules.append(("G3(a) E better than Q-ans", ci(sel["E_minus_Qans"]), "≥ 3, lo > 0", ""))
+        rules.append(("G3(a) E better than J", ci(sel["E_minus_J"]), "≥ 3, lo > 0", ""))
+        rules.append(("G3(a)", "variance share " + P(sel["variance_share"]), "≥ 15", "PASS" if g3a else "FAIL"))
+    else:
+        g3a = False
+        rules.append(("G3(a)", "not run", "", "FAIL"))
+    if lora:
+        g3b = lora["pass"]
+        for pr in ("status", "OW"):
+            rules.append((f"G3(b) {pr} reader: LoRA-E vs best base ({lora[pr]['best']})", ci(lora[pr]["relcut"]), "≥ 30% relative, lo > 0", ""))
+            rules.append((f"G3(b) {pr} reader: LoRA-Rand − LoRA-E", ci(lora[pr]["vsrand"]), "> 0, lo > 0", ""))
+        rules.append(("G3(b)", "", "", "PASS" if g3b else "FAIL"))
+    else:
+        g3b = False
+        rules.append(("G3(b)", "not run", "", "FAIL"))
+    section_J(rules)
+    if g1ok and g2ok and g3a and g3b:
+        line = "OUTCOME: GO with parts 1–3"
+    elif g1ok and g2ok and g3b and not g3a:
+        line = "OUTCOME: GO with parts 1 and 3"
+    elif g1ok and g2ok and g3a and not g3b:
+        line = "OUTCOME: GO with parts 1–2"
+    else:
+        failed = [n for n, ok in [("G1", g1ok), ("G2a", aok), ("G2b", bok), ("G3a", g3a), ("G3b", g3b)] if not ok]
+        line = "OUTCOME: STOP [" + ", ".join(failed) + "]"
+    if sel and abs(sel["J3"]["kappa"] - sel["E"]["kappa"]) <= 0.02:
+        line += " (a better-instructed judge also sees it)"
+    open(os.path.join(OUT, "outcome.txt"), "w").write(line + "\n")
     open(os.path.join(OUT, "tables.md"), "w").write("\n".join(md))
-    print("\n".join(md))
+    print("\n".join(md)); print(line)
