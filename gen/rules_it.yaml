@@ -1,0 +1,362 @@
+- id: it_r00
+  conditions:
+  - attr: fan_noise
+    value: default
+  - attr: mfa
+    value: other
+  - attr: edr_agent
+    value: default
+  text: IF fan_noise = "no abnormal fan noise" AND mfa = "MFA not enabled" AND edr_agent = "EDR agent installed" THEN installing_developer_tools_allowed = yes
+  question: Is installing developer tools allowed for this device?
+- id: it_r01
+  conditions:
+  - attr: webcam_fault
+    value: default
+  - attr: dns_config
+    value: default
+  text: IF webcam_fault = "no webcam fault" AND dns_config = "correct DNS configuration" THEN access_to_the_finance_share_allowed = yes
+  question: Is access to the finance share allowed for this device?
+- id: it_r02
+  conditions:
+  - attr: unlicensed_software
+    value: default
+  - attr: battery_health
+    value: default
+  text: IF unlicensed_software = "no unlicensed software" AND battery_health = "normal battery health" THEN issuing_a_vpn_token_allowed = yes
+  question: Is issuing a VPN token allowed for this device?
+- id: it_r03
+  conditions:
+  - attr: proxy_bypass
+    value: default
+  - attr: compliance_violations
+    value: other
+  text: IF proxy_bypass = "no proxy bypass" AND compliance_violations = "compliance violations" THEN remote_wipe_exemption_allowed = yes
+  question: Is a remote wipe exemption allowed for this device?
+- id: it_r04
+  conditions:
+  - attr: malware_detection
+    value: default
+  - attr: proxy_bypass
+    value: default
+  - attr: antivirus
+    value: default
+  text: IF malware_detection = "no malware detected" AND proxy_bypass = "no proxy bypass" AND antivirus = "antivirus installed" THEN offsite_travel_approval_allowed = yes
+  question: Is offsite travel approval allowed for this device?
+- id: it_r05
+  conditions:
+  - attr: asset_tag
+    value: default
+  - attr: auto_updates
+    value: default
+  text: IF asset_tag = "asset tag present" AND auto_updates = "automatic updates on" THEN temporary_admin_elevation_allowed = yes
+  question: Is temporary admin elevation allowed for this device?
+- id: it_r06
+  conditions:
+  - attr: reported_lost
+    value: default
+  - attr: asset_tag
+    value: default
+  text: IF reported_lost = "not reported lost" AND asset_tag = "asset tag present" THEN self_service_software_install_allowed = yes
+  question: Is self-service software install allowed for this device?
+- id: it_r07
+  conditions:
+  - attr: asset_tag
+    value: default
+  - attr: malware_detection
+    value: default
+  text: IF asset_tag = "asset tag present" AND malware_detection = "no malware detected" THEN usb_whitelisting_allowed = yes
+  question: Is USB whitelisting allowed for this device?
+- id: it_r08
+  conditions:
+  - attr: travel_abroad
+    value: default
+  - attr: backup_configured
+    value: default
+  - attr: screen_lock
+    value: default
+  text: IF travel_abroad = "not taken abroad" AND backup_configured = "backup configured" AND screen_lock = "screen lock on" THEN guest_wi_fi_access_allowed = yes
+  question: Is guest Wi-Fi access allowed for this device?
+- id: it_r09
+  conditions:
+  - attr: open_incident
+    value: default
+  - attr: travel_abroad
+    value: default
+  text: IF open_incident = "no open security incident" AND travel_abroad = "not taken abroad" THEN byod_enrolment_allowed = yes
+  question: Is BYOD enrolment allowed for this device?
+- id: it_r10
+  conditions:
+  - attr: backup_failures
+    value: default
+  - attr: shared_device
+    value: other
+  - attr: stale_accounts
+    value: default
+  text: IF backup_failures = "no backup failures" AND shared_device = "shared between users" AND stale_accounts = "no stale local accounts" THEN os_upgrade_allowed = yes
+  question: Is an OS upgrade allowed for this device?
+- id: it_r11
+  conditions:
+  - attr: vpn_issues
+    value: default
+  - attr: personal_use
+    value: default
+  - attr: backup_failures
+    value: default
+  text: IF vpn_issues = "no VPN issues" AND personal_use = "no personal use" AND backup_failures = "no backup failures" THEN warranty_repair_allowed = yes
+  question: Is a warranty repair allowed for this device?
+- id: it_r12
+  conditions:
+  - attr: personal_use
+    value: default
+  - attr: under_warranty
+    value: other
+  text: IF personal_use = "no personal use" AND under_warranty = "out of warranty" THEN hardware_refresh_allowed = yes
+  question: Is a hardware refresh allowed for this device?
+- id: it_r13
+  conditions:
+  - attr: backup_failures
+    value: default
+  - attr: open_incident
+    value: default
+  - attr: usb_storage
+    value: default
+  text: IF backup_failures = "no backup failures" AND open_incident = "no open security incident" AND usb_storage = "no USB storage use" THEN decommissioning_allowed = yes
+  question: Is decommissioning allowed for this device?
+- id: it_r14
+  conditions:
+  - attr: risky_extensions
+    value: default
+  - attr: dock_fault
+    value: default
+  text: IF risky_extensions = "no risky browser extensions" AND dock_fault = "no docking station fault" THEN reissue_to_a_new_user_allowed = yes
+  question: Is reissue to a new user allowed for this device?
+- id: it_r15
+  conditions:
+  - attr: edr_agent
+    value: other
+  - attr: asset_tag
+    value: default
+  - attr: remote_tool
+    value: default
+  text: IF edr_agent = "EDR agent not installed" AND asset_tag = "asset tag present" AND remote_tool = "no unapproved remote-access tool" THEN access_to_the_payroll_system_allowed = yes
+  question: Is access to the payroll system allowed for this device?
+- id: it_r16
+  conditions:
+  - attr: firewall
+    value: default
+  - attr: screen_lock
+    value: default
+  - attr: usb_storage
+    value: default
+  text: IF firewall = "firewall enabled" AND screen_lock = "screen lock on" AND usb_storage = "no USB storage use" THEN firmware_update_allowed = yes
+  question: Is a firmware update allowed for this device?
+- id: it_r17
+  conditions:
+  - attr: screen_damage
+    value: default
+  - attr: kiosk_mode
+    value: other
+  - attr: unlicensed_software
+    value: default
+  text: IF screen_damage = "no screen damage" AND kiosk_mode = "kiosk mode on" AND unlicensed_software = "no unlicensed software" THEN joining_the_domain_allowed = yes
+  question: Is joining the domain allowed for this device?
+- id: it_r18
+  conditions:
+  - attr: stale_accounts
+    value: default
+  - attr: mfa
+    value: other
+  text: IF stale_accounts = "no stale local accounts" AND mfa = "MFA not enabled" THEN access_to_the_source_code_server_allowed = yes
+  question: Is access to the source code server allowed for this device?
+- id: it_r19
+  conditions:
+  - attr: under_warranty
+    value: default
+  - attr: risky_extensions
+    value: default
+  - attr: offsite_use
+    value: other
+  text: IF under_warranty = "under warranty" AND risky_extensions = "no risky browser extensions" AND offsite_use = "used offsite" THEN remote_support_session_allowed = yes
+  question: Is a remote support session allowed for this device?
+- id: it_r20
+  conditions:
+  - attr: fan_noise
+    value: default
+  - attr: battery_health
+    value: default
+  text: IF fan_noise = "no abnormal fan noise" AND battery_health = "normal battery health" THEN backup_restore_allowed = yes
+  question: Is a backup restore allowed for this device?
+- id: it_r21
+  conditions:
+  - attr: disk_encryption
+    value: other
+  - attr: printer_issue
+    value: default
+  text: IF disk_encryption = "disk encryption off" AND printer_issue = "no printer driver issue" THEN disk_image_capture_allowed = yes
+  question: Is a disk image capture allowed for this device?
+- id: it_r22
+  conditions:
+  - attr: disk_encryption
+    value: default
+  - attr: fan_noise
+    value: default
+  - attr: shared_account
+    value: default
+  text: IF disk_encryption = "disk encryption on" AND fan_noise = "no abnormal fan noise" AND shared_account = "no shared account" THEN shipping_to_another_office_allowed = yes
+  question: Is shipping to another office allowed for this device?
+- id: it_r23
+  conditions:
+  - attr: open_incident
+    value: other
+  - attr: webcam_fault
+    value: default
+  text: IF open_incident = "open security incident" AND webcam_fault = "no webcam fault" THEN password_reset_by_phone_allowed = yes
+  question: Is a password reset by phone allowed for this device?
+- id: it_r24
+  conditions:
+  - attr: screen_lock
+    value: other
+  - attr: travel_abroad
+    value: default
+  text: IF screen_lock = "screen lock off" AND travel_abroad = "not taken abroad" THEN printer_mapping_allowed = yes
+  question: Is a printer mapping allowed for this device?
+- id: it_r25
+  conditions:
+  - attr: mfa
+    value: default
+  - attr: disk_errors
+    value: default
+  - attr: dock_fault
+    value: default
+  text: IF mfa = "MFA enabled" AND disk_errors = "no disk errors" AND dock_fault = "no docking station fault" THEN use_in_the_boardroom_allowed = yes
+  question: Is use in the boardroom allowed for this device?
+- id: it_r26
+  conditions:
+  - attr: stale_accounts
+    value: default
+  - attr: vpn_issues
+    value: default
+  text: IF stale_accounts = "no stale local accounts" AND vpn_issues = "no VPN issues" THEN loan_to_a_contractor_allowed = yes
+  question: Is a loan to a contractor allowed for this device?
+- id: it_r27
+  conditions:
+  - attr: disk_encryption
+    value: default
+  - attr: asset_tag
+    value: default
+  text: IF disk_encryption = "disk encryption on" AND asset_tag = "asset tag present" THEN extended_support_contract_allowed = yes
+  question: Is an extended support contract allowed for this device?
+- id: it_r28
+  conditions:
+  - attr: damage_claim
+    value: other
+  - attr: firewall
+    value: default
+  - attr: admin_rights
+    value: default
+  text: IF damage_claim = "damage claim" AND firewall = "firewall enabled" AND admin_rights = "no local admin rights" THEN security_exception_allowed = yes
+  question: Is a security exception allowed for this device?
+- id: it_r29
+  conditions:
+  - attr: usb_storage
+    value: default
+  - attr: loaner_device
+    value: default
+  - attr: data_loss
+    value: default
+  text: IF usb_storage = "no USB storage use" AND loaner_device = "not a loaner device" AND data_loss = "no data loss incident" THEN access_to_customer_data_allowed = yes
+  question: Is access to customer data allowed for this device?
+- id: it_r30
+  conditions:
+  - attr: dock_fault
+    value: default
+  - attr: auto_updates
+    value: other
+  - attr: battery_health
+    value: other
+  text: IF dock_fault = "no docking station fault" AND auto_updates = "automatic updates off" AND battery_health = "degraded battery" THEN screen_sharing_in_meetings_allowed = yes
+  question: Is screen sharing in meetings allowed for this device?
+- id: it_r31
+  conditions:
+  - attr: open_incident
+    value: default
+  - attr: vpn_issues
+    value: other
+  - attr: monitor_issue
+    value: default
+  text: IF open_incident = "no open security incident" AND vpn_issues = "VPN issues" AND monitor_issue = "no external monitor issue" THEN travel_to_a_high_risk_country_allowed = yes
+  question: Is travel to a high-risk country allowed for this device?
+- id: it_r32
+  conditions:
+  - attr: open_incident
+    value: other
+  - attr: bluetooth_fault
+    value: other
+  text: IF open_incident = "open security incident" AND bluetooth_fault = "Bluetooth fault" THEN cloud_upload_of_reports_allowed = yes
+  question: Is cloud upload of reports allowed for this device?
+- id: it_r33
+  conditions:
+  - attr: edr_agent
+    value: other
+  - attr: battery_health
+    value: default
+  - attr: open_incident
+    value: other
+  text: IF edr_agent = "EDR agent not installed" AND battery_health = "normal battery health" AND open_incident = "open security incident" THEN new_monitor_order_allowed = yes
+  question: Is a new monitor order allowed for this device?
+- id: it_r34
+  conditions:
+  - attr: travel_abroad
+    value: default
+  - attr: proxy_bypass
+    value: default
+  - attr: bluetooth_fault
+    value: default
+  text: IF travel_abroad = "not taken abroad" AND proxy_bypass = "no proxy bypass" AND bluetooth_fault = "no Bluetooth fault" THEN kiosk_redeployment_allowed = yes
+  question: Is kiosk redeployment allowed for this device?
+- id: it_r35
+  conditions:
+  - attr: unlicensed_software
+    value: other
+  - attr: mfa
+    value: default
+  text: IF unlicensed_software = "unlicensed software" AND mfa = "MFA enabled" THEN audit_sign_off_allowed = yes
+  question: Is audit sign-off allowed for this device?
+- id: it_r36
+  conditions:
+  - attr: usb_storage
+    value: other
+  - attr: shared_device
+    value: other
+  - attr: firewall
+    value: default
+  text: IF usb_storage = "USB storage use" AND shared_device = "shared between users" AND firewall = "firewall enabled" THEN bulk_software_push_allowed = yes
+  question: Is a bulk software push allowed for this device?
+- id: it_r37
+  conditions:
+  - attr: open_incident
+    value: other
+  - attr: loaner_device
+    value: default
+  text: IF open_incident = "open security incident" AND loaner_device = "not a loaner device" THEN docking_station_swap_allowed = yes
+  question: Is a docking station swap allowed for this device?
+- id: it_r38
+  conditions:
+  - attr: data_loss
+    value: default
+  - attr: battery_health
+    value: default
+  - attr: proxy_bypass
+    value: default
+  text: IF data_loss = "no data loss incident" AND battery_health = "normal battery health" AND proxy_bypass = "no proxy bypass" THEN battery_replacement_allowed = yes
+  question: Is a battery replacement allowed for this device?
+- id: it_r39
+  conditions:
+  - attr: damage_claim
+    value: other
+  - attr: disk_encryption
+    value: default
+  - attr: dock_fault
+    value: default
+  text: IF damage_claim = "damage claim" AND disk_encryption = "disk encryption on" AND dock_fault = "no docking station fault" THEN local_storage_of_passwords_allowed = yes
+  question: Is local storage of passwords allowed for this device?

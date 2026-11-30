@@ -23,6 +23,12 @@ def ensure_depth0(recs):
     have = load_texts()
     with open(TEXTS, "a") as f:
         for r in recs:
+            sid = f"{r['id']}|cards_shuf|d0"
+            if sid not in have:
+                cs = [c["text"] for c in r["cards"]]
+                random.Random(stable_seed(r["id"], "shuffle")).shuffle(cs)
+                f.write(json.dumps(dict(text_id=sid, record=r["id"], domain=r["domain"], writer="cards_shuf", prompt="none",
+                                        variant="", depth=0, cand=0, text="\n".join(cs), tokens=r["card_tokens"])) + "\n")
             tid = f"{r['id']}|cards|d0"
             if tid not in have:
                 f.write(json.dumps(dict(text_id=tid, record=r["id"], domain=r["domain"], writer="cards", prompt="none",
@@ -74,6 +80,8 @@ def probe_attrs(rec, attrs, mode):
 
 
 def tid_for(r, w, p, d, cand=0):
+    if w == "cards_shuf":
+        return f"{r['id']}|cards_shuf|d0"
     if d == 0:
         return f"{r['id']}|cards|d0"
     variant = ""
@@ -89,7 +97,7 @@ def cmd_status(a):
     dom = SETS[a.set][0]
     attrs = {x["name"]: x for x in load_attrs(dom)[0]}
     C = cfg()
-    reader_sheet = C["reader_sheet"] and not a.no_reader_sheet
+    reader_sheet = (C["reader_sheet"] or a.pvariant == "withsheet") and not a.no_reader_sheet
     items = []
     missing = 0
     for r in recs:
@@ -116,7 +124,7 @@ def cmd_status(a):
         ans, order = await status_probe(pool, a.reader, r["sheet"], texts[it["tid"]], A,
                                         (it["tid"], it["attr"], a.rname, a.pvariant),
                                         ow=a.pvariant.startswith("OW"), strict=not a.pvariant.startswith("nostrict"),
-                                        reader_sheet=reader_sheet)
+                                        reader_sheet=reader_sheet, para=a.pvariant == "para")
         n = it["attr"]
         vis = r["visibility"][n]
         return dict(id=it["id"], stage=a.stage, record=r["id"], domain=r["domain"], attribute=n,
@@ -160,6 +168,26 @@ def cmd_decision(a):
     asyncio.run(run_tasks(items, fn, out, desc=f"decision {a.stage} {a.rname} {a.texts}"))
 
 
+def cmd_extract(a):
+    """Extractive control: cards + 18 fillers, drop random lines until the text fits B; no LLM."""
+    recs = recs_for(a.set, a.nrec, a.arm)
+    have = load_texts()
+    with open(TEXTS, "a") as f:
+        for r in recs:
+            tid = text_id(r["id"], "extract", "P1", 4)
+            if tid in have:
+                continue
+            lines = [c["text"] for c in r["cards"]] + r["extra_fillers"][:18]
+            B = budget(r)[0]
+            rng = random.Random(stable_seed(r["id"], "extract"))
+            while ntok("\n".join(lines)) > B:
+                lines.pop(rng.randrange(len(lines)))
+            t = "\n".join(lines)
+            f.write(json.dumps(dict(text_id=tid, record=r["id"], domain=r["domain"], writer="extract", prompt="P1",
+                                    variant="", depth=4, cand=0, text=t, tokens=ntok(t))) + "\n")
+    print("extract done", len(recs))
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd")
@@ -182,4 +210,4 @@ if __name__ == "__main__":
     ap.add_argument("--attrs", default="probe")
     ap.add_argument("--pvariant", default="")
     a = ap.parse_args()
-    {"write": cmd_write, "status": cmd_status, "decision": cmd_decision}[a.cmd](a)
+    {"write": cmd_write, "status": cmd_status, "decision": cmd_decision, "extract": cmd_extract}[a.cmd](a)

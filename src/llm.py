@@ -108,7 +108,7 @@ async def run_tasks(items, fn, out_path, key="id", desc="", report_every=60, max
                 return
         for r in (res if isinstance(res, list) else [res]):
             f.write(json.dumps(r) + "\n")
-        f.flush()
+            f.flush()
         n[0] += 1
         if time.time() - last[0] > report_every:
             last[0] = time.time()

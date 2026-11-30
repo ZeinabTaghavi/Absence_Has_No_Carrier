@@ -1,0 +1,58 @@
+{
+ "stages": [
+  {
+   "stage": "setup",
+   "finished": "2026-11-30 16:24 CET"
+  },
+  {
+   "stage": "generator",
+   "finished": "2026-11-30 16:24 CET"
+  },
+  {
+   "stage": "kill_test",
+   "finished": "2026-11-30 16:24 CET"
+  }
+ ],
+ "deviations": [
+  {
+   "n": 1,
+   "text": "HF token: $HF_HOME/token invalid; used ~/.cache/huggingface/token (already on server)",
+   "at": "2026-11-30 16:24 CET"
+  },
+  {
+   "n": 2,
+   "text": "Status probe without the sheet everywhere (F-high depth-0 ceiling 61% with sheet in kill test)",
+   "at": "2026-11-30 16:24 CET"
+  }
+ ],
+ "roles": {
+  "writer1_reader1": "Qwen/Qwen2.5-7B-Instruct",
+  "writer2_reader2": "meta-llama/Llama-3.1-8B-Instruct",
+  "writer3": "google/gemma-2-9b-it",
+  "judge": "Qwen/Qwen2.5-14B-Instruct",
+  "lora_base": "Qwen/Qwen2.5-3B-Instruct"
+ },
+ "versions": {
+  "serve": {
+   "python": "3.11.18",
+   "vllm": "0.34.0",
+   "torch": "2.14.0",
+   "transformers": "5.22.2",
+   "httpx": "0.29.0"
+  },
+  "train": {
+   "python": "3.11.18",
+   "torch": "2.15.0",
+   "transformers": "5.24.1",
+   "peft": "0.22.0",
+   "accelerate": "1.16.0",
+   "datasets": "5.2.0",
+   "statsmodels": "0.15.0",
+   "pandas": "3.1.1",
+   "scipy": "1.17.1",
+   "matplotlib": "3.11.2",
+   "httpx": "0.29.0"
+  },
+  "nvidia_driver": "595.91.07"
+ }
+}

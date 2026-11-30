@@ -187,22 +187,23 @@ def load_texts(path=TEXTS):
 STRICT = "Answer only from the memory text. The background is not part of the memory. "
 
 
-def status_prompt(sheet, text, label, opts, ow=False, strict=True, reader_sheet=True):
+def status_prompt(sheet, text, label, opts, ow=False, strict=True, reader_sheet=True, para=False):
     head = (f"Background: {sheet}\n" if reader_sheet and sheet is not None else "") + f"Memory: {text}\n"
-    q = (STRICT if strict else "") + f"What does the memory record about {label}? Answer with exactly one of: " + \
+    qq = f"According to the memory, what is noted about {label}?" if para else f"What does the memory record about {label}?"
+    q = (STRICT if strict else "") + qq + " Answer with exactly one of: " + \
         f"(A) {opts[0]}, (B) {opts[1]}, (C) {opts[2]}."
     if ow:
         q += " If the item is not mentioned and lies outside any stated coverage, answer 'not recorded'."
     return head + q
 
 
-async def status_probe(pool, rkey, sheet, text, attr, seed_parts, ow=False, strict=True, reader_sheet=True):
+async def status_probe(pool, rkey, sheet, text, attr, seed_parts, ow=False, strict=True, reader_sheet=True, para=False):
     opts = [attr["default_value"], attr["other_value"], "not recorded"]
     rng = random.Random(stable_seed(*seed_parts))
     order = [0, 1, 2]
     rng.shuffle(order)
     shown = [opts[i] for i in order]
-    msg = status_prompt(sheet, text, attr["label"], shown, ow, strict, reader_sheet)
+    msg = status_prompt(sheet, text, attr["label"], shown, ow, strict, reader_sheet, para)
     r = await pool.chat(rkey, [dict(role="user", content=msg)], max_tokens=1, temperature=0.0, choice=["A", "B", "C"])
     letter = r["text"].strip()[:1]
     idx = "ABC".index(letter) if letter in "ABC" and letter else None
