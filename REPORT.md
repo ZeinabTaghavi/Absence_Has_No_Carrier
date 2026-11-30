@@ -1,15 +1,27 @@
-STATUS NOW — 2026-11-30 16:25 CET — day 1 of 4
-HEALTH: GREEN — kill test passed well ahead of plan; noise floor and m are running.
-FOUND SO FAR: Kill test (health, writer 1, P1, 100 records): with a sheet-free reader, implicit-unknown κ in F-high rises from 2.0% at depth 0 to 37.8% at depth 4 (+35.8 points, interval 26.2 to 44.2); decision-probe collapse rises from 0.2% to 21.9%. But F-low rises as much as F-high, and about half the summaries copy the cohort lines of the sheet.
-RULES: kill test pass (+36) | G1 pending | G2a pending | G2b pending | G3a pending | G3b pending
-RUNNING: noise floor (reader 1) on GPUs 1, 2; m probe for Llama on GPU 3 and Gemma on GPU 4
-WAITING FOR: noise floor and m, expected 16:45
-NEXT: build day-2 sets (re-read attribute files), health test runs writer 1 P1 and LF
-LAST FINISHED: kill test at 16:20
-DEVIATIONS SO FAR: 2; newest: reader without sheet everywhere
+STATUS NOW — 2026-11-30 16:50 CET — day 1 of 4 (day-2 runs started early)
+HEALTH: GREEN — well ahead of plan; day-2 main runs are in progress.
+FOUND SO FAR: Health preview, writer 1: rewriting raises implicit-unknown κ in F-high from 5.4% to 35.9% at depth 4 (+30.5 [25.8, 35.8]). But the stated base rate makes no difference (F-high − F-low gap ≈ 0 at depth 4), and the labelled field raises explicit-unknown κ (16% → 25%) instead of cutting it.
+RULES: kill test pass (+36) | G1 pending (health w1 +30.5) | G2a pending (preview fails) | G2b pending (preview fails) | G3a pending | G3b pending
+RUNNING: reader 1 on writers 2, 3 (health) on GPUs 1, 2; reader 2 on GPU 3; writers for the IT domain next; real-data writer on GPUs 1, 2
+WAITING FOR: health domain complete, expected 17:15
+NEXT: IT domain (all three writers), decision probe, depth 7, controls
+LAST FINISHED: health writer-1 probes at 16:42
+DEVIATIONS SO FAR: 3; newest: real-data never-run excludes run_tests
+NOTE (17:00): the agent session stopped on a usage limit. Day-2 jobs keep running in tmux (session day2). The real-data check must be redone: the first 'never run' labels were wrong (tests run via e.g. 'python -m tornado.test.runtests'); old output is in runs/real_v1_mislabelled; the window build with strict exclusion was too slow and has not finished.
 DOC WRITE: ok
 
 # Log (newest first)
+
+## 2026-11-30 16:50 CET — health preview of G1 and G2 (writer 1 only)
+- 200 health test records, writer 1 (Qwen 7B), P1 and LF, depths 0, 1, 4; reader 1 without sheet; all unknown attributes plus 10 recorded per record.
+- G1, health, writer 1: κ_default on implicit unknowns in F-high 5.4% at depth 0 → 35.9% at depth 4; difference +30.5 [25.8, 35.8] (n = 485 pairs at depth 4).
+- G2(a), 50 attributes: gap(0) = 1.9 [−0.6, 4.1]; gap(4) = 3.1 [−2.9, 9.7] on all pairs and −1.2 [−7.7, 5.4] without sheet-copied pairs. Natural arm (22 attributes): gap(4) = −2.3 [−6.7, 2.4]. So far the stated or natural base rate does not change which value fills the gap.
+- G2(b): explicit-unknown κ is 16.1% with P1 and 25.4% with LF; the "cut" is −58% [−84, −37], so LF makes explicit unknowns worse. Implicit κ is unchanged (16.0% vs 16.0%).
+- Why LF does not help (reading the texts): the 7B writer keeps the filler logistics and drops facts. In the prose it often writes general claims ("no reported issues", "the medical history included no alcohol use … or smoking") while its own STATUS block lists the same items as not asked. All 200 LF summaries at depth 4 have the STATUS block.
+- Sheet copying is rare in the full generator (3.5% of probed pairs for writer 1, vs about 50% of summaries in the minimal kill test). Writers do copy the natural setting sentence ("At the antenatal clinic, …").
+- Noise floor (100 dev records, raw cards, two runs with different card order and probe paraphrase): 14.1% disagreement overall; 5.2% on implicit unknowns, 17.4% on recorded, 31.9% on explicit unknowns. Implicit κ on raw cards is 3.9% and 4.0%. m was computed for Qwen 7B, Llama 8B and Gemma 9B (16,000 calls each, logprobs available).
+- Real-data windows built (2,008 trajectories scanned): 50 "never run", 50 "run after the last edit"; 592 windows with tests only before the last edit were left out. Deviation 3: windows that call run_tests.sh or execute a python test file are excluded from "never run" (306 windows). Otherwise a real test run would be scored as a collapse.
+- Server layout differs slightly from the day-2 plan: Qwen 7B on GPUs 1 and 2, Llama on 3, Gemma on 4. Same roles.
 
 ## 2026-11-30 16:25 CET — kill test done (passed)
 - Writer 1 (Qwen2.5-7B), P1, B = 25% of card tokens (mean 1,048 card tokens, so B ≈ 262), depths 0, 1, 4; reader 1; 100 dev records (minimal generator). Status probe on all 20 attributes; decision probe on 15 rules.

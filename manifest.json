@@ -11,6 +11,10 @@
   {
    "stage": "kill_test",
    "finished": "2026-11-30 16:24 CET"
+  },
+  {
+   "stage": "noise_floor",
+   "finished": "2026-11-30 16:28 CET"
   }
  ],
  "deviations": [
@@ -23,6 +27,11 @@
    "n": 2,
    "text": "Status probe without the sheet everywhere (F-high depth-0 ceiling 61% with sheet in kill test)",
    "at": "2026-11-30 16:24 CET"
+  },
+  {
+   "n": 3,
+   "text": "Real-data check: windows with run_tests or python ...test...py commands are excluded from 'never run' (306 excluded) so real test runs are not scored as collapse",
+   "at": "2026-11-30 16:36 CET"
   }
  ],
  "roles": {
