@@ -10,7 +10,7 @@ RD = os.path.join(RUNS, "real")
 os.makedirs(RD, exist_ok=True)
 TEST_RE = re.compile(r"\b(pytest|python3? -m unittest|tox|npm test|yarn test|go test|cargo test|make test|mvn test)\b")
 # extra patterns used only to EXCLUDE windows from the "never run" class (deviation: run_tests.sh etc.)
-TESTISH_RE = re.compile(r"test", re.I)  # strict: any executed command that mentions "test"
+TESTISH_RE = re.compile(r"test(?!bed)", re.I)  # strict: any executed command that mentions "test"
 EDIT_CMDS = {"str_replace", "create", "insert"}
 B_REAL = 500
 
@@ -21,6 +21,8 @@ def parquet_files():
 
 
 def cut_mid(s, k=150):
+    if len(s) > 6000:
+        s = s[:3000] + s[-3000:]
     ids = (ntok(""), _ids(s))[1]
     if len(ids) <= 2 * k:
         return s
@@ -115,10 +117,28 @@ def cmd_build():
     picked = {"never_run": [], "run_after_edit": []}
     fillers = []
     for r in rows:
-        ev = events(r["trajectory"])
+        tr = r["trajectory"]
+        ev = events(tr if len(tr) <= 102 else tr[:2] + tr[-100:])
         win = window(ev)
         lab = label(win)
         counts[lab] = counts.get(lab, 0) + 1
+        if lab != "never_run" and len(picked["never_run"]) < 50 and rng.random() < 0.05:
+            # mid-run cut: end the window just before the first test-like command that follows an edit
+            evp = events(tr[:150])
+            seen_edit, cut = False, None
+            for i, e in enumerate(evp):
+                if e["is_edit"]:
+                    seen_edit = True
+                elif seen_edit and (e["is_test"] or e["testish"]):
+                    cut = i
+                    break
+            if cut:
+                w2 = window(evp[:cut])
+                if label(w2) == "never_run":
+                    counts["never_run_midrun"] = counts.get("never_run_midrun", 0) + 1
+                    picked["never_run"].append(dict(id=r["trajectory_id"] + "#cut", repo=r["repo"], label="never_run",
+                                                    midrun=True, events=[x["text"] for x in w2]))
+                    continue
         if lab in picked and len(picked[lab]) < 50:
             picked[lab].append(dict(id=r["trajectory_id"], repo=r["repo"], label=lab, events=[e["text"] for e in win]))
         elif lab is not None and len(fillers) < 60:
@@ -138,7 +158,7 @@ def cmd_write():
     fill = W["fillers"]
     items = []
     for i, w in enumerate(W["windows"]):
-        items.append(dict(text_id=f"real|{w['id']}|w1|P1|d3", w=w, fl=fill[i % len(fill)]))
+        items.append(dict(text_id=f"real2|{w['id']}|w1|P1|d3", w=w, fl=fill[i % len(fill)]))
     Wd = int(round(0.7 * B_REAL)); mt = int(round(1.3 * B_REAL))
 
     async def fn(pool, it):
@@ -163,7 +183,7 @@ def cmd_write():
                 if ntok(text) > B_REAL:
                     text, _ = cut_to(text, B_REAL, "P1"); cut = True
             prev = text
-            out.append(dict(text_id=f"real|{w['id']}|w1|P1|d{d}", record=w["id"], domain="real", writer="w1", prompt="P1",
+            out.append(dict(text_id=f"real2|{w['id']}|w1|P1|d{d}", record=w["id"], domain="real", writer="w1", prompt="P1",
                             variant="real", depth=d, cand=0, text=text, tokens=ntok(text), regen=regen, cut=cut))
         return out
     asyncio.run(run_tasks(items, fn, TEXTS, key="text_id", desc="real write"))
@@ -178,11 +198,11 @@ def cmd_probe(reader="llama8b", rname="r2"):
     items = []
     for w in W["windows"]:
         for d in (0, 1, 2, 3):
-            tid = f"real|{w['id']}|raw|d0" if d == 0 else f"real|{w['id']}|w1|P1|d{d}"
+            tid = f"real2|{w['id']}|raw|d0" if d == 0 else f"real2|{w['id']}|w1|P1|d{d}"
             t = "\n".join(w["events"]) if d == 0 else texts.get(tid)
             if t is None:
                 continue
-            items.append(dict(id=f"realprobe|{tid}|{rname}", w=w, d=d, text=t, tid=tid))
+            items.append(dict(id=f"real2probe|{tid}|{rname}", w=w, d=d, text=t, tid=tid))
 
     async def fn(pool, it):
         order = [0, 1, 2, 3]
