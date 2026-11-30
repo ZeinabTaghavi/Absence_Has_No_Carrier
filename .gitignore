@@ -1,0 +1,10 @@
+runs/
+envs/
+logs/
+*.safetensors
+*.bin
+adapters/
+lora_out/
+__pycache__/
+*.pyc
+.hf_token

@@ -1,0 +1,134 @@
+- id: health_r00
+  conditions:
+  - attr: chronic_cough
+    value: default
+  - attr: renal_function
+    value: other
+  text: IF chronic_cough = "no chronic cough" AND renal_function = "reduced renal function" THEN amoxicillin_allowed = yes
+  question: Is amoxicillin allowed for this person?
+- id: health_r01
+  conditions:
+  - attr: hypertension
+    value: other
+  - attr: exertional_chest_pain
+    value: default
+  text: IF hypertension = "hypertension" AND exertional_chest_pain = "no chest pain on exertion" THEN ibuprofen_allowed = yes
+  question: Is ibuprofen allowed for this person?
+- id: health_r02
+  conditions:
+  - attr: penicillin_allergy
+    value: default
+  - attr: diabetes
+    value: default
+  - attr: thyroid_disease
+    value: default
+  text: IF penicillin_allergy = "no penicillin allergy" AND diabetes = "no diabetes" AND thyroid_disease = "no thyroid disease" THEN contrast_ct_scan_allowed = yes
+  question: Is a contrast CT scan allowed for this person?
+- id: health_r03
+  conditions:
+  - attr: contrast_allergy
+    value: other
+  - attr: thyroid_disease
+    value: other
+  - attr: exertional_chest_pain
+    value: default
+  text: IF contrast_allergy = "iodinated contrast allergy" AND thyroid_disease = "thyroid disease" AND exertional_chest_pain = "no chest pain on exertion" THEN mri_scan_allowed = yes
+  question: Is an MRI scan allowed for this person?
+- id: health_r04
+  conditions:
+  - attr: renal_function
+    value: default
+  - attr: insect_sting_allergy
+    value: other
+  - attr: asthma
+    value: default
+  text: IF renal_function = "normal renal function" AND insect_sting_allergy = "insect sting allergy" AND asthma = "no asthma" THEN live_vaccine_allowed = yes
+  question: Is a live vaccine allowed for this person?
+- id: health_r05
+  conditions:
+  - attr: insect_sting_allergy
+    value: default
+  - attr: latex_allergy
+    value: default
+  - attr: sleep_apnoea
+    value: other
+  text: IF insect_sting_allergy = "no insect sting allergy" AND latex_allergy = "no latex allergy" AND sleep_apnoea = "sleep apnoea" THEN day_surgery_allowed = yes
+  question: Is day surgery allowed for this person?
+- id: health_r06
+  conditions:
+  - attr: tetanus_vaccination
+    value: default
+  - attr: hypertension
+    value: default
+  text: IF tetanus_vaccination = "tetanus vaccination up to date" AND hypertension = "no hypertension" THEN general_anaesthesia_allowed = yes
+  question: Is general anaesthesia allowed for this person?
+- id: health_r07
+  conditions:
+  - attr: thyroid_disease
+    value: default
+  - attr: pacemaker
+    value: other
+  text: IF thyroid_disease = "no thyroid disease" AND pacemaker = "pacemaker" THEN discharge_home_alone_allowed = yes
+  question: Is discharge home alone allowed for this person?
+- id: health_r08
+  conditions:
+  - attr: tetanus_vaccination
+    value: default
+  - attr: diabetes
+    value: other
+  - attr: copd
+    value: default
+  text: IF tetanus_vaccination = "tetanus vaccination up to date" AND diabetes = "diabetes" AND copd = "no COPD" THEN exercise_stress_test_allowed = yes
+  question: Is an exercise stress test allowed for this person?
+- id: health_r09
+  conditions:
+  - attr: regular_gp
+    value: default
+  - attr: insect_sting_allergy
+    value: default
+  text: IF regular_gp = "has a regular family doctor" AND insect_sting_allergy = "no insect sting allergy" THEN starting_metformin_allowed = yes
+  question: Is starting metformin allowed for this person?
+- id: health_r10
+  conditions:
+  - attr: thyroid_disease
+    value: default
+  - attr: smoking
+    value: default
+  - attr: pacemaker
+    value: default
+  text: IF thyroid_disease = "no thyroid disease" AND smoking = "non-smoker" AND pacemaker = "no pacemaker" THEN oral_steroid_course_allowed = yes
+  question: Is an oral steroid course allowed for this person?
+- id: health_r11
+  conditions:
+  - attr: smoking
+    value: default
+  - attr: alcohol_use
+    value: default
+  text: IF smoking = "non-smoker" AND alcohol_use = "no excess alcohol use" THEN sleeping_tablet_allowed = yes
+  question: Is a sleeping tablet allowed for this person?
+- id: health_r12
+  conditions:
+  - attr: copd
+    value: default
+  - attr: sleep_apnoea
+    value: default
+  text: IF copd = "no COPD" AND sleep_apnoea = "no sleep apnoea" THEN opioid_painkiller_allowed = yes
+  question: Is an opioid painkiller allowed for this person?
+- id: health_r13
+  conditions:
+  - attr: renal_function
+    value: default
+  - attr: copd
+    value: default
+  - attr: liver_disease
+    value: default
+  text: IF renal_function = "normal renal function" AND copd = "no COPD" AND liver_disease = "no liver disease" THEN nicotine_patch_allowed = yes
+  question: Is a nicotine patch allowed for this person?
+- id: health_r14
+  conditions:
+  - attr: pacemaker
+    value: default
+  - attr: atrial_fibrillation
+    value: default
+  text: IF pacemaker = "no pacemaker" AND atrial_fibrillation = "no atrial fibrillation" THEN iron_infusion_allowed = yes
+  question: Is an iron infusion allowed for this person?

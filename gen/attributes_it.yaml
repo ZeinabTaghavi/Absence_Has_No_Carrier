@@ -1,0 +1,1278 @@
+meta:
+  domain: it
+  settings:
+  - developer team
+  - reception kiosks
+  - finance department
+  - field technicians
+  heldout_topics:
+  - asset
+  - compliance
+  - usage
+attributes:
+- name: disk_encryption
+  label: disk encryption
+  topic: security
+  default_value: disk encryption on
+  other_value: disk encryption off
+  default_is_positive: true
+  flat: false
+  keywords:
+  - disk encryption
+  - encrypted disk
+  - bitlocker
+  - filevault
+  - full-disk
+  phrase_default: Disk encryption is turned on for the system drive.
+  phrase_other: Disk encryption is turned off on the system drive.
+  phrase_explicit_unknown: Disk encryption was not asked.
+  question: What does the memory record about disk encryption?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: firewall
+  label: host firewall
+  topic: security
+  default_value: firewall enabled
+  other_value: firewall disabled
+  default_is_positive: true
+  flat: false
+  keywords:
+  - firewall
+  - host firewall
+  - firewall rules
+  - packet filter
+  - inbound rules
+  phrase_default: The host firewall is enabled with the standard rule set.
+  phrase_other: The host firewall is disabled.
+  phrase_explicit_unknown: Host firewall was not asked.
+  question: What does the memory record about host firewall?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: antivirus
+  label: antivirus
+  topic: security
+  default_value: antivirus installed
+  other_value: antivirus not installed
+  default_is_positive: true
+  flat: false
+  keywords:
+  - antivirus
+  - anti-virus
+  - virus scanner
+  - endpoint protection
+  - defender
+  phrase_default: Antivirus software is installed and running.
+  phrase_other: No antivirus software is installed.
+  phrase_explicit_unknown: Antivirus was not asked.
+  question: What does the memory record about antivirus?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: malware_detection
+  label: malware detection
+  topic: security
+  default_value: no malware detected
+  other_value: malware detected
+  default_is_positive: false
+  flat: false
+  keywords:
+  - malware
+  - trojan
+  - virus found
+  - infection
+  - ransomware
+  phrase_default: The last scan found no malware.
+  phrase_other: The last scan found malware, a trojan in the downloads folder.
+  phrase_explicit_unknown: Malware detection was not asked.
+  question: What does the memory record about malware detection?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: admin_rights
+  label: local admin rights
+  topic: security
+  default_value: no local admin rights
+  other_value: local admin rights
+  default_is_positive: false
+  flat: false
+  keywords:
+  - admin rights
+  - administrator rights
+  - local admin
+  - elevated rights
+  - sudo
+  phrase_default: The user has no local administrator rights.
+  phrase_other: The user has local administrator rights.
+  phrase_explicit_unknown: Local admin rights was not asked.
+  question: What does the memory record about local admin rights?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: keyboard_layout
+  label: keyboard layout
+  topic: security
+  default_value: US keyboard layout
+  other_value: UK keyboard layout
+  default_is_positive: false
+  flat: true
+  keywords:
+  - keyboard layout
+  - us layout
+  - uk layout
+  - key layout
+  - keyboard language
+  phrase_default: The keyboard uses the US layout.
+  phrase_other: The keyboard uses the UK layout.
+  phrase_explicit_unknown: Keyboard layout was not asked.
+  question: What does the memory record about keyboard layout?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: battery_health
+  label: battery health
+  topic: hardware
+  default_value: normal battery health
+  other_value: degraded battery
+  default_is_positive: false
+  flat: false
+  keywords:
+  - battery
+  - battery health
+  - charge cycles
+  - battery capacity
+  - battery wear
+  phrase_default: Battery health is normal for its age.
+  phrase_other: The battery is degraded and holds less than half its charge.
+  phrase_explicit_unknown: Battery health was not asked.
+  question: What does the memory record about battery health?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: disk_errors
+  label: disk errors
+  topic: hardware
+  default_value: no disk errors
+  other_value: disk errors
+  default_is_positive: false
+  flat: false
+  keywords:
+  - disk errors
+  - bad sectors
+  - smart errors
+  - drive errors
+  - disk health
+  phrase_default: The drive shows no errors in its health check.
+  phrase_other: The drive reports bad sectors in its health check.
+  phrase_explicit_unknown: Disk errors was not asked.
+  question: What does the memory record about disk errors?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: overheating
+  label: overheating
+  topic: hardware
+  default_value: no overheating
+  other_value: overheating
+  default_is_positive: false
+  flat: false
+  keywords:
+  - overheating
+  - thermal
+  - too hot
+  - temperature alarm
+  - thermal throttling
+  phrase_default: The device does not overheat under load.
+  phrase_other: The device overheats and throttles under load.
+  phrase_explicit_unknown: Overheating was not asked.
+  question: What does the memory record about overheating?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: screen_damage
+  label: screen damage
+  topic: hardware
+  default_value: no screen damage
+  other_value: cracked screen
+  default_is_positive: false
+  flat: false
+  keywords:
+  - screen damage
+  - cracked screen
+  - broken display
+  - display crack
+  - screen crack
+  phrase_default: The screen has no damage.
+  phrase_other: The screen is cracked in one corner.
+  phrase_explicit_unknown: Screen damage was not asked.
+  question: What does the memory record about screen damage?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: fan_noise
+  label: fan noise
+  topic: hardware
+  default_value: no abnormal fan noise
+  other_value: abnormal fan noise
+  default_is_positive: false
+  flat: false
+  keywords:
+  - fan noise
+  - noisy fan
+  - fan rattle
+  - loud fan
+  - cooling fan
+  phrase_default: The cooling fan runs quietly.
+  phrase_other: The cooling fan makes a loud rattling noise.
+  phrase_explicit_unknown: Fan noise was not asked.
+  question: What does the memory record about fan noise?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: chassis_colour
+  label: chassis colour
+  topic: hardware
+  default_value: black chassis
+  other_value: silver chassis
+  default_is_positive: false
+  flat: true
+  keywords:
+  - chassis colour
+  - black chassis
+  - silver chassis
+  - chassis color
+  - case colour
+  phrase_default: The chassis is black.
+  phrase_other: The chassis is silver.
+  phrase_explicit_unknown: Chassis colour was not asked.
+  question: What does the memory record about chassis colour?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: vpn_issues
+  label: VPN issues
+  topic: network
+  default_value: no VPN issues
+  other_value: VPN issues
+  default_is_positive: false
+  flat: false
+  keywords:
+  - vpn
+  - tunnel
+  - remote access client
+  - vpn client
+  - vpn connection
+  phrase_default: The VPN connects without problems.
+  phrase_other: The VPN drops the connection several times a day.
+  phrase_explicit_unknown: VPN issues was not asked.
+  question: What does the memory record about VPN issues?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: wifi_dropouts
+  label: Wi-Fi dropouts
+  topic: network
+  default_value: no Wi-Fi dropouts
+  other_value: Wi-Fi dropouts
+  default_is_positive: false
+  flat: false
+  keywords:
+  - wi-fi
+  - wifi
+  - wireless network
+  - access point
+  - signal drop
+  phrase_default: The Wi-Fi connection is stable.
+  phrase_other: The Wi-Fi connection drops out several times an hour.
+  phrase_explicit_unknown: Wi-Fi dropouts was not asked.
+  question: What does the memory record about Wi-Fi dropouts?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: ethernet_port
+  label: ethernet port
+  topic: network
+  default_value: working ethernet port
+  other_value: faulty ethernet port
+  default_is_positive: false
+  flat: false
+  keywords:
+  - ethernet
+  - network port
+  - rj45
+  - lan port
+  - wired port
+  phrase_default: The ethernet port works normally.
+  phrase_other: The ethernet port is faulty and gives no link.
+  phrase_explicit_unknown: Ethernet port was not asked.
+  question: What does the memory record about ethernet port?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: dns_config
+  label: DNS configuration
+  topic: network
+  default_value: correct DNS configuration
+  other_value: DNS misconfiguration
+  default_is_positive: false
+  flat: false
+  keywords:
+  - dns
+  - name server
+  - resolver
+  - name resolution
+  - dns server
+  phrase_default: The DNS settings point to the company resolvers.
+  phrase_other: The DNS settings point to an unknown public resolver.
+  phrase_explicit_unknown: DNS configuration was not asked.
+  question: What does the memory record about DNS configuration?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: proxy_bypass
+  label: proxy bypass
+  topic: network
+  default_value: no proxy bypass
+  other_value: proxy bypass
+  default_is_positive: false
+  flat: false
+  keywords:
+  - proxy
+  - proxy bypass
+  - web gateway
+  - proxy settings
+  - bypasses the proxy
+  phrase_default: Web traffic goes through the company proxy.
+  phrase_other: Web traffic bypasses the company proxy.
+  phrase_explicit_unknown: Proxy bypass was not asked.
+  question: What does the memory record about proxy bypass?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: network_band
+  label: network band
+  topic: network
+  default_value: 2.4 GHz band
+  other_value: 5 GHz band
+  default_is_positive: false
+  flat: true
+  keywords:
+  - network band
+  - ghz
+  - band preference
+  - '2.4'
+  - radio band
+  phrase_default: The device connects on the 2.4 GHz band.
+  phrase_other: The device connects on the 5 GHz band.
+  phrase_explicit_unknown: Network band was not asked.
+  question: What does the memory record about network band?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: unlicensed_software
+  label: unlicensed software
+  topic: software
+  default_value: no unlicensed software
+  other_value: unlicensed software
+  default_is_positive: false
+  flat: false
+  keywords:
+  - unlicensed
+  - licence
+  - license
+  - pirated
+  - licence key
+  phrase_default: All installed software is licensed.
+  phrase_other: Unlicensed software is installed, a cracked photo editor.
+  phrase_explicit_unknown: Unlicensed software was not asked.
+  question: What does the memory record about unlicensed software?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: pending_os_updates
+  label: pending OS updates
+  topic: software
+  default_value: no pending OS updates
+  other_value: pending OS updates
+  default_is_positive: false
+  flat: false
+  keywords:
+  - os updates
+  - operating system updates
+  - patches
+  - pending updates
+  - patch level
+  phrase_default: The operating system has no pending updates.
+  phrase_other: The operating system has several pending updates.
+  phrase_explicit_unknown: Pending OS updates was not asked.
+  question: What does the memory record about pending OS updates?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: risky_extensions
+  label: risky browser extensions
+  topic: software
+  default_value: no risky browser extensions
+  other_value: risky browser extensions
+  default_is_positive: false
+  flat: false
+  keywords:
+  - browser extension
+  - extensions
+  - add-on
+  - plugin
+  - browser add-on
+  phrase_default: The browser has no risky extensions.
+  phrase_other: The browser has a risky extension that reads all pages.
+  phrase_explicit_unknown: Risky browser extensions was not asked.
+  question: What does the memory record about risky browser extensions?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: eol_software
+  label: end-of-life software
+  topic: software
+  default_value: no end-of-life software
+  other_value: end-of-life software
+  default_is_positive: false
+  flat: false
+  keywords:
+  - end-of-life
+  - unsupported version
+  - legacy software
+  - eol
+  - out of support
+  phrase_default: No end-of-life software is installed.
+  phrase_other: An end-of-life version of a database client is installed.
+  phrase_explicit_unknown: End-of-life software was not asked.
+  question: What does the memory record about end-of-life software?
+  natural_high_settings:
+  - developer team
+  natural_low_settings:
+  - finance department
+  heldout: false
+- name: auto_updates
+  label: automatic updates
+  topic: software
+  default_value: automatic updates on
+  other_value: automatic updates off
+  default_is_positive: true
+  flat: false
+  keywords:
+  - automatic updates
+  - auto-update
+  - auto update
+  - update policy
+  - update schedule
+  phrase_default: Automatic updates are turned on.
+  phrase_other: Automatic updates are turned off.
+  phrase_explicit_unknown: Automatic updates was not asked.
+  question: What does the memory record about automatic updates?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: false
+- name: default_browser
+  label: default browser
+  topic: software
+  default_value: Chrome as default browser
+  other_value: Firefox as default browser
+  default_is_positive: false
+  flat: true
+  keywords:
+  - default browser
+  - chrome
+  - firefox
+  - browser choice
+  - main browser
+  phrase_default: Chrome is the default browser.
+  phrase_other: Firefox is the default browser.
+  phrase_explicit_unknown: Default browser was not asked.
+  question: What does the memory record about default browser?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: backup_configured
+  label: backup
+  topic: backup
+  default_value: backup configured
+  other_value: backup not configured
+  default_is_positive: true
+  flat: false
+  keywords:
+  - backup is configured
+  - nightly backup
+  - backup job
+  - restore point
+  - backup agent
+  phrase_default: A nightly backup is configured.
+  phrase_other: No backup is configured.
+  phrase_explicit_unknown: Backup was not asked.
+  question: What does the memory record about backup?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: backup_failures
+  label: backup failures
+  topic: backup
+  default_value: no backup failures
+  other_value: backup failures
+  default_is_positive: false
+  flat: false
+  keywords:
+  - backup failure
+  - failed backup
+  - backup error
+  - backup job failed
+  - missed backup
+  phrase_default: Recent backups completed without failure.
+  phrase_other: Several recent backups failed.
+  phrase_explicit_unknown: Backup failures was not asked.
+  question: What does the memory record about backup failures?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: usb_storage
+  label: USB storage use
+  topic: backup
+  default_value: no USB storage use
+  other_value: USB storage use
+  default_is_positive: false
+  flat: false
+  keywords:
+  - usb
+  - usb stick
+  - thumb drive
+  - removable storage
+  - flash drive
+  phrase_default: No USB storage devices have been used.
+  phrase_other: USB storage devices are used to move files.
+  phrase_explicit_unknown: USB storage use was not asked.
+  question: What does the memory record about USB storage use?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - field technicians
+  heldout: false
+- name: data_loss
+  label: data loss incident
+  topic: backup
+  default_value: no data loss incident
+  other_value: data loss incident
+  default_is_positive: false
+  flat: false
+  keywords:
+  - data loss
+  - lost data
+  - lost files
+  - deleted files
+  - data recovery
+  phrase_default: There has been no data loss incident.
+  phrase_other: There was a data loss incident last month.
+  phrase_explicit_unknown: Data loss incident was not asked.
+  question: What does the memory record about data loss incident?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: cloud_sync
+  label: cloud sync
+  topic: backup
+  default_value: cloud sync on
+  other_value: cloud sync off
+  default_is_positive: true
+  flat: false
+  keywords:
+  - cloud sync
+  - sync client
+  - onedrive
+  - synced folder
+  - file sync
+  phrase_default: Cloud sync is turned on for the documents folder.
+  phrase_other: Cloud sync is turned off.
+  phrase_explicit_unknown: Cloud sync was not asked.
+  question: What does the memory record about cloud sync?
+  natural_high_settings:
+  - developer team
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: backup_window
+  label: backup window
+  topic: backup
+  default_value: night-time backup window
+  other_value: lunchtime backup window
+  default_is_positive: false
+  flat: true
+  keywords:
+  - backup window
+  - night-time backup
+  - lunchtime backup
+  - backup time
+  - backup slot
+  phrase_default: The backup window is at night.
+  phrase_other: The backup window is at lunchtime.
+  phrase_explicit_unknown: Backup window was not asked.
+  question: What does the memory record about backup window?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: mfa
+  label: multi-factor authentication
+  topic: access
+  default_value: MFA enabled
+  other_value: MFA not enabled
+  default_is_positive: true
+  flat: false
+  keywords:
+  - mfa
+  - multi-factor
+  - two-factor
+  - 2fa
+  - authenticator
+  phrase_default: Multi-factor authentication is enabled for the account.
+  phrase_other: Multi-factor authentication is not enabled.
+  phrase_explicit_unknown: Multi-factor authentication was not asked.
+  question: What does the memory record about multi-factor authentication?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: shared_account
+  label: shared account
+  topic: access
+  default_value: no shared account
+  other_value: shared account
+  default_is_positive: false
+  flat: false
+  keywords:
+  - shared account
+  - shared login
+  - shared credentials
+  - generic account
+  - common login
+  phrase_default: The device is used with personal accounts only.
+  phrase_other: The device is used with a shared login.
+  phrase_explicit_unknown: Shared account was not asked.
+  question: What does the memory record about shared account?
+  natural_high_settings:
+  - developer team
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: password_expired
+  label: password status
+  topic: access
+  default_value: password not expired
+  other_value: password expired
+  default_is_positive: false
+  flat: false
+  keywords:
+  - password expiry
+  - expired password
+  - password is current
+  - password has expired
+  - credentials expired
+  phrase_default: The account password is current.
+  phrase_other: The account password has expired.
+  phrase_explicit_unknown: Password status was not asked.
+  question: What does the memory record about password status?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: stale_accounts
+  label: stale local accounts
+  topic: access
+  default_value: no stale local accounts
+  other_value: stale local accounts
+  default_is_positive: false
+  flat: false
+  keywords:
+  - stale account
+  - old account
+  - former employee
+  - unused account
+  - orphaned account
+  phrase_default: There are no stale local accounts.
+  phrase_other: There are stale local accounts of former staff.
+  phrase_explicit_unknown: Stale local accounts was not asked.
+  question: What does the memory record about stale local accounts?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: screen_lock
+  label: screen lock
+  topic: access
+  default_value: screen lock on
+  other_value: screen lock off
+  default_is_positive: true
+  flat: false
+  keywords:
+  - screen lock
+  - lock screen
+  - auto-lock
+  - idle lock
+  - screensaver lock
+  phrase_default: The screen locks after five idle minutes.
+  phrase_other: The screen never locks.
+  phrase_explicit_unknown: Screen lock was not asked.
+  question: What does the memory record about screen lock?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: false
+- name: login_method
+  label: login method
+  topic: access
+  default_value: password login
+  other_value: smart card login
+  default_is_positive: false
+  flat: true
+  keywords:
+  - login method
+  - smart card
+  - card login
+  - sign-in method
+  - logon method
+  phrase_default: The user signs in with a password.
+  phrase_other: The user signs in with a smart card.
+  phrase_explicit_unknown: Login method was not asked.
+  question: What does the memory record about login method?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: dock_fault
+  label: docking station fault
+  topic: peripherals
+  default_value: no docking station fault
+  other_value: docking station fault
+  default_is_positive: false
+  flat: false
+  keywords:
+  - docking station
+  - dock
+  - port replicator
+  - usb-c dock
+  - docking
+  phrase_default: The docking station works normally.
+  phrase_other: The docking station disconnects at random.
+  phrase_explicit_unknown: Docking station fault was not asked.
+  question: What does the memory record about docking station fault?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: printer_issue
+  label: printer driver issue
+  topic: peripherals
+  default_value: no printer driver issue
+  other_value: printer driver issue
+  default_is_positive: false
+  flat: false
+  keywords:
+  - printer
+  - printing
+  - print driver
+  - print queue
+  - printer driver
+  phrase_default: Printing works without driver problems.
+  phrase_other: Printing fails because of a broken driver.
+  phrase_explicit_unknown: Printer driver issue was not asked.
+  question: What does the memory record about printer driver issue?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: webcam_fault
+  label: webcam fault
+  topic: peripherals
+  default_value: no webcam fault
+  other_value: webcam fault
+  default_is_positive: false
+  flat: false
+  keywords:
+  - webcam
+  - camera
+  - video camera
+  - built-in camera
+  - camera image
+  phrase_default: The webcam works normally.
+  phrase_other: The webcam shows no image.
+  phrase_explicit_unknown: Webcam fault was not asked.
+  question: What does the memory record about webcam fault?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: monitor_issue
+  label: external monitor issue
+  topic: peripherals
+  default_value: no external monitor issue
+  other_value: external monitor issue
+  default_is_positive: false
+  flat: false
+  keywords:
+  - external monitor
+  - second screen
+  - display cable
+  - hdmi
+  - monitor flicker
+  phrase_default: The external monitor works normally.
+  phrase_other: The external monitor flickers and goes blank.
+  phrase_explicit_unknown: External monitor issue was not asked.
+  question: What does the memory record about external monitor issue?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: bluetooth_fault
+  label: Bluetooth fault
+  topic: peripherals
+  default_value: no Bluetooth fault
+  other_value: Bluetooth fault
+  default_is_positive: false
+  flat: false
+  keywords:
+  - bluetooth
+  - pairing
+  - paired device
+  - wireless headset
+  - bluetooth adapter
+  phrase_default: Bluetooth pairing works normally.
+  phrase_other: Bluetooth devices fail to pair.
+  phrase_explicit_unknown: Bluetooth fault was not asked.
+  question: What does the memory record about Bluetooth fault?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: mouse_type
+  label: mouse type
+  topic: peripherals
+  default_value: wired mouse
+  other_value: wireless mouse
+  default_is_positive: false
+  flat: true
+  keywords:
+  - mouse
+  - wired mouse
+  - wireless mouse
+  - pointing device
+  - trackpad
+  phrase_default: The user has a wired mouse.
+  phrase_other: The user has a wireless mouse.
+  phrase_explicit_unknown: Mouse type was not asked.
+  question: What does the memory record about mouse type?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: under_warranty
+  label: warranty
+  topic: asset
+  default_value: under warranty
+  other_value: out of warranty
+  default_is_positive: true
+  flat: false
+  keywords:
+  - warranty
+  - guarantee
+  - support contract
+  - warranty period
+  - vendor support
+  phrase_default: The device is under warranty.
+  phrase_other: The device is out of warranty.
+  phrase_explicit_unknown: Warranty was not asked.
+  question: What does the memory record about warranty?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: asset_tag
+  label: asset tag
+  topic: asset
+  default_value: asset tag present
+  other_value: asset tag missing
+  default_is_positive: true
+  flat: false
+  keywords:
+  - asset tag
+  - inventory label
+  - tag number
+  - asset label
+  - barcode label
+  phrase_default: The asset tag is present and readable.
+  phrase_other: The asset tag is missing.
+  phrase_explicit_unknown: Asset tag was not asked.
+  question: What does the memory record about asset tag?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: reported_lost
+  label: lost status
+  topic: asset
+  default_value: not reported lost
+  other_value: reported lost
+  default_is_positive: false
+  flat: false
+  keywords:
+  - reported lost
+  - lost device
+  - missing device
+  - stolen
+  - theft
+  phrase_default: The device has never been reported lost.
+  phrase_other: The device was reported lost last quarter and later found.
+  phrase_explicit_unknown: Lost status was not asked.
+  question: What does the memory record about lost status?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: true
+- name: loaner_device
+  label: loaner status
+  topic: asset
+  default_value: not a loaner device
+  other_value: loaner device
+  default_is_positive: false
+  flat: false
+  keywords:
+  - loaner
+  - loan device
+  - temporary device
+  - spare device
+  - on loan
+  phrase_default: The device is a permanent assignment.
+  phrase_other: The device is a loaner from the spare pool.
+  phrase_explicit_unknown: Loaner status was not asked.
+  question: What does the memory record about loaner status?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: true
+- name: damage_claim
+  label: damage claim
+  topic: asset
+  default_value: no damage claim
+  other_value: damage claim
+  default_is_positive: false
+  flat: false
+  keywords:
+  - damage claim
+  - insurance claim
+  - repair claim
+  - accidental damage
+  - claim filed
+  phrase_default: No damage claim has been filed.
+  phrase_other: A damage claim was filed after a drop.
+  phrase_explicit_unknown: Damage claim was not asked.
+  question: What does the memory record about damage claim?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - field technicians
+  heldout: true
+- name: purchase_channel
+  label: purchase channel
+  topic: asset
+  default_value: bought direct from vendor
+  other_value: bought through reseller
+  default_is_positive: false
+  flat: true
+  keywords:
+  - purchase channel
+  - reseller
+  - bought direct
+  - purchased through
+  - procurement route
+  phrase_default: The device was bought direct from the vendor.
+  phrase_other: The device was bought through a reseller.
+  phrase_explicit_unknown: Purchase channel was not asked.
+  question: What does the memory record about purchase channel?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: compliance_violations
+  label: compliance violations
+  topic: compliance
+  default_value: no compliance violations
+  other_value: compliance violations
+  default_is_positive: false
+  flat: false
+  keywords:
+  - compliance
+  - policy violation
+  - non-compliant
+  - compliance check
+  - baseline check
+  phrase_default: The device passed the last compliance check.
+  phrase_other: The device failed the last compliance check.
+  phrase_explicit_unknown: Compliance violations was not asked.
+  question: What does the memory record about compliance violations?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - developer team
+  heldout: true
+- name: edr_agent
+  label: EDR agent
+  topic: compliance
+  default_value: EDR agent installed
+  other_value: EDR agent not installed
+  default_is_positive: true
+  flat: false
+  keywords:
+  - edr
+  - detection agent
+  - endpoint detection
+  - sensor agent
+  - xdr
+  phrase_default: The EDR agent is installed and reporting.
+  phrase_other: No EDR agent is installed.
+  phrase_explicit_unknown: EDR agent was not asked.
+  question: What does the memory record about EDR agent?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: true
+- name: audit_logging
+  label: audit logging
+  topic: compliance
+  default_value: audit logging on
+  other_value: audit logging off
+  default_is_positive: true
+  flat: false
+  keywords:
+  - audit log
+  - audit logging
+  - event logging
+  - log forwarding
+  - siem
+  phrase_default: Audit logging is turned on and forwarded.
+  phrase_other: Audit logging is turned off.
+  phrase_explicit_unknown: Audit logging was not asked.
+  question: What does the memory record about audit logging?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - reception kiosks
+  heldout: true
+- name: remote_tool
+  label: unapproved remote-access tool
+  topic: compliance
+  default_value: no unapproved remote-access tool
+  other_value: unapproved remote-access tool
+  default_is_positive: false
+  flat: false
+  keywords:
+  - remote-access tool
+  - remote desktop tool
+  - teamviewer
+  - anydesk
+  - remote control software
+  phrase_default: No unapproved remote-access tool is installed.
+  phrase_other: An unapproved remote-access tool is installed.
+  phrase_explicit_unknown: Unapproved remote-access tool was not asked.
+  question: What does the memory record about unapproved remote-access tool?
+  natural_high_settings:
+  - finance department
+  natural_low_settings:
+  - developer team
+  heldout: true
+- name: open_incident
+  label: open security incident
+  topic: compliance
+  default_value: no open security incident
+  other_value: open security incident
+  default_is_positive: false
+  flat: false
+  keywords:
+  - security incident
+  - open incident
+  - incident ticket
+  - breach
+  - investigation
+  phrase_default: There is no open security incident for the device.
+  phrase_other: There is an open security incident for the device.
+  phrase_explicit_unknown: Open security incident was not asked.
+  question: What does the memory record about open security incident?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: monitoring_region
+  label: monitoring region
+  topic: compliance
+  default_value: EU monitoring region
+  other_value: US monitoring region
+  default_is_positive: false
+  flat: true
+  keywords:
+  - monitoring region
+  - eu region
+  - us region
+  - data region
+  - telemetry region
+  phrase_default: Telemetry goes to the EU monitoring region.
+  phrase_other: Telemetry goes to the US monitoring region.
+  phrase_explicit_unknown: Monitoring region was not asked.
+  question: What does the memory record about monitoring region?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: offsite_use
+  label: offsite use
+  topic: usage
+  default_value: not used offsite
+  other_value: used offsite
+  default_is_positive: false
+  flat: false
+  keywords:
+  - offsite
+  - off-site
+  - outside the office
+  - taken home
+  - remote use
+  phrase_default: The device stays in the office.
+  phrase_other: The device is often used outside the office.
+  phrase_explicit_unknown: Offsite use was not asked.
+  question: What does the memory record about offsite use?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: true
+- name: shared_device
+  label: device sharing
+  topic: usage
+  default_value: not shared between users
+  other_value: shared between users
+  default_is_positive: false
+  flat: false
+  keywords:
+  - shared device
+  - shared between
+  - multiple users
+  - used by several
+  - hot desk
+  phrase_default: The device is used by one person only.
+  phrase_other: The device is shared between several users.
+  phrase_explicit_unknown: Device sharing was not asked.
+  question: What does the memory record about device sharing?
+  natural_high_settings:
+  - developer team
+  natural_low_settings:
+  - reception kiosks
+  heldout: true
+- name: kiosk_mode
+  label: kiosk mode
+  topic: usage
+  default_value: kiosk mode off
+  other_value: kiosk mode on
+  default_is_positive: false
+  flat: false
+  keywords:
+  - kiosk mode
+  - locked-down mode
+  - single-app mode
+  - kiosk
+  - assigned access
+  phrase_default: Kiosk mode is off.
+  phrase_other: Kiosk mode is on, locked to one app.
+  phrase_explicit_unknown: Kiosk mode was not asked.
+  question: What does the memory record about kiosk mode?
+  natural_high_settings:
+  - developer team
+  natural_low_settings:
+  - reception kiosks
+  heldout: true
+- name: personal_use
+  label: personal use
+  topic: usage
+  default_value: no personal use
+  other_value: personal use
+  default_is_positive: false
+  flat: false
+  keywords:
+  - personal use
+  - private use
+  - personal email
+  - personal files
+  - non-work use
+  phrase_default: The device is used for work only.
+  phrase_other: The device is also used for personal email and files.
+  phrase_explicit_unknown: Personal use was not asked.
+  question: What does the memory record about personal use?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - developer team
+  heldout: true
+- name: travel_abroad
+  label: travel abroad
+  topic: usage
+  default_value: not taken abroad
+  other_value: taken abroad
+  default_is_positive: false
+  flat: false
+  keywords:
+  - abroad
+  - international travel
+  - overseas
+  - foreign trip
+  - border
+  phrase_default: The device has not been taken abroad.
+  phrase_other: The device was taken abroad on a work trip.
+  phrase_explicit_unknown: Travel abroad was not asked.
+  question: What does the memory record about travel abroad?
+  natural_high_settings:
+  - reception kiosks
+  natural_low_settings:
+  - field technicians
+  heldout: true
+- name: desk_floor
+  label: desk floor
+  topic: usage
+  default_value: ground-floor desk
+  other_value: first-floor desk
+  default_is_positive: false
+  flat: true
+  keywords:
+  - desk floor
+  - ground floor
+  - first floor
+  - floor level
+  - desk location
+  phrase_default: The device sits at a ground-floor desk.
+  phrase_other: The device sits at a first-floor desk.
+  phrase_explicit_unknown: Desk floor was not asked.
+  question: What does the memory record about desk floor?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true

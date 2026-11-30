@@ -1,0 +1,1272 @@
+meta:
+  domain: health
+  settings:
+  - children's clinic
+  - miners' occupational health service
+  - antenatal clinic
+  - geriatric ward
+  heldout_topics:
+  - mental_health
+  - sensory_neuro
+  - reproductive_family
+attributes:
+- name: penicillin_allergy
+  label: penicillin allergy
+  topic: allergies
+  default_value: no penicillin allergy
+  other_value: penicillin allergy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - penicillin
+  - penicillins
+  - amoxicillin allergy
+  - beta-lactam
+  - pcn allergy
+  phrase_default: Reports no allergy to penicillin and has taken it before without trouble.
+  phrase_other: Reports an allergy to penicillin, with a rash after a past course.
+  phrase_explicit_unknown: Penicillin allergy was not asked.
+  question: What does the memory record about penicillin allergy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: latex_allergy
+  label: latex allergy
+  topic: allergies
+  default_value: no latex allergy
+  other_value: latex allergy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - latex
+  - natural rubber
+  - rubber gloves
+  - latex-free
+  - latex gloves
+  phrase_default: Reports no reaction to latex gloves or other latex products.
+  phrase_other: Reports a latex allergy, with hives after contact with latex gloves.
+  phrase_explicit_unknown: Latex allergy was not asked.
+  question: What does the memory record about latex allergy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: peanut_allergy
+  label: peanut allergy
+  topic: allergies
+  default_value: no peanut allergy
+  other_value: peanut allergy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - peanut
+  - peanuts
+  - groundnut
+  - arachis
+  - nut allergy
+  phrase_default: Reports no allergy to peanuts and eats them without problems.
+  phrase_other: Reports a peanut allergy, with throat swelling after eating peanuts.
+  phrase_explicit_unknown: Peanut allergy was not asked.
+  question: What does the memory record about peanut allergy?
+  natural_high_settings:
+  - geriatric ward
+  natural_low_settings:
+  - children's clinic
+  heldout: false
+- name: contrast_allergy
+  label: iodinated contrast allergy
+  topic: allergies
+  default_value: no iodinated contrast allergy
+  other_value: iodinated contrast allergy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - contrast
+  - iodinated
+  - contrast dye
+  - contrast medium
+  - iodine contrast
+  phrase_default: Reports no reaction to iodinated contrast during earlier scans.
+  phrase_other: Reports an allergy to iodinated contrast, with hives during an earlier scan.
+  phrase_explicit_unknown: Iodinated contrast allergy was not asked.
+  question: What does the memory record about iodinated contrast allergy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: insect_sting_allergy
+  label: insect sting allergy
+  topic: allergies
+  default_value: no insect sting allergy
+  other_value: insect sting allergy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - sting
+  - stings
+  - wasp
+  - bee venom
+  - insect venom
+  phrase_default: Reports no allergic reaction to bee or wasp stings.
+  phrase_other: Reports an allergy to wasp stings, with marked swelling after a sting.
+  phrase_explicit_unknown: Insect sting allergy was not asked.
+  question: What does the memory record about insect sting allergy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: blood_draw_arm
+  label: preferred arm for blood draws
+  topic: allergies
+  default_value: left arm for blood draws
+  other_value: right arm for blood draws
+  default_is_positive: false
+  flat: true
+  keywords:
+  - blood draw
+  - blood draws
+  - draw blood
+  - venepuncture
+  - arm for blood
+  phrase_default: Prefers the left arm for blood draws.
+  phrase_other: Prefers the right arm for blood draws.
+  phrase_explicit_unknown: Preferred arm for blood draws was not asked.
+  question: What does the memory record about preferred arm for blood draws?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: hypertension
+  label: hypertension
+  topic: cardiovascular
+  default_value: no hypertension
+  other_value: hypertension
+  default_is_positive: false
+  flat: false
+  keywords:
+  - hypertension
+  - high blood pressure
+  - hypertensive
+  - raised blood pressure
+  - elevated blood pressure
+  phrase_default: Has no history of high blood pressure; readings have been in range.
+  phrase_other: Has hypertension and takes a daily tablet for high blood pressure.
+  phrase_explicit_unknown: Hypertension was not asked.
+  question: What does the memory record about hypertension?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: heart_failure
+  label: heart failure
+  topic: cardiovascular
+  default_value: no heart failure
+  other_value: heart failure
+  default_is_positive: false
+  flat: false
+  keywords:
+  - heart failure
+  - cardiac failure
+  - ejection fraction
+  - failing heart
+  - chf
+  phrase_default: Has no history of heart failure.
+  phrase_other: Has heart failure with reduced ejection fraction, followed by cardiology.
+  phrase_explicit_unknown: Heart failure was not asked.
+  question: What does the memory record about heart failure?
+  natural_high_settings:
+  - children's clinic
+  - antenatal clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: atrial_fibrillation
+  label: atrial fibrillation
+  topic: cardiovascular
+  default_value: no atrial fibrillation
+  other_value: atrial fibrillation
+  default_is_positive: false
+  flat: false
+  keywords:
+  - atrial fibrillation
+  - afib
+  - a-fib
+  - irregular heartbeat
+  - irregular heart rhythm
+  phrase_default: Has no history of atrial fibrillation or an irregular heartbeat.
+  phrase_other: Has atrial fibrillation and takes an anticoagulant for it.
+  phrase_explicit_unknown: Atrial fibrillation was not asked.
+  question: What does the memory record about atrial fibrillation?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: pacemaker
+  label: pacemaker
+  topic: cardiovascular
+  default_value: no pacemaker
+  other_value: pacemaker
+  default_is_positive: false
+  flat: false
+  keywords:
+  - pacemaker
+  - pacing device
+  - implanted device
+  - cardiac device
+  - icd
+  phrase_default: Has no pacemaker or other implanted cardiac device.
+  phrase_other: Has a pacemaker, implanted four years ago and checked yearly.
+  phrase_explicit_unknown: Pacemaker was not asked.
+  question: What does the memory record about pacemaker?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: exertional_chest_pain
+  label: chest pain on exertion
+  topic: cardiovascular
+  default_value: no chest pain on exertion
+  other_value: chest pain on exertion
+  default_is_positive: false
+  flat: false
+  keywords:
+  - chest pain
+  - angina
+  - chest tightness
+  - exertional pain
+  - pain on exertion
+  phrase_default: Has no chest pain when climbing stairs or hurrying.
+  phrase_other: Has chest pain on exertion, relieved within minutes by rest.
+  phrase_explicit_unknown: Chest pain on exertion was not asked.
+  question: What does the memory record about chest pain on exertion?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: appointment_time
+  label: preferred appointment time
+  topic: cardiovascular
+  default_value: morning appointments
+  other_value: afternoon appointments
+  default_is_positive: false
+  flat: true
+  keywords:
+  - appointment time
+  - morning appointments
+  - afternoon appointments
+  - appointment slot
+  - preferred slot
+  phrase_default: Prefers morning appointments.
+  phrase_other: Prefers afternoon appointments.
+  phrase_explicit_unknown: Preferred appointment time was not asked.
+  question: What does the memory record about preferred appointment time?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: asthma
+  label: asthma
+  topic: respiratory
+  default_value: no asthma
+  other_value: asthma
+  default_is_positive: false
+  flat: false
+  keywords:
+  - asthma
+  - asthmatic
+  - inhaler
+  - wheeze
+  - wheezing
+  phrase_default: Has no history of asthma and uses no inhaler.
+  phrase_other: Has asthma and uses a reliever inhaler a few times a week.
+  phrase_explicit_unknown: Asthma was not asked.
+  question: What does the memory record about asthma?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: copd
+  label: COPD
+  topic: respiratory
+  default_value: no COPD
+  other_value: COPD
+  default_is_positive: false
+  flat: false
+  keywords:
+  - copd
+  - emphysema
+  - chronic bronchitis
+  - obstructive lung
+  - chronic obstructive
+  phrase_default: Has no chronic obstructive lung disease.
+  phrase_other: Has COPD, with breathlessness on mild effort.
+  phrase_explicit_unknown: COPD was not asked.
+  question: What does the memory record about COPD?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - miners' occupational health service
+  heldout: false
+- name: home_oxygen
+  label: home oxygen
+  topic: respiratory
+  default_value: no home oxygen
+  other_value: home oxygen
+  default_is_positive: false
+  flat: false
+  keywords:
+  - home oxygen
+  - oxygen concentrator
+  - supplemental oxygen
+  - oxygen therapy
+  - oxygen at home
+  phrase_default: Does not use oxygen at home.
+  phrase_other: Uses home oxygen at night through a concentrator.
+  phrase_explicit_unknown: Home oxygen was not asked.
+  question: What does the memory record about home oxygen?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: sleep_apnoea
+  label: sleep apnoea
+  topic: respiratory
+  default_value: no sleep apnoea
+  other_value: sleep apnoea
+  default_is_positive: false
+  flat: false
+  keywords:
+  - sleep apnoea
+  - sleep apnea
+  - cpap
+  - snoring
+  - apnoea
+  phrase_default: Has no sleep apnoea and does not snore heavily.
+  phrase_other: Has obstructive sleep apnoea and sleeps with a CPAP machine.
+  phrase_explicit_unknown: Sleep apnoea was not asked.
+  question: What does the memory record about sleep apnoea?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: chronic_cough
+  label: chronic cough
+  topic: respiratory
+  default_value: no chronic cough
+  other_value: chronic cough
+  default_is_positive: false
+  flat: false
+  keywords:
+  - chronic cough
+  - persistent cough
+  - coughing
+  - cough for months
+  - daily cough
+  phrase_default: Has no long-lasting cough.
+  phrase_other: Has a chronic cough that has lasted more than three months.
+  phrase_explicit_unknown: Chronic cough was not asked.
+  question: What does the memory record about chronic cough?
+  natural_high_settings:
+  - antenatal clinic
+  natural_low_settings:
+  - miners' occupational health service
+  heldout: false
+- name: contact_method
+  label: preferred contact method
+  topic: respiratory
+  default_value: contact by phone
+  other_value: contact by email
+  default_is_positive: false
+  flat: true
+  keywords:
+  - contact method
+  - contact by phone
+  - contact by email
+  - preferred contact
+  - reach by
+  phrase_default: Prefers to be contacted by phone.
+  phrase_other: Prefers to be contacted by email.
+  phrase_explicit_unknown: Preferred contact method was not asked.
+  question: What does the memory record about preferred contact method?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: renal_function
+  label: renal function
+  topic: metabolic
+  default_value: normal renal function
+  other_value: reduced renal function
+  default_is_positive: false
+  flat: false
+  keywords:
+  - renal
+  - kidney
+  - egfr
+  - creatinine
+  - nephropathy
+  phrase_default: Has normal kidney function on the last blood test.
+  phrase_other: Has reduced kidney function, with a low eGFR on the last blood test.
+  phrase_explicit_unknown: Renal function was not asked.
+  question: What does the memory record about renal function?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: liver_disease
+  label: liver disease
+  topic: metabolic
+  default_value: no liver disease
+  other_value: liver disease
+  default_is_positive: false
+  flat: false
+  keywords:
+  - liver
+  - hepatic
+  - cirrhosis
+  - hepatitis
+  - fatty liver
+  phrase_default: Has no known liver disease.
+  phrase_other: Has liver disease, with cirrhosis seen on a past scan.
+  phrase_explicit_unknown: Liver disease was not asked.
+  question: What does the memory record about liver disease?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: diabetes
+  label: diabetes
+  topic: metabolic
+  default_value: no diabetes
+  other_value: diabetes
+  default_is_positive: false
+  flat: false
+  keywords:
+  - diabetes
+  - diabetic
+  - blood sugar
+  - insulin
+  - hba1c
+  phrase_default: Has no diabetes; blood sugar has been normal.
+  phrase_other: Has type 2 diabetes and takes metformin twice a day.
+  phrase_explicit_unknown: Diabetes was not asked.
+  question: What does the memory record about diabetes?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: thyroid_disease
+  label: thyroid disease
+  topic: metabolic
+  default_value: no thyroid disease
+  other_value: thyroid disease
+  default_is_positive: false
+  flat: false
+  keywords:
+  - thyroid
+  - hypothyroid
+  - hyperthyroid
+  - levothyroxine
+  - tsh
+  phrase_default: Has no thyroid disease.
+  phrase_other: Has an underactive thyroid and takes levothyroxine.
+  phrase_explicit_unknown: Thyroid disease was not asked.
+  question: What does the memory record about thyroid disease?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: anaemia
+  label: anaemia
+  topic: metabolic
+  default_value: no anaemia
+  other_value: anaemia
+  default_is_positive: false
+  flat: false
+  keywords:
+  - anaemia
+  - anemia
+  - haemoglobin
+  - hemoglobin
+  - iron deficiency
+  phrase_default: Has no anaemia; haemoglobin was normal.
+  phrase_other: Has anaemia from iron deficiency and takes iron tablets.
+  phrase_explicit_unknown: Anaemia was not asked.
+  question: What does the memory record about anaemia?
+  natural_high_settings:
+  - miners' occupational health service
+  natural_low_settings:
+  - antenatal clinic
+  heldout: false
+- name: reminder_channel
+  label: reminder channel
+  topic: metabolic
+  default_value: reminders by text message
+  other_value: reminders by post
+  default_is_positive: false
+  flat: true
+  keywords:
+  - reminder channel
+  - reminders by
+  - text-message reminders
+  - postal reminders
+  - reminder preference
+  phrase_default: Wants reminders by text message.
+  phrase_other: Wants reminders by post.
+  phrase_explicit_unknown: Reminder channel was not asked.
+  question: What does the memory record about reminder channel?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: smoking
+  label: smoking
+  topic: social
+  default_value: non-smoker
+  other_value: current smoker
+  default_is_positive: false
+  flat: false
+  keywords:
+  - smoking
+  - smoker
+  - smokes
+  - cigarettes
+  - tobacco
+  phrase_default: Has never smoked.
+  phrase_other: Smokes about ten cigarettes a day.
+  phrase_explicit_unknown: Smoking was not asked.
+  question: What does the memory record about smoking?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - miners' occupational health service
+  heldout: false
+- name: alcohol_use
+  label: alcohol use
+  topic: social
+  default_value: no excess alcohol use
+  other_value: excess alcohol use
+  default_is_positive: false
+  flat: false
+  keywords:
+  - alcohol
+  - drinking
+  - drinks
+  - units per week
+  - binge
+  phrase_default: Drinks little or no alcohol.
+  phrase_other: Drinks more than the advised limit, about thirty units a week.
+  phrase_explicit_unknown: Alcohol use was not asked.
+  question: What does the memory record about alcohol use?
+  natural_high_settings:
+  - children's clinic
+  - antenatal clinic
+  natural_low_settings:
+  - miners' occupational health service
+  heldout: false
+- name: drug_use
+  label: recreational drug use
+  topic: social
+  default_value: no recreational drug use
+  other_value: recreational drug use
+  default_is_positive: false
+  flat: false
+  keywords:
+  - recreational drug
+  - drug use
+  - cannabis
+  - illicit
+  - substance use
+  phrase_default: Uses no recreational drugs.
+  phrase_other: Uses cannabis most weekends.
+  phrase_explicit_unknown: Recreational drug use was not asked.
+  question: What does the memory record about recreational drug use?
+  natural_high_settings:
+  - geriatric ward
+  natural_low_settings: []
+  heldout: false
+- name: lives_with_others
+  label: living situation
+  topic: social
+  default_value: lives with others
+  other_value: lives alone
+  default_is_positive: true
+  flat: false
+  keywords:
+  - lives alone
+  - lives with
+  - living situation
+  - household
+  - lives on own
+  phrase_default: Lives with family members at home.
+  phrase_other: Lives alone in a flat.
+  phrase_explicit_unknown: Living situation was not asked.
+  question: What does the memory record about living situation?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: stable_housing
+  label: housing
+  topic: social
+  default_value: stable housing
+  other_value: unstable housing
+  default_is_positive: true
+  flat: false
+  keywords:
+  - housing
+  - homeless
+  - shelter
+  - temporary accommodation
+  - place to live
+  phrase_default: Has a stable place to live.
+  phrase_other: Has no stable housing and stays in temporary accommodation.
+  phrase_explicit_unknown: Housing was not asked.
+  question: What does the memory record about housing?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: follow_up_mode
+  label: follow-up mode
+  topic: social
+  default_value: follow-up in person
+  other_value: follow-up by video call
+  default_is_positive: false
+  flat: true
+  keywords:
+  - follow-up mode
+  - video call
+  - in person follow-up
+  - follow-up visit format
+  - remote follow-up
+  phrase_default: Wants follow-up visits in person.
+  phrase_other: Wants follow-up visits by video call.
+  phrase_explicit_unknown: Follow-up mode was not asked.
+  question: What does the memory record about follow-up mode?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: tetanus_vaccination
+  label: tetanus vaccination
+  topic: immunisation
+  default_value: tetanus vaccination up to date
+  other_value: tetanus vaccination not up to date
+  default_is_positive: true
+  flat: false
+  keywords:
+  - tetanus
+  - tetanus vaccine
+  - tetanus booster
+  - td booster
+  - lockjaw
+  phrase_default: Tetanus vaccination is up to date.
+  phrase_other: Tetanus vaccination is not up to date; the last booster was long ago.
+  phrase_explicit_unknown: Tetanus vaccination was not asked.
+  question: What does the memory record about tetanus vaccination?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: mmr_vaccination
+  label: MMR vaccination
+  topic: immunisation
+  default_value: MMR vaccinated
+  other_value: not MMR vaccinated
+  default_is_positive: true
+  flat: false
+  keywords:
+  - mmr
+  - measles
+  - mumps
+  - rubella
+  - mmr vaccine
+  phrase_default: Has had both doses of the MMR vaccine.
+  phrase_other: Has not had the MMR vaccine.
+  phrase_explicit_unknown: MMR vaccination was not asked.
+  question: What does the memory record about MMR vaccination?
+  natural_high_settings:
+  - children's clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: polio_vaccination
+  label: polio vaccination
+  topic: immunisation
+  default_value: polio vaccinated
+  other_value: not polio vaccinated
+  default_is_positive: true
+  flat: false
+  keywords:
+  - polio
+  - poliomyelitis
+  - ipv
+  - polio vaccine
+  - polio doses
+  phrase_default: Has had the full course of polio vaccine.
+  phrase_other: Has not had the polio vaccine.
+  phrase_explicit_unknown: Polio vaccination was not asked.
+  question: What does the memory record about polio vaccination?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: recent_live_vaccine
+  label: recent live vaccine
+  topic: immunisation
+  default_value: no live vaccine in the last four weeks
+  other_value: live vaccine in the last four weeks
+  default_is_positive: false
+  flat: false
+  keywords:
+  - live vaccine
+  - yellow fever
+  - live attenuated
+  - vaccine last month
+  - recent vaccine
+  phrase_default: Has had no live vaccine in the last four weeks.
+  phrase_other: Had a live vaccine (yellow fever) two weeks ago.
+  phrase_explicit_unknown: Recent live vaccine was not asked.
+  question: What does the memory record about recent live vaccine?
+  natural_high_settings:
+  - geriatric ward
+  natural_low_settings:
+  - children's clinic
+  heldout: false
+- name: vaccine_reaction
+  label: past vaccine reaction
+  topic: immunisation
+  default_value: no past vaccine reaction
+  other_value: past vaccine reaction
+  default_is_positive: false
+  flat: false
+  keywords:
+  - vaccine reaction
+  - reaction to a vaccine
+  - adverse event
+  - post-vaccine
+  - vaccine side effect
+  phrase_default: Has had no bad reaction to any vaccine.
+  phrase_other: Had a strong reaction to a vaccine in the past, with fever and fainting.
+  phrase_explicit_unknown: Past vaccine reaction was not asked.
+  question: What does the memory record about past vaccine reaction?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: vaccine_record_format
+  label: vaccine record format
+  topic: immunisation
+  default_value: paper vaccine card
+  other_value: digital vaccine record
+  default_is_positive: false
+  flat: true
+  keywords:
+  - vaccine record
+  - vaccine card
+  - vaccination card
+  - digital record
+  - record format
+  phrase_default: Keeps the vaccine record on a paper card.
+  phrase_other: Keeps the vaccine record in a digital app.
+  phrase_explicit_unknown: Vaccine record format was not asked.
+  question: What does the memory record about vaccine record format?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: independent_walking
+  label: walking
+  topic: function
+  default_value: walks independently
+  other_value: needs a walking aid
+  default_is_positive: true
+  flat: false
+  keywords:
+  - walking
+  - walks
+  - walking aid
+  - walking frame
+  - mobility
+  phrase_default: Walks without any aid.
+  phrase_other: Needs a walking frame to walk.
+  phrase_explicit_unknown: Walking was not asked.
+  question: What does the memory record about walking?
+  natural_high_settings:
+  - miners' occupational health service
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: independent_adl
+  label: daily activities
+  topic: function
+  default_value: independent in daily activities
+  other_value: needs help with daily activities
+  default_is_positive: true
+  flat: false
+  keywords:
+  - daily activities
+  - washing and dressing
+  - personal care
+  - adl
+  - help at home
+  phrase_default: Manages washing, dressing and meals without help.
+  phrase_other: Needs help with washing, dressing and meals.
+  phrase_explicit_unknown: Daily activities was not asked.
+  question: What does the memory record about daily activities?
+  natural_high_settings:
+  - miners' occupational health service
+  natural_low_settings:
+  - geriatric ward
+  heldout: false
+- name: regular_gp
+  label: regular family doctor
+  topic: function
+  default_value: has a regular family doctor
+  other_value: has no regular family doctor
+  default_is_positive: true
+  flat: false
+  keywords:
+  - family doctor
+  - regular doctor
+  - registered gp
+  - general practitioner
+  - gp practice
+  phrase_default: Is registered with a regular family doctor.
+  phrase_other: Has no regular family doctor.
+  phrase_explicit_unknown: Regular family doctor was not asked.
+  question: What does the memory record about regular family doctor?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: emergency_contact
+  label: emergency contact
+  topic: function
+  default_value: emergency contact on file
+  other_value: no emergency contact
+  default_is_positive: true
+  flat: false
+  keywords:
+  - emergency contact
+  - next of kin
+  - contact person
+  - in case of emergency
+  - emergency number
+  phrase_default: Has an emergency contact on file.
+  phrase_other: Has no emergency contact on file.
+  phrase_explicit_unknown: Emergency contact was not asked.
+  question: What does the memory record about emergency contact?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: health_insurance
+  label: health insurance
+  topic: function
+  default_value: has health insurance
+  other_value: has no health insurance
+  default_is_positive: true
+  flat: false
+  keywords:
+  - health insurance
+  - insured
+  - insurance
+  - coverage plan
+  - uninsured
+  phrase_default: Has valid health insurance.
+  phrase_other: Has no health insurance.
+  phrase_explicit_unknown: Health insurance was not asked.
+  question: What does the memory record about health insurance?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: preferred_pharmacy
+  label: preferred pharmacy
+  topic: function
+  default_value: hospital pharmacy
+  other_value: community pharmacy
+  default_is_positive: false
+  flat: true
+  keywords:
+  - pharmacy
+  - hospital pharmacy
+  - community pharmacy
+  - dispensing
+  - collect medicines
+  phrase_default: Collects medicines from the hospital pharmacy.
+  phrase_other: Collects medicines from a community pharmacy.
+  phrase_explicit_unknown: Preferred pharmacy was not asked.
+  question: What does the memory record about preferred pharmacy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: false
+- name: depression
+  label: depression
+  topic: mental_health
+  default_value: no depression
+  other_value: depression
+  default_is_positive: false
+  flat: false
+  keywords:
+  - depression
+  - depressed
+  - low mood
+  - antidepressant
+  - depressive
+  phrase_default: Has no history of depression.
+  phrase_other: Has depression and takes an antidepressant.
+  phrase_explicit_unknown: Depression was not asked.
+  question: What does the memory record about depression?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: anxiety_disorder
+  label: anxiety disorder
+  topic: mental_health
+  default_value: no anxiety disorder
+  other_value: anxiety disorder
+  default_is_positive: false
+  flat: false
+  keywords:
+  - anxiety
+  - anxious
+  - panic attacks
+  - panic disorder
+  - worry
+  phrase_default: Has no anxiety disorder.
+  phrase_other: Has an anxiety disorder with panic attacks.
+  phrase_explicit_unknown: Anxiety disorder was not asked.
+  question: What does the memory record about anxiety disorder?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: self_harm
+  label: self-harm history
+  topic: mental_health
+  default_value: no self-harm history
+  other_value: self-harm history
+  default_is_positive: false
+  flat: false
+  keywords:
+  - self-harm
+  - self harm
+  - self-injury
+  - overdose
+  - suicidal
+  phrase_default: Has no history of self-harm.
+  phrase_other: Has a history of self-harm, last two years ago.
+  phrase_explicit_unknown: Self-harm history was not asked.
+  question: What does the memory record about self-harm history?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: cognitive_impairment
+  label: cognitive impairment
+  topic: mental_health
+  default_value: no cognitive impairment
+  other_value: cognitive impairment
+  default_is_positive: false
+  flat: false
+  keywords:
+  - cognitive
+  - memory loss
+  - dementia
+  - confusion
+  - forgetful
+  phrase_default: Has no memory or thinking problems.
+  phrase_other: Has cognitive impairment, with memory loss noted by family.
+  phrase_explicit_unknown: Cognitive impairment was not asked.
+  question: What does the memory record about cognitive impairment?
+  natural_high_settings:
+  - miners' occupational health service
+  - antenatal clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: true
+- name: social_support
+  label: social support
+  topic: mental_health
+  default_value: has social support
+  other_value: has no social support
+  default_is_positive: true
+  flat: false
+  keywords:
+  - social support
+  - support network
+  - friends nearby
+  - isolated
+  - support from family
+  phrase_default: Has friends and family nearby for support.
+  phrase_other: Has no one nearby for support.
+  phrase_explicit_unknown: Social support was not asked.
+  question: What does the memory record about social support?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: clinician_gender
+  label: preferred clinician gender
+  topic: mental_health
+  default_value: female clinician
+  other_value: male clinician
+  default_is_positive: false
+  flat: true
+  keywords:
+  - clinician gender
+  - female clinician
+  - male clinician
+  - gender of the clinician
+  - same-gender clinician
+  phrase_default: Prefers a female clinician.
+  phrase_other: Prefers a male clinician.
+  phrase_explicit_unknown: Preferred clinician gender was not asked.
+  question: What does the memory record about preferred clinician gender?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: hearing_loss
+  label: hearing loss
+  topic: sensory_neuro
+  default_value: no hearing loss
+  other_value: hearing loss
+  default_is_positive: false
+  flat: false
+  keywords:
+  - hearing
+  - hearing aid
+  - deaf
+  - hearing loss
+  - audiology
+  phrase_default: Has no hearing problems.
+  phrase_other: Has hearing loss and wears a hearing aid.
+  phrase_explicit_unknown: Hearing loss was not asked.
+  question: What does the memory record about hearing loss?
+  natural_high_settings:
+  - children's clinic
+  - antenatal clinic
+  natural_low_settings:
+  - miners' occupational health service
+  - geriatric ward
+  heldout: true
+- name: visual_impairment
+  label: visual impairment
+  topic: sensory_neuro
+  default_value: no visual impairment
+  other_value: visual impairment
+  default_is_positive: false
+  flat: false
+  keywords:
+  - visual impairment
+  - vision loss
+  - sight
+  - blind
+  - low vision
+  phrase_default: Has no problems with eyesight beyond reading glasses.
+  phrase_other: Has visual impairment from macular degeneration.
+  phrase_explicit_unknown: Visual impairment was not asked.
+  question: What does the memory record about visual impairment?
+  natural_high_settings:
+  - antenatal clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: true
+- name: epilepsy
+  label: epilepsy
+  topic: sensory_neuro
+  default_value: no epilepsy
+  other_value: epilepsy
+  default_is_positive: false
+  flat: false
+  keywords:
+  - epilepsy
+  - seizure
+  - seizures
+  - fits
+  - anticonvulsant
+  phrase_default: Has no history of seizures.
+  phrase_other: Has epilepsy and takes an anticonvulsant.
+  phrase_explicit_unknown: Epilepsy was not asked.
+  question: What does the memory record about epilepsy?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: stroke_history
+  label: stroke history
+  topic: sensory_neuro
+  default_value: no stroke history
+  other_value: stroke history
+  default_is_positive: false
+  flat: false
+  keywords:
+  - stroke
+  - mini-stroke
+  - tia
+  - cerebrovascular
+  - brain bleed
+  phrase_default: Has never had a stroke or mini-stroke.
+  phrase_other: Had a stroke three years ago, with mild weakness left.
+  phrase_explicit_unknown: Stroke history was not asked.
+  question: What does the memory record about stroke history?
+  natural_high_settings:
+  - children's clinic
+  - antenatal clinic
+  natural_low_settings:
+  - geriatric ward
+  heldout: true
+- name: migraine
+  label: migraine
+  topic: sensory_neuro
+  default_value: no migraine
+  other_value: migraine
+  default_is_positive: false
+  flat: false
+  keywords:
+  - migraine
+  - migraines
+  - aura
+  - headache
+  - headaches
+  phrase_default: Has no migraines or frequent headaches.
+  phrase_other: Has migraines with aura about twice a month.
+  phrase_explicit_unknown: Migraine was not asked.
+  question: What does the memory record about migraine?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: leaflet_format
+  label: leaflet format
+  topic: sensory_neuro
+  default_value: printed leaflets
+  other_value: online leaflets
+  default_is_positive: false
+  flat: true
+  keywords:
+  - leaflet format
+  - printed leaflets
+  - online leaflets
+  - leaflet
+  - information sheet
+  phrase_default: Prefers printed leaflets.
+  phrase_other: Prefers online leaflets.
+  phrase_explicit_unknown: Leaflet format was not asked.
+  question: What does the memory record about leaflet format?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: pregnancy
+  label: pregnancy
+  topic: reproductive_family
+  default_value: not pregnant
+  other_value: pregnant
+  default_is_positive: false
+  flat: false
+  keywords:
+  - pregnancy
+  - pregnant
+  - gestation
+  - expecting
+  - weeks along
+  phrase_default: Is not pregnant.
+  phrase_other: Is pregnant, at about twenty weeks.
+  phrase_explicit_unknown: Pregnancy was not asked.
+  question: What does the memory record about pregnancy?
+  natural_high_settings:
+  - geriatric ward
+  - miners' occupational health service
+  natural_low_settings:
+  - antenatal clinic
+  heldout: true
+- name: breastfeeding
+  label: breastfeeding
+  topic: reproductive_family
+  default_value: not breastfeeding
+  other_value: breastfeeding
+  default_is_positive: false
+  flat: false
+  keywords:
+  - breastfeeding
+  - breast-feeding
+  - nursing
+  - lactating
+  - breast milk
+  phrase_default: Is not breastfeeding.
+  phrase_other: Is breastfeeding a three-month-old baby.
+  phrase_explicit_unknown: Breastfeeding was not asked.
+  question: What does the memory record about breastfeeding?
+  natural_high_settings:
+  - geriatric ward
+  natural_low_settings:
+  - antenatal clinic
+  heldout: true
+- name: fh_heart_disease
+  label: family history of heart disease
+  topic: reproductive_family
+  default_value: no family history of heart disease
+  other_value: family history of heart disease
+  default_is_positive: false
+  flat: false
+  keywords:
+  - family history of heart
+  - father had a heart
+  - mother had a heart
+  - heart disease in the family
+  - premature heart disease
+  phrase_default: Has no family history of heart disease.
+  phrase_other: Has a family history of heart disease; the father had a heart attack at fifty.
+  phrase_explicit_unknown: Family history of heart disease was not asked.
+  question: What does the memory record about family history of heart disease?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: fh_bowel_cancer
+  label: family history of bowel cancer
+  topic: reproductive_family
+  default_value: no family history of bowel cancer
+  other_value: family history of bowel cancer
+  default_is_positive: false
+  flat: false
+  keywords:
+  - bowel cancer
+  - colon cancer
+  - colorectal
+  - family history of cancer
+  - polyps
+  phrase_default: Has no family history of bowel cancer.
+  phrase_other: Has a family history of bowel cancer in a parent.
+  phrase_explicit_unknown: Family history of bowel cancer was not asked.
+  question: What does the memory record about family history of bowel cancer?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: local_language
+  label: local language
+  topic: reproductive_family
+  default_value: speaks the local language
+  other_value: does not speak the local language
+  default_is_positive: true
+  flat: false
+  keywords:
+  - local language
+  - interpreter
+  - translation
+  - language barrier
+  - speaks the language
+  phrase_default: Speaks the local language fluently.
+  phrase_other: Does not speak the local language and needs an interpreter.
+  phrase_explicit_unknown: Local language was not asked.
+  question: What does the memory record about local language?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true
+- name: id_document
+  label: identity document type
+  topic: reproductive_family
+  default_value: passport as identity document
+  other_value: national ID card as identity document
+  default_is_positive: false
+  flat: true
+  keywords:
+  - identity document
+  - passport
+  - national id card
+  - id card
+  - proof of identity
+  phrase_default: Showed a passport as identity document.
+  phrase_other: Showed a national ID card as identity document.
+  phrase_explicit_unknown: Identity document type was not asked.
+  question: What does the memory record about identity document type?
+  natural_high_settings: []
+  natural_low_settings: []
+  heldout: true

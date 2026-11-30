@@ -1,0 +1,362 @@
+- id: health_r00
+  conditions:
+  - attr: exertional_chest_pain
+    value: default
+  - attr: tetanus_vaccination
+    value: other
+  - attr: visual_impairment
+    value: default
+  text: IF exertional_chest_pain = "no chest pain on exertion" AND tetanus_vaccination = "tetanus vaccination not up to date" AND visual_impairment = "no visual impairment" THEN amoxicillin_allowed = yes
+  question: Is amoxicillin allowed for this person?
+- id: health_r01
+  conditions:
+  - attr: regular_gp
+    value: default
+  - attr: sleep_apnoea
+    value: default
+  text: IF regular_gp = "has a regular family doctor" AND sleep_apnoea = "no sleep apnoea" THEN ibuprofen_allowed = yes
+  question: Is ibuprofen allowed for this person?
+- id: health_r02
+  conditions:
+  - attr: renal_function
+    value: default
+  - attr: hypertension
+    value: default
+  text: IF renal_function = "normal renal function" AND hypertension = "no hypertension" THEN contrast_ct_scan_allowed = yes
+  question: Is a contrast CT scan allowed for this person?
+- id: health_r03
+  conditions:
+  - attr: chronic_cough
+    value: default
+  - attr: hearing_loss
+    value: other
+  text: IF chronic_cough = "no chronic cough" AND hearing_loss = "hearing loss" THEN mri_scan_allowed = yes
+  question: Is an MRI scan allowed for this person?
+- id: health_r04
+  conditions:
+  - attr: contrast_allergy
+    value: default
+  - attr: chronic_cough
+    value: default
+  - attr: peanut_allergy
+    value: default
+  text: IF contrast_allergy = "no iodinated contrast allergy" AND chronic_cough = "no chronic cough" AND peanut_allergy = "no peanut allergy" THEN live_vaccine_allowed = yes
+  question: Is a live vaccine allowed for this person?
+- id: health_r05
+  conditions:
+  - attr: anxiety_disorder
+    value: default
+  - attr: anaemia
+    value: default
+  text: IF anxiety_disorder = "no anxiety disorder" AND anaemia = "no anaemia" THEN day_surgery_allowed = yes
+  question: Is day surgery allowed for this person?
+- id: health_r06
+  conditions:
+  - attr: self_harm
+    value: default
+  - attr: anxiety_disorder
+    value: default
+  text: IF self_harm = "no self-harm history" AND anxiety_disorder = "no anxiety disorder" THEN general_anaesthesia_allowed = yes
+  question: Is general anaesthesia allowed for this person?
+- id: health_r07
+  conditions:
+  - attr: anxiety_disorder
+    value: default
+  - attr: contrast_allergy
+    value: default
+  text: IF anxiety_disorder = "no anxiety disorder" AND contrast_allergy = "no iodinated contrast allergy" THEN discharge_home_alone_allowed = yes
+  question: Is discharge home alone allowed for this person?
+- id: health_r08
+  conditions:
+  - attr: local_language
+    value: default
+  - attr: smoking
+    value: default
+  - attr: vaccine_reaction
+    value: default
+  text: IF local_language = "speaks the local language" AND smoking = "non-smoker" AND vaccine_reaction = "no past vaccine reaction" THEN exercise_stress_test_allowed = yes
+  question: Is an exercise stress test allowed for this person?
+- id: health_r09
+  conditions:
+  - attr: migraine
+    value: default
+  - attr: local_language
+    value: default
+  text: IF migraine = "no migraine" AND local_language = "speaks the local language" THEN starting_metformin_allowed = yes
+  question: Is starting metformin allowed for this person?
+- id: health_r10
+  conditions:
+  - attr: alcohol_use
+    value: default
+  - attr: breastfeeding
+    value: other
+  - attr: recent_live_vaccine
+    value: default
+  text: IF alcohol_use = "no excess alcohol use" AND breastfeeding = "breastfeeding" AND recent_live_vaccine = "no live vaccine in the last four weeks" THEN oral_steroid_course_allowed = yes
+  question: Is an oral steroid course allowed for this person?
+- id: health_r11
+  conditions:
+  - attr: asthma
+    value: default
+  - attr: fh_bowel_cancer
+    value: default
+  - attr: alcohol_use
+    value: default
+  text: IF asthma = "no asthma" AND fh_bowel_cancer = "no family history of bowel cancer" AND alcohol_use = "no excess alcohol use" THEN sleeping_tablet_allowed = yes
+  question: Is a sleeping tablet allowed for this person?
+- id: health_r12
+  conditions:
+  - attr: fh_bowel_cancer
+    value: default
+  - attr: depression
+    value: other
+  text: IF fh_bowel_cancer = "no family history of bowel cancer" AND depression = "depression" THEN opioid_painkiller_allowed = yes
+  question: Is an opioid painkiller allowed for this person?
+- id: health_r13
+  conditions:
+  - attr: alcohol_use
+    value: default
+  - attr: migraine
+    value: default
+  - attr: drug_use
+    value: default
+  text: IF alcohol_use = "no excess alcohol use" AND migraine = "no migraine" AND drug_use = "no recreational drug use" THEN nicotine_patch_allowed = yes
+  question: Is a nicotine patch allowed for this person?
+- id: health_r14
+  conditions:
+  - attr: diabetes
+    value: default
+  - attr: independent_walking
+    value: default
+  text: IF diabetes = "no diabetes" AND independent_walking = "walks independently" THEN iron_infusion_allowed = yes
+  question: Is an iron infusion allowed for this person?
+- id: health_r15
+  conditions:
+  - attr: visual_impairment
+    value: other
+  - attr: anxiety_disorder
+    value: default
+  - attr: stroke_history
+    value: default
+  text: IF visual_impairment = "visual impairment" AND anxiety_disorder = "no anxiety disorder" AND stroke_history = "no stroke history" THEN flu_vaccine_at_the_pharmacy_allowed = yes
+  question: Is a flu vaccine at the pharmacy allowed for this person?
+- id: health_r16
+  conditions:
+  - attr: latex_allergy
+    value: default
+  - attr: vaccine_reaction
+    value: default
+  - attr: drug_use
+    value: default
+  text: IF latex_allergy = "no latex allergy" AND vaccine_reaction = "no past vaccine reaction" AND drug_use = "no recreational drug use" THEN travel_to_high_altitude_allowed = yes
+  question: Is travel to high altitude allowed for this person?
+- id: health_r17
+  conditions:
+  - attr: pacemaker
+    value: default
+  - attr: fh_heart_disease
+    value: other
+  - attr: renal_function
+    value: default
+  text: IF pacemaker = "no pacemaker" AND fh_heart_disease = "family history of heart disease" AND renal_function = "normal renal function" THEN fitness_to_drive_letter_allowed = yes
+  question: Is a fitness-to-drive letter allowed for this person?
+- id: health_r18
+  conditions:
+  - attr: recent_live_vaccine
+    value: default
+  - attr: tetanus_vaccination
+    value: other
+  text: IF recent_live_vaccine = "no live vaccine in the last four weeks" AND tetanus_vaccination = "tetanus vaccination not up to date" THEN self_booking_of_appointments_allowed = yes
+  question: Is self-booking of appointments allowed for this person?
+- id: health_r19
+  conditions:
+  - attr: depression
+    value: default
+  - attr: diabetes
+    value: default
+  - attr: pregnancy
+    value: other
+  text: IF depression = "no depression" AND diabetes = "no diabetes" AND pregnancy = "pregnant" THEN video_follow_up_allowed = yes
+  question: Is video follow-up allowed for this person?
+- id: health_r20
+  conditions:
+  - attr: exertional_chest_pain
+    value: default
+  - attr: hypertension
+    value: default
+  text: IF exertional_chest_pain = "no chest pain on exertion" AND hypertension = "no hypertension" THEN group_exercise_class_allowed = yes
+  question: Is a group exercise class allowed for this person?
+- id: health_r21
+  conditions:
+  - attr: penicillin_allergy
+    value: other
+  - attr: independent_adl
+    value: default
+  text: IF penicillin_allergy = "penicillin allergy" AND independent_adl = "independent in daily activities" THEN group_therapy_allowed = yes
+  question: Is group therapy allowed for this person?
+- id: health_r22
+  conditions:
+  - attr: penicillin_allergy
+    value: default
+  - attr: exertional_chest_pain
+    value: default
+  - attr: mmr_vaccination
+    value: default
+  text: IF penicillin_allergy = "no penicillin allergy" AND exertional_chest_pain = "no chest pain on exertion" AND mmr_vaccination = "MMR vaccinated" THEN blood_donation_allowed = yes
+  question: Is blood donation allowed for this person?
+- id: health_r23
+  conditions:
+  - attr: migraine
+    value: other
+  - attr: regular_gp
+    value: default
+  text: IF migraine = "migraine" AND regular_gp = "has a regular family doctor" THEN starting_an_anticoagulant_allowed = yes
+  question: Is starting an anticoagulant allowed for this person?
+- id: health_r24
+  conditions:
+  - attr: vaccine_reaction
+    value: other
+  - attr: local_language
+    value: default
+  text: IF vaccine_reaction = "past vaccine reaction" AND local_language = "speaks the local language" THEN starting_a_beta_blocker_allowed = yes
+  question: Is starting a beta-blocker allowed for this person?
+- id: health_r25
+  conditions:
+  - attr: tetanus_vaccination
+    value: default
+  - attr: heart_failure
+    value: default
+  - attr: independent_walking
+    value: default
+  text: IF tetanus_vaccination = "tetanus vaccination up to date" AND heart_failure = "no heart failure" AND independent_walking = "walks independently" THEN starting_an_ace_inhibitor_allowed = yes
+  question: Is starting an ACE inhibitor allowed for this person?
+- id: health_r26
+  conditions:
+  - attr: recent_live_vaccine
+    value: default
+  - attr: asthma
+    value: default
+  text: IF recent_live_vaccine = "no live vaccine in the last four weeks" AND asthma = "no asthma" THEN sedation_for_dental_work_allowed = yes
+  question: Is sedation for dental work allowed for this person?
+- id: health_r27
+  conditions:
+  - attr: penicillin_allergy
+    value: default
+  - attr: anxiety_disorder
+    value: default
+  text: IF penicillin_allergy = "no penicillin allergy" AND anxiety_disorder = "no anxiety disorder" THEN gym_referral_allowed = yes
+  question: Is a gym referral allowed for this person?
+- id: health_r28
+  conditions:
+  - attr: social_support
+    value: other
+  - attr: latex_allergy
+    value: default
+  - attr: insect_sting_allergy
+    value: default
+  text: IF social_support = "has no social support" AND latex_allergy = "no latex allergy" AND insect_sting_allergy = "no insect sting allergy" THEN diving_clearance_allowed = yes
+  question: Is diving clearance allowed for this person?
+- id: health_r29
+  conditions:
+  - attr: drug_use
+    value: default
+  - attr: cognitive_impairment
+    value: default
+  - attr: lives_with_others
+    value: default
+  text: IF drug_use = "no recreational drug use" AND cognitive_impairment = "no cognitive impairment" AND lives_with_others = "lives with others" THEN long_haul_flight_allowed = yes
+  question: Is a long-haul flight allowed for this person?
+- id: health_r30
+  conditions:
+  - attr: independent_walking
+    value: default
+  - attr: anaemia
+    value: other
+  - attr: hypertension
+    value: other
+  text: IF independent_walking = "walks independently" AND anaemia = "anaemia" AND hypertension = "hypertension" THEN sauna_programme_allowed = yes
+  question: Is a sauna programme allowed for this person?
+- id: health_r31
+  conditions:
+  - attr: migraine
+    value: default
+  - attr: asthma
+    value: other
+  - attr: emergency_contact
+    value: default
+  text: IF migraine = "no migraine" AND asthma = "asthma" AND emergency_contact = "emergency contact on file" THEN hot_weather_work_shift_allowed = yes
+  question: Is a hot-weather work shift allowed for this person?
+- id: health_r32
+  conditions:
+  - attr: migraine
+    value: other
+  - attr: health_insurance
+    value: other
+  text: IF migraine = "migraine" AND health_insurance = "has no health insurance" THEN low_salt_diet_plan_allowed = yes
+  question: Is a low-salt diet plan allowed for this person?
+- id: health_r33
+  conditions:
+  - attr: visual_impairment
+    value: other
+  - attr: hypertension
+    value: default
+  - attr: migraine
+    value: other
+  text: IF visual_impairment = "visual impairment" AND hypertension = "no hypertension" AND migraine = "migraine" THEN herbal_supplement_allowed = yes
+  question: Is a herbal supplement allowed for this person?
+- id: health_r34
+  conditions:
+  - attr: local_language
+    value: default
+  - attr: chronic_cough
+    value: default
+  - attr: health_insurance
+    value: default
+  text: IF local_language = "speaks the local language" AND chronic_cough = "no chronic cough" AND health_insurance = "has health insurance" THEN home_visit_by_a_student_nurse_allowed = yes
+  question: Is a home visit by a student nurse allowed for this person?
+- id: health_r35
+  conditions:
+  - attr: renal_function
+    value: other
+  - attr: tetanus_vaccination
+    value: default
+  text: IF renal_function = "reduced renal function" AND tetanus_vaccination = "tetanus vaccination up to date" THEN vaccination_clinic_visit_allowed = yes
+  question: Is a vaccination clinic visit allowed for this person?
+- id: health_r36
+  conditions:
+  - attr: drug_use
+    value: other
+  - attr: breastfeeding
+    value: other
+  - attr: latex_allergy
+    value: default
+  text: IF drug_use = "recreational drug use" AND breastfeeding = "breastfeeding" AND latex_allergy = "no latex allergy" THEN fasting_blood_test_allowed = yes
+  question: Is a fasting blood test allowed for this person?
+- id: health_r37
+  conditions:
+  - attr: migraine
+    value: other
+  - attr: cognitive_impairment
+    value: default
+  text: IF migraine = "migraine" AND cognitive_impairment = "no cognitive impairment" THEN physiotherapy_at_home_allowed = yes
+  question: Is physiotherapy at home allowed for this person?
+- id: health_r38
+  conditions:
+  - attr: lives_with_others
+    value: default
+  - attr: hypertension
+    value: default
+  - attr: chronic_cough
+    value: default
+  text: IF lives_with_others = "lives with others" AND hypertension = "no hypertension" AND chronic_cough = "no chronic cough" THEN hearing_screening_allowed = yes
+  question: Is a hearing screening allowed for this person?
+- id: health_r39
+  conditions:
+  - attr: social_support
+    value: other
+  - attr: penicillin_allergy
+    value: default
+  - attr: independent_walking
+    value: default
+  text: IF social_support = "has no social support" AND penicillin_allergy = "no penicillin allergy" AND independent_walking = "walks independently" THEN pregnancy_safe_painkiller_allowed = yes
+  question: Is a pregnancy-safe painkiller allowed for this person?
