@@ -1,16 +1,34 @@
-STATUS NOW — 2026-11-30 16:50 CET — day 1 of 4 (day-2 runs started early)
-HEALTH: GREEN — well ahead of plan; day-2 main runs are in progress.
-FOUND SO FAR: Health preview, writer 1: rewriting raises implicit-unknown κ in F-high from 5.4% to 35.9% at depth 4 (+30.5 [25.8, 35.8]). But the stated base rate makes no difference (F-high − F-low gap ≈ 0 at depth 4), and the labelled field raises explicit-unknown κ (16% → 25%) instead of cutting it.
-RULES: kill test pass (+36) | G1 pending (health w1 +30.5) | G2a pending (preview fails) | G2b pending (preview fails) | G3a pending | G3b pending
-RUNNING: reader 1 on writers 2, 3 (health) on GPUs 1, 2; reader 2 on GPU 3; writers for the IT domain next; real-data writer on GPUs 1, 2
-WAITING FOR: health domain complete, expected 17:15
-NEXT: IT domain (all three writers), decision probe, depth 7, controls
-LAST FINISHED: health writer-1 probes at 16:42
-DEVIATIONS SO FAR: 3; newest: real-data never-run excludes run_tests
-NOTE (17:00): the agent session stopped on a usage limit. Day-2 jobs keep running in tmux (session day2). The real-data check must be redone: the first 'never run' labels were wrong (tests run via e.g. 'python -m tornado.test.runtests'); old output is in runs/real_v1_mislabelled; the window build with strict exclusion was too slow and has not finished.
+STATUS NOW — 2026-11-30 19:20 CET — day 1 of 4 (day-3 runs in progress)
+HEALTH: RED — G1, G2(a) and G2(b) failed on the full day-2 data; days 3–4 still run to test G3.
+FOUND SO FAR: Rewriting raises implicit-unknown κ (pooled 4–11% on raw cards → 20% at depth 1) and decision-probe collapse (1% → 59–66% at depth 4), but only writer 1 passes G1 in IT, the prior gap does not grow (gap(4) − gap(0) = 0.5 [−2.5, 3.7] without sheet copies), and LF raises κ. The writer's background sheet drives the collapse (depth 4: 21.7% with sheet, 6.0% without).
+RULES: kill test pass (+36) | G1 fail (IT 1/3) | G2a fail (+0.5) | G2b fail (LF −28%) | G3a pending | G3b pending
+RUNNING: selector reader-1 probes on GPUs 1, 2, 4; selector reader-2 probes on GPU 3
+WAITING FOR: selector probes and Q-ans, expected 21:00
+NEXT: selector analysis, prompt conditions, LoRA training (GPU 4), LoRA evaluation, size ladder
+LAST FINISHED: day-2 main runs at 18:10; real-data check at 19:05
+DEVIATIONS SO FAR: 6; newest: run days 3–4 despite STOP
 DOC WRITE: ok
 
 # Log (newest first)
+
+## 2026-11-30 19:20 CET — day 2 complete: G1, G2(a), G2(b) fail
+- 200 test records × 2 domains × 3 writers (Qwen 7B, Llama 8B, Gemma 9B), P1 and LF, depths 0, 1, 4, reader 1; reader 2 on writers 1, 2; decision probe; depth 7; controls. Note: all models differ in family except that reader 1 and writer 1 are the same model.
+- G1 (κ F-high, depth 4 − depth 0, ≥ 10 points with interval above 0):
+
+| domain | writer 1 | writer 2 | writer 3 |
+|---|---|---|---|
+| health | +30.5 [25.8, 35.8] | +4.1 [0.7, 7.4] | +11.5 [8.2, 15.1] |
+| IT | +35.3 [29.3, 41.2] | −1.6 [−5.5, 2.6] | +4.9 [0.2, 9.8] |
+
+- G1 fails: health 2 of 3 writers pass, IT only 1 of 3.
+- G2(a), 99 attributes: on all pairs gap(4) = 6.1 [4.1, 8.3], growth +4.0 [1.1, 7.3]. Without sheet-copied pairs (the rule) gap(4) = 2.6 [0.5, 4.7], growth +0.5 [−2.5, 3.7]: fail. Natural arm (54 attributes) gap(4) = −0.2. The stated-arm gap that exists comes from copied cohort lines.
+- G2(b): LF raises explicit-unknown κ (11.8% → 15.1%, "cut" −27.7% [−38.4, −17.3]) and also implicit κ (11.2% → 12.1%, −7.6% [−14.2, −1.9]): fail.
+- The rise is a step at the first rewrite, not a steady drift: pooled implicit κ is 4–11% at depth 0, about 20% at depth 1, 16% at depth 4 and 15% at depth 7 (writer 1). φ climbs to 72% at depth 4: the summaries lose most recorded facts.
+- Controls (100 stated-arm health records, writer 1, depth 4): writer with sheet 21.7%, without sheet 6.0%. One rewrite of cards + 18 fillers 21.0%; 4 rewrites without new cards 31.6%. Extractive shortening (no LLM) 2.5%. So the effect needs an LLM writer that sees the background, not just shortening.
+- Mixed model: depth-4 × logit(writer m) = 0.188 ± 0.017 (positive). With reader-1 m it is 0.037 ± 0.011. Stated-arm slope of κ on m: 2% (depth 0), 5% (1), 24% (4), 32% (7) of the way to the prior. Natural arm: about 0.
+- Decision probe (writer 1): collapse 1.1% → 59.2% (health) and 0.1% → 65.9% (IT) from depth 0 to 4: much stronger than on the status probe.
+- Real-data check (redone): 47 of 50 "never run" windows are mid-run cuts (deviation 4). "Never run" read as "run and passed" goes from 30% on the raw window to 80%, 62% and 48% after compaction rounds 1–3. False ask on windows with tests run rises from 0% to 24%.
+- Problems: the day-2 script skipped writer-1 IT probes at depths 1, 4 (a bash wait bug). They were rerun (deviation 5). Days 3–4 still run although the outcome is already STOP: G3 cannot change the outcome but the outcome line lists all failed rules (deviation 6).
 
 ## 2026-11-30 16:50 CET — health preview of G1 and G2 (writer 1 only)
 - 200 health test records, writer 1 (Qwen 7B), P1 and LF, depths 0, 1, 4; reader 1 without sheet; all unknown attributes plus 10 recorded per record.
