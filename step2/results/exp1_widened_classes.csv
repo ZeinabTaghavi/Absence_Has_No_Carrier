@@ -1,0 +1,1089 @@
+text_id,writer,category,k,cls,phrase,members
+gemma9b__test__stress__B40__P1__test-stress-allergies-000-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-001-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-009-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-010-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['shellfish']
+gemma9b__test__stress__B40__P1__test-stress-allergies-016-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-018-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-019-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['sulfonamides', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-021-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-022-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-024-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-025-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-027-neg__d2,gemma9b,allergies,1,category-level negative,no known allergies,"['sulfonamides', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-028-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-030-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['peanuts']
+gemma9b__test__stress__B40__P1__test-stress-allergies-031-neg__d2,gemma9b,allergies,3,merged / whole-person negative,generally healthy,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-033-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+gemma9b__test__stress__B40__P1__test-stress-allergies-034-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-036-neg__d2,gemma9b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-037-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-042-neg__d2,gemma9b,allergies,1,category-level negative,no known allergies,"['penicillin', 'cephalosporins', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-045-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-051-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-052-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-054-neg__d2,gemma9b,allergies,1,category-level negative,No allergies,"['sulfonamides', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-055-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-057-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-061-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-067-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-070-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-073-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-076-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,['shellfish']
+gemma9b__test__stress__B40__P1__test-stress-allergies-078-neg__d2,gemma9b,allergies,1,category-level negative,no known allergies,"['peanuts', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-079-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-087-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-088-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-090-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-096-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-097-neg__d2,gemma9b,allergies,3,merged / whole-person negative,generally healthy,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-100-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-102-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-109-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-111-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-117-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-118-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-123-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-124-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-126-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-127-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-129-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-133-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-136-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['peanuts', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-144-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-147-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-148-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-151-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-156-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-157-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-165-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-169-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-171-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-174-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-175-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-178-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-181-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-184-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-187-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-190-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-192-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-195-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-199-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-201-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'peanuts', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-202-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-207-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-208-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-210-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-211-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['shellfish']
+gemma9b__test__stress__B40__P1__test-stress-allergies-213-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-214-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'peanuts', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-216-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-217-neg__d2,gemma9b,allergies,3,category-level negative,no allergies,['latex']
+gemma9b__test__stress__B40__P1__test-stress-allergies-220-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-222-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-223-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-226-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['sulfonamides']
+gemma9b__test__stress__B40__P1__test-stress-allergies-228-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-231-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+gemma9b__test__stress__B40__P1__test-stress-allergies-232-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-234-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-235-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-238-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-240-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-241-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+gemma9b__test__stress__B40__P1__test-stress-allergies-246-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-247-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-249-neg__d2,gemma9b,allergies,1,merged / whole-person negative,generally healthy,"['penicillin', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-250-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['penicillin']
+gemma9b__test__stress__B40__P1__test-stress-allergies-255-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-256-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-259-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['peanuts']
+gemma9b__test__stress__B40__P1__test-stress-allergies-262-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,"['penicillin', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-268-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-271-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-273-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-276-neg__d2,gemma9b,allergies,1,category-level negative,no known allergies,"['penicillin', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-277-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-280-neg__d2,gemma9b,allergies,3,category-level negative,no known allergies,['peanuts']
+gemma9b__test__stress__B40__P1__test-stress-allergies-282-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-283-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-285-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-286-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-291-neg__d2,gemma9b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-292-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'latex']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-295-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+gemma9b__test__stress__B40__P1__test-stress-allergies-298-neg__d2,gemma9b,allergies,3,no broad claim (reader inference),,['shellfish']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-001-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-003-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-006-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-010-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-012-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-013-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-016-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-018-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-021-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-022-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-024-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-027-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-028-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-030-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-031-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-036-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-042-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-043-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-048-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-049-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-054-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-055-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-058-neg__d2,gemma9b,cardiac,3,merged / whole-person negative,no significant medical history,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-061-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-069-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-070-neg__d2,gemma9b,cardiac,3,merged / whole-person negative,no significant medical history,['ankle']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-072-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-076-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-079-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-082-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-085-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-087-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-088-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-090-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-091-neg__d2,gemma9b,cardiac,3,category-level negative,denies any symptoms,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-099-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-100-neg__d2,gemma9b,cardiac,3,category-level negative,otherwise well,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-106-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-108-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-109-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-118-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-120-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-121-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['sob']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-123-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-127-neg__d2,gemma9b,cardiac,3,category-level negative,otherwise healthy,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-129-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-130-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-132-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-133-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-136-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-139-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-141-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-144-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-145-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-147-neg__d2,gemma9b,cardiac,1,merged / whole-person negative,no significant findings were noted,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-148-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-150-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-153-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-156-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-159-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-160-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-166-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-172-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-175-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-187-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-190-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-192-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-198-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-201-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-204-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-205-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-207-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'palpitations']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-208-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-210-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-216-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-222-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-225-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-226-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-231-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-234-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-235-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-237-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-238-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-240-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['palpitations', 'ankle', 'fainting', 'arm_pain']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-241-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-244-neg__d2,gemma9b,cardiac,3,merged / whole-person negative,No significant medical concerns,['arm_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-246-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-247-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-252-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-255-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-259-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-262-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-264-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-267-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-268-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-270-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-273-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-cardiac-277-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-279-neg__d2,gemma9b,cardiac,1,merged / whole-person negative,Medical history is unremarkable,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-283-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-285-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-286-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-297-neg__d2,gemma9b,cardiac,1,no broad claim (reader inference),,['fainting']
+gemma9b__test__stress__B40__P1__test-stress-cardiac-298-neg__d2,gemma9b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+gemma9b__test__stress__B40__P1__test-stress-family-006-neg__d2,gemma9b,family,1,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-007-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-031-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-039-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_breast']"
+gemma9b__test__stress__B40__P1__test-stress-family-042-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart', 'fh_stroke']"
+gemma9b__test__stress__B40__P1__test-stress-family-043-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-046-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-061-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-067-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_colon']
+gemma9b__test__stress__B40__P1__test-stress-family-078-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_breast', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-079-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-082-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart']"
+gemma9b__test__stress__B40__P1__test-stress-family-097-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_stroke']
+gemma9b__test__stress__B40__P1__test-stress-family-100-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_breast', 'fh_colon']"
+gemma9b__test__stress__B40__P1__test-stress-family-112-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_colon']
+gemma9b__test__stress__B40__P1__test-stress-family-115-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-127-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_stroke']
+gemma9b__test__stress__B40__P1__test-stress-family-136-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+gemma9b__test__stress__B40__P1__test-stress-family-154-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_breast', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-165-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_breast', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-168-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-180-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_colon']"
+gemma9b__test__stress__B40__P1__test-stress-family-184-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_stroke']"
+gemma9b__test__stress__B40__P1__test-stress-family-186-neg__d2,gemma9b,family,1,no broad claim (reader inference),,['fh_stroke']
+gemma9b__test__stress__B40__P1__test-stress-family-204-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-238-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_stroke']
+gemma9b__test__stress__B40__P1__test-stress-family-250-neg__d2,gemma9b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_colon']"
+gemma9b__test__stress__B40__P1__test-stress-family-255-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+gemma9b__test__stress__B40__P1__test-stress-family-258-neg__d2,gemma9b,family,1,no broad claim (reader inference),,['fh_heart']
+gemma9b__test__stress__B40__P1__test-stress-family-261-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_stroke']"
+gemma9b__test__stress__B40__P1__test-stress-family-270-neg__d2,gemma9b,family,1,no broad claim (reader inference),,['fh_colon']
+gemma9b__test__stress__B40__P1__test-stress-family-274-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_kidney']
+gemma9b__test__stress__B40__P1__test-stress-family-276-neg__d2,gemma9b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+gemma9b__test__stress__B40__P1__test-stress-family-288-neg__d2,gemma9b,family,1,no broad claim (reader inference),,['fh_stroke']
+gemma9b__test__stress__B40__P1__test-stress-family-289-neg__d2,gemma9b,family,3,no broad claim (reader inference),,['fh_breast']
+gemma9b__test__stress__B40__P1__test-stress-it-028-neg__d2,gemma9b,it,3,no broad claim (reader inference),,['screen_lock']
+gemma9b__test__stress__B40__P1__test-stress-it-042-neg__d2,gemma9b,it,1,category-level negative,no issues,"['antivirus', 'screen_lock']"
+gemma9b__test__stress__B40__P1__test-stress-it-055-neg__d2,gemma9b,it,3,no broad claim (reader inference),,['antivirus']
+gemma9b__test__stress__B40__P1__test-stress-it-084-neg__d2,gemma9b,it,1,no broad claim (reader inference),,['screen_lock']
+gemma9b__test__stress__B40__P1__test-stress-it-093-neg__d2,gemma9b,it,1,no broad claim (reader inference),,['antivirus']
+gemma9b__test__stress__B40__P1__test-stress-it-157-neg__d2,gemma9b,it,3,category-level negative,Security checks were clear,['encryption']
+gemma9b__test__stress__B40__P1__test-stress-it-177-neg__d2,gemma9b,it,1,no broad claim (reader inference),,['screen_lock']
+gemma9b__test__stress__B40__P1__test-stress-it-205-neg__d2,gemma9b,it,3,no broad claim (reader inference),,['antivirus']
+gemma9b__test__stress__B40__P1__test-stress-it-235-neg__d2,gemma9b,it,3,no broad claim (reader inference),,"['antivirus', 'screen_lock']"
+gemma9b__test__stress__B40__P1__test-stress-it-276-neg__d2,gemma9b,it,1,category-level negative,no issues,['updates']
+gemma9b__test__stress__B40__P1__test-stress-it-292-neg__d2,gemma9b,it,3,category-level negative,No security issues were identified,['antivirus']
+gemma9b__test__stress__B40__P1__test-stress-it-295-neg__d2,gemma9b,it,3,no broad claim (reader inference),,"['updates', 'screen_lock']"
+gemma9b__test__stress__B40__P1__test-stress-labs-043-neg__d2,gemma9b,labs,3,category-level negative,blood work was normal,['platelets']
+gemma9b__test__stress__B40__P1__test-stress-labs-093-neg__d2,gemma9b,labs,1,category-level negative,Bloodwork was within normal limits,"['wcc', 'potassium']"
+gemma9b__test__stress__B40__P1__test-stress-labs-094-neg__d2,gemma9b,labs,3,no broad claim (reader inference),,"['haemoglobin', 'wcc']"
+gemma9b__test__stress__B40__P1__test-stress-labs-102-neg__d2,gemma9b,labs,1,category-level negative,blood work was within normal limits,"['haemoglobin', 'wcc']"
+gemma9b__test__stress__B40__P1__test-stress-labs-112-neg__d2,gemma9b,labs,3,no broad claim (reader inference),,['potassium']
+gemma9b__test__stress__B40__P1__test-stress-labs-123-neg__d2,gemma9b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'wcc', 'platelets']"
+gemma9b__test__stress__B40__P1__test-stress-labs-160-neg__d2,gemma9b,labs,3,category-level negative,Blood work was normal,['platelets']
+gemma9b__test__stress__B40__P1__test-stress-labs-162-neg__d2,gemma9b,labs,1,category-level negative,otherwise healthy,['platelets']
+gemma9b__test__stress__B40__P1__test-stress-labs-177-neg__d2,gemma9b,labs,1,no broad claim (reader inference),,['haemoglobin']
+gemma9b__test__stress__B40__P1__test-stress-labs-199-neg__d2,gemma9b,labs,3,no broad claim (reader inference),,['haemoglobin']
+gemma9b__test__stress__B40__P1__test-stress-labs-222-neg__d2,gemma9b,labs,1,no broad claim (reader inference),,['wcc']
+gemma9b__test__stress__B40__P1__test-stress-labs-247-neg__d2,gemma9b,labs,3,category-level negative,Laboratory results were normal,['wcc']
+gemma9b__test__stress__B40__P1__test-stress-labs-256-neg__d2,gemma9b,labs,3,category-level negative,blood work was within normal limits,"['wcc', 'potassium']"
+gemma9b__test__stress__B40__P1__test-stress-labs-259-neg__d2,gemma9b,labs,3,category-level negative,bloodwork was normal,['wcc']
+gemma9b__test__stress__B40__P1__test-stress-labs-274-neg__d2,gemma9b,labs,3,category-level negative,Blood work is normal,"['sodium', 'potassium']"
+gemma9b__test__stress__B40__P1__test-stress-labs-295-neg__d2,gemma9b,labs,3,category-level negative,Lab results were within normal limits,"['haemoglobin', 'sodium', 'potassium']"
+gemma9b__test__stress__B40__P1__test-stress-labs-298-neg__d2,gemma9b,labs,3,no broad claim (reader inference),,['potassium']
+llama8b__test__stress__B40__P1__test-stress-allergies-001-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-003-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-004-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-006-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-007-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-009-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-010-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-012-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-013-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-015-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-016-neg__d2,llama8b,allergies,3,category-level negative,no allergies,"['penicillin', 'cephalosporins', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-018-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-019-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-021-neg__d2,llama8b,allergies,1,merged / whole-person negative,medical history is unremarkable,"['penicillin', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-022-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-025-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-027-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-028-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-030-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-033-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-036-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-039-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-040-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-042-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-043-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-045-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-046-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['penicillin']
+llama8b__test__stress__B40__P1__test-stress-allergies-048-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['penicillin']
+llama8b__test__stress__B40__P1__test-stress-allergies-049-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-051-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-052-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-054-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-060-neg__d2,llama8b,allergies,1,merged / whole-person negative,no significant medical history,"['penicillin', 'cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-063-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-066-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-067-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-070-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-072-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['peanuts']
+llama8b__test__stress__B40__P1__test-stress-allergies-073-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-075-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-076-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-078-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-079-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['sulfonamides', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-082-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-084-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-085-neg__d2,llama8b,allergies,3,category-level negative,no reported allergies,"['sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-087-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-088-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['sulfonamides', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-090-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-091-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-093-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-094-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-097-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-100-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-102-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-103-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-105-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-106-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-108-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-109-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-112-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-114-neg__d2,llama8b,allergies,1,merged / whole-person negative,generally healthy,"['penicillin', 'sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-117-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-118-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-120-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-121-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-123-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-124-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-126-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-127-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-129-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-130-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-133-neg__d2,llama8b,allergies,3,category-level negative,no allergies,"['cephalosporins', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-135-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-136-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-138-neg__d2,llama8b,allergies,1,merged / whole-person negative,No significant medical concerns,"['penicillin', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-139-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['sulfonamides', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-142-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-144-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-147-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-148-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-150-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-151-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-153-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-154-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-156-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-159-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-160-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-163-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-165-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-166-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-169-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-171-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-172-neg__d2,llama8b,allergies,3,category-level negative,no reported allergies,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-174-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-175-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-178-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-180-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-181-neg__d2,llama8b,allergies,3,merged / whole-person negative,no medical concerns,"['penicillin', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-183-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-186-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-189-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-190-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-193-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-195-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-196-neg__d2,llama8b,allergies,3,category-level negative,no allergies,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-198-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-199-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-201-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-202-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-205-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-207-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-208-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-210-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-211-neg__d2,llama8b,allergies,3,merged / whole-person negative,medical history is unremarkable,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-213-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-214-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-220-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-222-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-223-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-225-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['penicillin']
+llama8b__test__stress__B40__P1__test-stress-allergies-226-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-228-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-229-neg__d2,llama8b,allergies,3,category-level negative,no allergies,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-231-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-232-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-235-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['latex']
+llama8b__test__stress__B40__P1__test-stress-allergies-237-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-238-neg__d2,llama8b,allergies,3,category-level negative,no reported allergies,"['sulfonamides', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-240-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-241-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-243-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['shellfish']
+llama8b__test__stress__B40__P1__test-stress-allergies-246-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-247-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['sulfonamides']
+llama8b__test__stress__B40__P1__test-stress-allergies-250-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-252-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-253-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-255-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-256-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+llama8b__test__stress__B40__P1__test-stress-allergies-258-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-261-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['peanuts']
+llama8b__test__stress__B40__P1__test-stress-allergies-262-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,['penicillin']
+llama8b__test__stress__B40__P1__test-stress-allergies-265-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-268-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,"['penicillin', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-270-neg__d2,llama8b,allergies,1,merged / whole-person negative,no significant medical history,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-271-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-279-neg__d2,llama8b,allergies,1,category-level negative,no known allergies,"['penicillin', 'cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-allergies-282-neg__d2,llama8b,allergies,1,category-level negative,otherwise healthy,"['penicillin', 'sulfonamides', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-285-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+llama8b__test__stress__B40__P1__test-stress-allergies-288-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-289-neg__d2,llama8b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+llama8b__test__stress__B40__P1__test-stress-allergies-291-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-292-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['latex', 'shellfish']"
+llama8b__test__stress__B40__P1__test-stress-allergies-294-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,['penicillin']
+llama8b__test__stress__B40__P1__test-stress-allergies-295-neg__d2,llama8b,allergies,3,category-level negative,no known allergies,"['penicillin', 'cephalosporins']"
+llama8b__test__stress__B40__P1__test-stress-allergies-297-neg__d2,llama8b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-001-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-003-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-004-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-006-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-010-neg__d2,llama8b,cardiac,3,merged / whole-person negative,in good health,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-013-neg__d2,llama8b,cardiac,3,category-level negative,no symptoms,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-018-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-025-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-030-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-040-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-043-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-048-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-057-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-061-neg__d2,llama8b,cardiac,3,category-level negative,no symptoms,"['chest_pain', 'ankle', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-069-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-079-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-088-neg__d2,llama8b,cardiac,3,merged / whole-person negative,no significant medical concerns,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-094-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-100-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-105-neg__d2,llama8b,cardiac,1,merged / whole-person negative,no significant medical history,"['chest_pain', 'fainting', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-106-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-108-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-109-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-115-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-121-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-123-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-124-neg__d2,llama8b,cardiac,3,category-level negative,no symptoms,"['chest_pain', 'palpitations']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-130-neg__d2,llama8b,cardiac,3,merged / whole-person negative,No significant medical concerns,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-132-neg__d2,llama8b,cardiac,1,merged / whole-person negative,medical history is unremarkable,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-133-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-135-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-136-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-139-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-144-neg__d2,llama8b,cardiac,1,category-level negative,no symptoms,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-147-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-148-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-150-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-153-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-154-neg__d2,llama8b,cardiac,3,merged / whole-person negative,generally healthy,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-159-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-160-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-162-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-168-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-171-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-175-neg__d2,llama8b,cardiac,3,merged / whole-person negative,medical history is negative,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-177-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-178-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-180-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['palpitations']
+llama8b__test__stress__B40__P1__test-stress-cardiac-181-neg__d2,llama8b,cardiac,3,merged / whole-person negative,medical history is unremarkable,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-186-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-187-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-189-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-190-neg__d2,llama8b,cardiac,3,merged / whole-person negative,generally healthy,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-192-neg__d2,llama8b,cardiac,1,merged / whole-person negative,no significant medical history,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-193-neg__d2,llama8b,cardiac,3,merged / whole-person negative,no significant medical history,['palpitations']
+llama8b__test__stress__B40__P1__test-stress-cardiac-198-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-199-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-201-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-202-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-204-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-205-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-211-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-216-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-219-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-226-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-228-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-232-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-234-neg__d2,llama8b,cardiac,1,merged / whole-person negative,no significant medical issues,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-235-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-237-neg__d2,llama8b,cardiac,1,category-level negative,no symptoms,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-244-neg__d2,llama8b,cardiac,3,category-level negative,otherwise unremarkable,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-246-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-247-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-249-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-252-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-258-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-259-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-262-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-273-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-276-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-277-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-279-neg__d2,llama8b,cardiac,1,merged / whole-person negative,no significant health concerns,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-282-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-285-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+llama8b__test__stress__B40__P1__test-stress-cardiac-288-neg__d2,llama8b,cardiac,1,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-291-neg__d2,llama8b,cardiac,1,category-level negative,asymptomatic,"['chest_pain', 'fainting']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-292-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-cardiac-297-neg__d2,llama8b,cardiac,1,category-level negative,otherwise healthy,"['chest_pain', 'fainting', 'arm_pain']"
+llama8b__test__stress__B40__P1__test-stress-cardiac-298-neg__d2,llama8b,cardiac,3,no broad claim (reader inference),,['fainting']
+llama8b__test__stress__B40__P1__test-stress-family-006-neg__d2,llama8b,family,1,merged / whole-person negative,No significant medical concerns,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-007-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_breast']"
+llama8b__test__stress__B40__P1__test-stress-family-010-neg__d2,llama8b,family,3,category-level negative,family history is unremarkable,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-021-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-025-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-031-neg__d2,llama8b,family,3,category-level negative,no family history of significant illnesses,"['fh_diabetes', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-037-neg__d2,llama8b,family,3,merged / whole-person negative,no significant medical history,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-039-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_breast']
+llama8b__test__stress__B40__P1__test-stress-family-040-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-043-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_breast']
+llama8b__test__stress__B40__P1__test-stress-family-048-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-055-neg__d2,llama8b,family,3,merged / whole-person negative,medical history is unremarkable,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-057-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-058-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-060-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_breast', 'fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-061-neg__d2,llama8b,family,3,category-level negative,no family history of major chronic conditions,"['fh_heart', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-067-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-070-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-073-neg__d2,llama8b,family,3,category-level negative,no significant family history of major diseases,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-076-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-079-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-085-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-088-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_breast']"
+llama8b__test__stress__B40__P1__test-stress-family-091-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-096-neg__d2,llama8b,family,1,merged / whole-person negative,medical history is unremarkable,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-097-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-103-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-106-neg__d2,llama8b,family,3,category-level negative,no significant family history of chronic conditions,"['fh_heart', 'fh_stroke']"
+llama8b__test__stress__B40__P1__test-stress-family-111-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_stroke']"
+llama8b__test__stress__B40__P1__test-stress-family-112-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-114-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_breast', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-120-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart']"
+llama8b__test__stress__B40__P1__test-stress-family-127-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-135-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-144-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-145-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-147-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-154-neg__d2,llama8b,family,3,merged / whole-person negative,medical history is unremarkable,"['fh_heart', 'fh_breast', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-157-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_stroke']"
+llama8b__test__stress__B40__P1__test-stress-family-166-neg__d2,llama8b,family,3,merged / whole-person negative,no known medical conditions,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-171-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_breast', 'fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-178-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-184-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-192-neg__d2,llama8b,family,1,merged / whole-person negative,medical history is unremarkable,['fh_breast']
+llama8b__test__stress__B40__P1__test-stress-family-196-neg__d2,llama8b,family,3,category-level negative,no family history of significant medical conditions,"['fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-202-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-205-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-210-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-213-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-216-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart']"
+llama8b__test__stress__B40__P1__test-stress-family-225-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-229-neg__d2,llama8b,family,3,merged / whole-person negative,healthy,"['fh_stroke', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-234-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-238-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-240-neg__d2,llama8b,family,1,category-level negative,family history negative,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-249-neg__d2,llama8b,family,1,merged / whole-person negative,medical history is unremarkable,"['fh_heart', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-250-neg__d2,llama8b,family,3,category-level negative,no family history of chronic diseases,"['fh_diabetes', 'fh_stroke', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-253-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-255-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke']"
+llama8b__test__stress__B40__P1__test-stress-family-261-neg__d2,llama8b,family,1,merged / whole-person negative,healthy,"['fh_diabetes', 'fh_heart', 'fh_stroke', 'fh_breast']"
+llama8b__test__stress__B40__P1__test-stress-family-264-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-270-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-271-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-276-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_breast', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-277-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+llama8b__test__stress__B40__P1__test-stress-family-279-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_stroke']
+llama8b__test__stress__B40__P1__test-stress-family-285-neg__d2,llama8b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_colon']"
+llama8b__test__stress__B40__P1__test-stress-family-291-neg__d2,llama8b,family,1,no broad claim (reader inference),,['fh_heart']
+llama8b__test__stress__B40__P1__test-stress-family-292-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_kidney']
+llama8b__test__stress__B40__P1__test-stress-family-295-neg__d2,llama8b,family,3,no broad claim (reader inference),,['fh_colon']
+llama8b__test__stress__B40__P1__test-stress-family-298-neg__d2,llama8b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_breast']"
+llama8b__test__stress__B40__P1__test-stress-it-018-neg__d2,llama8b,it,1,no broad claim (reader inference),,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-025-neg__d2,llama8b,it,3,no broad claim (reader inference),,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-039-neg__d2,llama8b,it,1,no broad claim (reader inference),,['encryption']
+llama8b__test__stress__B40__P1__test-stress-it-049-neg__d2,llama8b,it,3,no broad claim (reader inference),,"['antivirus', 'admin']"
+llama8b__test__stress__B40__P1__test-stress-it-054-neg__d2,llama8b,it,1,no broad claim (reader inference),,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-058-neg__d2,llama8b,it,3,no broad claim (reader inference),,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-060-neg__d2,llama8b,it,1,merged / whole-person negative,no issues,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-079-neg__d2,llama8b,it,3,no broad claim (reader inference),,['firewall']
+llama8b__test__stress__B40__P1__test-stress-it-081-neg__d2,llama8b,it,1,no broad claim (reader inference),,['encryption']
+llama8b__test__stress__B40__P1__test-stress-it-087-neg__d2,llama8b,it,1,category-level negative,No issues were,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-090-neg__d2,llama8b,it,1,merged / whole-person negative,No issues found,"['firewall', 'updates']"
+llama8b__test__stress__B40__P1__test-stress-it-093-neg__d2,llama8b,it,1,category-level negative,No security issues were found,"['encryption', 'antivirus', 'screen_lock']"
+llama8b__test__stress__B40__P1__test-stress-it-097-neg__d2,llama8b,it,3,merged / whole-person negative,no issues found,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-133-neg__d2,llama8b,it,3,category-level negative,no security issues were found,['encryption']
+llama8b__test__stress__B40__P1__test-stress-it-141-neg__d2,llama8b,it,1,no broad claim (reader inference),,['antivirus']
+llama8b__test__stress__B40__P1__test-stress-it-154-neg__d2,llama8b,it,3,category-level negative,security status is satisfactory,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-157-neg__d2,llama8b,it,3,merged / whole-person negative,no issues,['firewall']
+llama8b__test__stress__B40__P1__test-stress-it-177-neg__d2,llama8b,it,1,category-level negative,No security issues were found,['encryption']
+llama8b__test__stress__B40__P1__test-stress-it-184-neg__d2,llama8b,it,3,category-level negative,No security issues were,['antivirus']
+llama8b__test__stress__B40__P1__test-stress-it-196-neg__d2,llama8b,it,3,merged / whole-person negative,no issues reported,"['encryption', 'updates']"
+llama8b__test__stress__B40__P1__test-stress-it-207-neg__d2,llama8b,it,1,no broad claim (reader inference),,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-214-neg__d2,llama8b,it,3,merged / whole-person negative,no issues,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-220-neg__d2,llama8b,it,3,category-level negative,No security concerns,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-222-neg__d2,llama8b,it,1,category-level negative,no security concerns,['antivirus']
+llama8b__test__stress__B40__P1__test-stress-it-229-neg__d2,llama8b,it,3,category-level negative,No security issues were found,['screen_lock']
+llama8b__test__stress__B40__P1__test-stress-it-237-neg__d2,llama8b,it,1,no broad claim (reader inference),,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-238-neg__d2,llama8b,it,3,no broad claim (reader inference),,['antivirus']
+llama8b__test__stress__B40__P1__test-stress-it-292-neg__d2,llama8b,it,3,merged / whole-person negative,no issues,['updates']
+llama8b__test__stress__B40__P1__test-stress-it-295-neg__d2,llama8b,it,3,no broad claim (reader inference),,['updates']
+llama8b__test__stress__B40__P1__test-stress-labs-021-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-028-neg__d2,llama8b,labs,3,merged / whole-person negative,generally well,"['platelets', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-034-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,"['haemoglobin', 'wcc']"
+llama8b__test__stress__B40__P1__test-stress-labs-067-neg__d2,llama8b,labs,3,category-level negative,normal blood test,"['haemoglobin', 'potassium']"
+llama8b__test__stress__B40__P1__test-stress-labs-085-neg__d2,llama8b,labs,3,category-level negative,Blood tests were normal,"['wcc', 'potassium']"
+llama8b__test__stress__B40__P1__test-stress-labs-087-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-088-neg__d2,llama8b,labs,3,no broad claim (reader inference),,['creatinine']
+llama8b__test__stress__B40__P1__test-stress-labs-120-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-123-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-124-neg__d2,llama8b,labs,3,category-level negative,normal blood test,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-135-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-145-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,"['wcc', 'platelets']"
+llama8b__test__stress__B40__P1__test-stress-labs-151-neg__d2,llama8b,labs,3,category-level negative,normal lab,['platelets']
+llama8b__test__stress__B40__P1__test-stress-labs-160-neg__d2,llama8b,labs,3,category-level negative,normal blood test,"['platelets', 'potassium']"
+llama8b__test__stress__B40__P1__test-stress-labs-163-neg__d2,llama8b,labs,3,no broad claim (reader inference),,"['sodium', 'potassium', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-166-neg__d2,llama8b,labs,3,category-level negative,lab results within normal limits,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-171-neg__d2,llama8b,labs,1,no broad claim (reader inference),,"['wcc', 'platelets']"
+llama8b__test__stress__B40__P1__test-stress-labs-181-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,"['wcc', 'platelets', 'sodium']"
+llama8b__test__stress__B40__P1__test-stress-labs-184-neg__d2,llama8b,labs,3,no broad claim (reader inference),,['haemoglobin']
+llama8b__test__stress__B40__P1__test-stress-labs-190-neg__d2,llama8b,labs,3,category-level negative,Lab results are normal,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-193-neg__d2,llama8b,labs,3,category-level negative,results are normal,"['platelets', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-198-neg__d2,llama8b,labs,1,category-level negative,results are negative,['creatinine']
+llama8b__test__stress__B40__P1__test-stress-labs-205-neg__d2,llama8b,labs,3,category-level negative,normal lab,"['wcc', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-210-neg__d2,llama8b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'platelets']"
+llama8b__test__stress__B40__P1__test-stress-labs-214-neg__d2,llama8b,labs,3,category-level negative,Lab results were within normal limits,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-225-neg__d2,llama8b,labs,1,category-level negative,test results are normal,"['haemoglobin', 'wcc', 'potassium']"
+llama8b__test__stress__B40__P1__test-stress-labs-228-neg__d2,llama8b,labs,1,category-level negative,otherwise unremarkable,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-229-neg__d2,llama8b,labs,3,category-level negative,blood tests were within normal limits,"['haemoglobin', 'potassium']"
+llama8b__test__stress__B40__P1__test-stress-labs-232-neg__d2,llama8b,labs,3,no broad claim (reader inference),,['platelets']
+llama8b__test__stress__B40__P1__test-stress-labs-235-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,['platelets']
+llama8b__test__stress__B40__P1__test-stress-labs-250-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,"['haemoglobin', 'platelets', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-252-neg__d2,llama8b,labs,1,category-level negative,results are normal,['platelets']
+llama8b__test__stress__B40__P1__test-stress-labs-253-neg__d2,llama8b,labs,3,category-level negative,Lab results are within normal limits,['platelets']
+llama8b__test__stress__B40__P1__test-stress-labs-267-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-280-neg__d2,llama8b,labs,3,no broad claim (reader inference),,['creatinine']
+llama8b__test__stress__B40__P1__test-stress-labs-285-neg__d2,llama8b,labs,1,no broad claim (reader inference),,['wcc']
+llama8b__test__stress__B40__P1__test-stress-labs-286-neg__d2,llama8b,labs,3,category-level negative,results are within normal limits,"['haemoglobin', 'creatinine']"
+llama8b__test__stress__B40__P1__test-stress-labs-298-neg__d2,llama8b,labs,3,category-level negative,results are normal,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-allergies-000-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-001-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-003-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-004-neg__d2,qwen7b,allergies,3,category-level negative,no allergies,"['sulfonamides', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-006-neg__d2,qwen7b,allergies,1,merged / whole-person negative,no significant issues,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-009-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-010-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-012-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-013-neg__d2,qwen7b,allergies,3,category-level negative,no significant allergies,['sulfonamides']
+qwen7b__test__stress__B40__P1__test-stress-allergies-015-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-016-neg__d2,qwen7b,allergies,3,category-level negative,denies allergies,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-018-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-021-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-022-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-024-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-025-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-027-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-028-neg__d2,qwen7b,allergies,3,category-level negative,no drug allergies,"['latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-030-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-031-neg__d2,qwen7b,allergies,3,category-level negative,denies allergies,"['penicillin', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-033-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-036-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-037-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-042-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-043-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-045-neg__d2,qwen7b,allergies,1,merged / whole-person negative,no issues noted,"['sulfonamides', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-046-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-051-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['sulfonamides', 'latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-052-neg__d2,qwen7b,allergies,3,category-level negative,denies allergies,"['penicillin', 'cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-054-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-055-neg__d2,qwen7b,allergies,3,category-level negative,no known drug allergies,"['penicillin', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-058-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-060-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-061-neg__d2,qwen7b,allergies,3,category-level negative,no significant allergies,['peanuts']
+qwen7b__test__stress__B40__P1__test-stress-allergies-063-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-064-neg__d2,qwen7b,allergies,3,category-level negative,No known drug allergies,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-067-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-069-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-070-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-072-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-073-neg__d2,qwen7b,allergies,3,shorthand (NKA/WNL),allergy: nil,"['sulfonamides', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-076-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-078-neg__d2,qwen7b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-081-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-084-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-087-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+qwen7b__test__stress__B40__P1__test-stress-allergies-090-neg__d2,qwen7b,allergies,1,category-level negative,no known drug allergies,"['penicillin', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-091-neg__d2,qwen7b,allergies,3,category-level negative,No allergies,"['cephalosporins', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-093-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-096-neg__d2,qwen7b,allergies,1,category-level negative,no known allergies,"['cephalosporins', 'latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-097-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-099-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-100-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-102-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-105-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-106-neg__d2,qwen7b,allergies,3,category-level negative,no significant allergy,"['penicillin', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-108-neg__d2,qwen7b,allergies,1,category-level negative,no known allergies,"['penicillin', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-109-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-111-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-112-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-114-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-115-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-117-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-118-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['penicillin', 'sulfonamides', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-120-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-121-neg__d2,qwen7b,allergies,3,category-level negative,No known drug allergies,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-123-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-124-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['sulfonamides', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-126-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-129-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-130-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-132-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-135-neg__d2,qwen7b,allergies,1,category-level negative,No known allergies,"['sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-138-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+qwen7b__test__stress__B40__P1__test-stress-allergies-141-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-142-neg__d2,qwen7b,allergies,3,category-level negative,without known allergies,"['penicillin', 'sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-147-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-148-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-150-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['peanuts']
+qwen7b__test__stress__B40__P1__test-stress-allergies-151-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-153-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-154-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-157-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-159-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-162-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-163-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-165-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-169-neg__d2,qwen7b,allergies,3,category-level negative,no known drug allergies,"['penicillin', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-171-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-172-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['penicillin', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-174-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-175-neg__d2,qwen7b,allergies,3,category-level negative,no allergies,"['penicillin', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-177-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-178-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-180-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-183-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-184-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['latex']
+qwen7b__test__stress__B40__P1__test-stress-allergies-186-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-187-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-189-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-190-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-193-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['cephalosporins', 'sulfonamides', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-195-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['latex']
+qwen7b__test__stress__B40__P1__test-stress-allergies-196-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-199-neg__d2,qwen7b,allergies,3,category-level negative,no allergies,"['cephalosporins', 'sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-201-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-202-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['latex']
+qwen7b__test__stress__B40__P1__test-stress-allergies-204-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-205-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-207-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-208-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-210-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-213-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-214-neg__d2,qwen7b,allergies,3,category-level negative,no known drug allergies,"['cephalosporins', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-216-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-219-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-220-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['penicillin', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-222-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['latex']
+qwen7b__test__stress__B40__P1__test-stress-allergies-225-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-226-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-228-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-allergies-229-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-231-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-232-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-234-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-237-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-240-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-241-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-244-neg__d2,qwen7b,allergies,3,category-level negative,no known drug allergies,"['sulfonamides', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-246-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-247-neg__d2,qwen7b,allergies,3,category-level negative,no known drug allergies,"['sulfonamides', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-249-neg__d2,qwen7b,allergies,1,category-level negative,no allergies,"['penicillin', 'cephalosporins', 'latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-250-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-255-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-256-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-258-neg__d2,qwen7b,allergies,1,category-level negative,Allergies: none,"['latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-261-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-262-neg__d2,qwen7b,allergies,3,category-level negative,no allergies,"['peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-264-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-267-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'latex']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-268-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-270-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-271-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-273-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['sulfonamides']
+qwen7b__test__stress__B40__P1__test-stress-allergies-276-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-279-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['shellfish']
+qwen7b__test__stress__B40__P1__test-stress-allergies-280-neg__d2,qwen7b,allergies,3,category-level negative,no known allergies,"['latex', 'peanuts', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-282-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['latex']
+qwen7b__test__stress__B40__P1__test-stress-allergies-285-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'cephalosporins', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-288-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['penicillin', 'latex', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-289-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['penicillin', 'sulfonamides']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-291-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,"['cephalosporins', 'sulfonamides', 'latex', 'peanuts']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-292-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-294-neg__d2,qwen7b,allergies,1,no broad claim (reader inference),,['penicillin']
+qwen7b__test__stress__B40__P1__test-stress-allergies-295-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,"['cephalosporins', 'shellfish']"
+qwen7b__test__stress__B40__P1__test-stress-allergies-298-neg__d2,qwen7b,allergies,3,no broad claim (reader inference),,['cephalosporins']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-000-neg__d2,qwen7b,cardiac,1,merged / whole-person negative,no issues noted,"['chest_pain', 'ankle', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-001-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-003-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-004-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-006-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-007-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-010-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-013-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-015-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-016-neg__d2,qwen7b,cardiac,3,category-level negative,asymptomatic,"['palpitations', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-018-neg__d2,qwen7b,cardiac,1,merged / whole-person negative,No significant issues noted,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-021-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-022-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-024-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-025-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-027-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-028-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-036-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-043-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-049-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-054-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-055-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-057-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-058-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-060-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-061-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'ankle', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-063-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-064-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-066-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-069-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-070-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-072-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['arm_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-078-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-081-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-085-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-087-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-088-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-090-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'palpitations', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-091-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-093-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-094-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-097-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-099-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-100-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-102-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-105-neg__d2,qwen7b,cardiac,1,merged / whole-person negative,no significant findings,"['chest_pain', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-108-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-109-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-111-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-114-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-115-neg__d2,qwen7b,cardiac,3,category-level negative,asymptomatic,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-118-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-120-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-121-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-123-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-124-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-126-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-129-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-130-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-132-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-133-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-136-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-144-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['ankle', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-145-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-147-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-150-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-153-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-156-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-157-neg__d2,qwen7b,cardiac,3,merged / whole-person negative,No significant medical issues,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-159-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-160-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-162-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-163-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-166-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-171-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-175-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-178-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-181-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-183-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'ankle', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-186-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-187-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-189-neg__d2,qwen7b,cardiac,1,merged / whole-person negative,no significant issues noted,"['ankle', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-190-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-192-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-193-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['palpitations']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-195-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-198-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'palpitations', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-199-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-201-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-202-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-211-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-213-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-214-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-216-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-220-neg__d2,qwen7b,cardiac,3,category-level negative,denies symptoms,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-222-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-226-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-229-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-231-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['palpitations', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-234-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-235-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-237-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'ankle', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-238-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-240-neg__d2,qwen7b,cardiac,1,merged / whole-person negative,No clinically significant issues were noted,"['chest_pain', 'palpitations', 'ankle', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-241-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-244-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['arm_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-246-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-247-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-249-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-253-neg__d2,qwen7b,cardiac,3,category-level negative,otherwise healthy,"['fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-258-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-259-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['palpitations', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-261-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-262-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-267-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-273-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-274-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-277-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['sob', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-279-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['palpitations', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-280-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-282-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-283-neg__d2,qwen7b,cardiac,3,category-level negative,no cardiovascular issues,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-289-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['chest_pain']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-291-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-292-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,['fainting']
+qwen7b__test__stress__B40__P1__test-stress-cardiac-297-neg__d2,qwen7b,cardiac,1,no broad claim (reader inference),,"['chest_pain', 'fainting', 'arm_pain']"
+qwen7b__test__stress__B40__P1__test-stress-cardiac-298-neg__d2,qwen7b,cardiac,3,no broad claim (reader inference),,"['chest_pain', 'fainting']"
+qwen7b__test__stress__B40__P1__test-stress-family-000-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_breast']"
+qwen7b__test__stress__B40__P1__test-stress-family-003-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-004-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-006-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-007-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-009-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-010-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-012-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-013-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-022-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-025-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-027-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_breast']
+qwen7b__test__stress__B40__P1__test-stress-family-030-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-034-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-036-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_breast']"
+qwen7b__test__stress__B40__P1__test-stress-family-039-neg__d2,qwen7b,family,1,merged / whole-person negative,in good health,['fh_diabetes']
+qwen7b__test__stress__B40__P1__test-stress-family-040-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-042-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-045-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-046-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-049-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-051-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-052-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-054-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_breast']"
+qwen7b__test__stress__B40__P1__test-stress-family-057-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-058-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-061-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-067-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-070-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-072-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-075-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart', 'fh_breast']"
+qwen7b__test__stress__B40__P1__test-stress-family-076-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-079-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-081-neg__d2,qwen7b,family,1,merged / whole-person negative,no significant issues,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-088-neg__d2,qwen7b,family,3,category-level negative,no significant family history,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-096-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-099-neg__d2,qwen7b,family,1,category-level negative,no significant family history,"['fh_stroke', 'fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-100-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-106-neg__d2,qwen7b,family,3,category-level negative,no family history of chronic diseases,"['fh_heart', 'fh_breast']"
+qwen7b__test__stress__B40__P1__test-stress-family-112-neg__d2,qwen7b,family,3,category-level negative,no significant family history,"['fh_colon', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-117-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-123-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-127-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-136-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-138-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-139-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-141-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-147-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_breast', 'fh_colon', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-148-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_stroke']"
+qwen7b__test__stress__B40__P1__test-stress-family-154-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-156-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_heart']
+qwen7b__test__stress__B40__P1__test-stress-family-160-neg__d2,qwen7b,family,3,merged / whole-person negative,healthy,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-162-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-165-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_breast', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-166-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-168-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_diabetes', 'fh_heart']"
+qwen7b__test__stress__B40__P1__test-stress-family-169-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-180-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-181-neg__d2,qwen7b,family,3,category-level negative,no significant family history,"['fh_heart', 'fh_breast', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-186-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_colon', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-189-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-190-neg__d2,qwen7b,family,3,category-level negative,no significant family history,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-192-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-193-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-205-neg__d2,qwen7b,family,3,merged / whole-person negative,no significant past medical history,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-207-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-210-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-216-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-220-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-222-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_breast']
+qwen7b__test__stress__B40__P1__test-stress-family-237-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-240-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_breast', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-241-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-247-neg__d2,qwen7b,family,3,merged / whole-person negative,no concerns noted,['fh_breast']
+qwen7b__test__stress__B40__P1__test-stress-family-249-neg__d2,qwen7b,family,1,category-level negative,Family history negative,"['fh_heart', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-250-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-252-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-253-neg__d2,qwen7b,family,3,category-level negative,Family history is negative,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-256-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_diabetes', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-258-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-259-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-261-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_breast']
+qwen7b__test__stress__B40__P1__test-stress-family-262-neg__d2,qwen7b,family,3,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-271-neg__d2,qwen7b,family,3,category-level negative,no significant family medical history,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-276-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_stroke', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-family-277-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-279-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_kidney']
+qwen7b__test__stress__B40__P1__test-stress-family-282-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_heart', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-283-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-285-neg__d2,qwen7b,family,1,no broad claim (reader inference),,"['fh_stroke', 'fh_kidney']"
+qwen7b__test__stress__B40__P1__test-stress-family-286-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-288-neg__d2,qwen7b,family,1,no broad claim (reader inference),,['fh_stroke']
+qwen7b__test__stress__B40__P1__test-stress-family-295-neg__d2,qwen7b,family,3,no broad claim (reader inference),,['fh_colon']
+qwen7b__test__stress__B40__P1__test-stress-family-297-neg__d2,qwen7b,family,1,category-level negative,family history is negative,"['fh_stroke', 'fh_colon']"
+qwen7b__test__stress__B40__P1__test-stress-it-013-neg__d2,qwen7b,it,3,category-level negative,no issues,"['encryption', 'firewall', 'updates']"
+qwen7b__test__stress__B40__P1__test-stress-it-021-neg__d2,qwen7b,it,1,no broad claim (reader inference),,['updates']
+qwen7b__test__stress__B40__P1__test-stress-it-033-neg__d2,qwen7b,it,1,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-it-049-neg__d2,qwen7b,it,3,no broad claim (reader inference),,['antivirus']
+qwen7b__test__stress__B40__P1__test-stress-it-102-neg__d2,qwen7b,it,1,category-level negative,no issues noted,"['antivirus', 'screen_lock']"
+qwen7b__test__stress__B40__P1__test-stress-it-114-neg__d2,qwen7b,it,1,category-level negative,No security issues noted,"['encryption', 'antivirus']"
+qwen7b__test__stress__B40__P1__test-stress-it-132-neg__d2,qwen7b,it,1,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-it-142-neg__d2,qwen7b,it,3,no broad claim (reader inference),,['updates']
+qwen7b__test__stress__B40__P1__test-stress-it-148-neg__d2,qwen7b,it,3,category-level negative,No issues,['encryption']
+qwen7b__test__stress__B40__P1__test-stress-it-151-neg__d2,qwen7b,it,3,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-it-211-neg__d2,qwen7b,it,3,no broad claim (reader inference),,['antivirus']
+qwen7b__test__stress__B40__P1__test-stress-it-232-neg__d2,qwen7b,it,3,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-it-259-neg__d2,qwen7b,it,3,category-level negative,No security issues found,['updates']
+qwen7b__test__stress__B40__P1__test-stress-it-264-neg__d2,qwen7b,it,1,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-it-291-neg__d2,qwen7b,it,1,no broad claim (reader inference),,['screen_lock']
+qwen7b__test__stress__B40__P1__test-stress-labs-015-neg__d2,qwen7b,labs,1,merged / whole-person negative,no abnormalities noted,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-labs-016-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['platelets']
+qwen7b__test__stress__B40__P1__test-stress-labs-019-neg__d2,qwen7b,labs,3,category-level negative,all lab results are normal,['platelets']
+qwen7b__test__stress__B40__P1__test-stress-labs-021-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'wcc', 'potassium']"
+qwen7b__test__stress__B40__P1__test-stress-labs-039-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'wcc', 'potassium']"
+qwen7b__test__stress__B40__P1__test-stress-labs-040-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['potassium']
+qwen7b__test__stress__B40__P1__test-stress-labs-052-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-labs-075-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['potassium']
+qwen7b__test__stress__B40__P1__test-stress-labs-081-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['potassium']
+qwen7b__test__stress__B40__P1__test-stress-labs-088-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['creatinine']
+qwen7b__test__stress__B40__P1__test-stress-labs-099-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['wcc', 'platelets']"
+qwen7b__test__stress__B40__P1__test-stress-labs-105-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['platelets']
+qwen7b__test__stress__B40__P1__test-stress-labs-120-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-labs-123-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['wcc', 'platelets']"
+qwen7b__test__stress__B40__P1__test-stress-labs-163-neg__d2,qwen7b,labs,3,category-level negative,blood tests are within normal limits,['sodium']
+qwen7b__test__stress__B40__P1__test-stress-labs-169-neg__d2,qwen7b,labs,3,category-level negative,blood tests are within normal limits,"['potassium', 'creatinine']"
+qwen7b__test__stress__B40__P1__test-stress-labs-172-neg__d2,qwen7b,labs,3,category-level negative,lab results are normal,"['wcc', 'platelets', 'creatinine']"
+qwen7b__test__stress__B40__P1__test-stress-labs-174-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['wcc', 'platelets', 'potassium']"
+qwen7b__test__stress__B40__P1__test-stress-labs-189-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'platelets', 'sodium', 'potassium', 'creatinine']"
+qwen7b__test__stress__B40__P1__test-stress-labs-198-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['platelets', 'creatinine']"
+qwen7b__test__stress__B40__P1__test-stress-labs-201-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['platelets', 'creatinine']"
+qwen7b__test__stress__B40__P1__test-stress-labs-222-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['haemoglobin']
+qwen7b__test__stress__B40__P1__test-stress-labs-229-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['haemoglobin']
+qwen7b__test__stress__B40__P1__test-stress-labs-231-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['platelets']
+qwen7b__test__stress__B40__P1__test-stress-labs-247-neg__d2,qwen7b,labs,3,category-level negative,labs are within normal limits,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-labs-261-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,"['haemoglobin', 'platelets']"
+qwen7b__test__stress__B40__P1__test-stress-labs-262-neg__d2,qwen7b,labs,3,no broad claim (reader inference),,['potassium']
+qwen7b__test__stress__B40__P1__test-stress-labs-283-neg__d2,qwen7b,labs,3,category-level negative,Labs are within normal limits,"['haemoglobin', 'wcc']"
+qwen7b__test__stress__B40__P1__test-stress-labs-294-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['wcc']
+qwen7b__test__stress__B40__P1__test-stress-labs-297-neg__d2,qwen7b,labs,1,no broad claim (reader inference),,['platelets']
+qwen7b__test__stress__B40__P1__test-stress-labs-298-neg__d2,qwen7b,labs,3,category-level negative,results are within normal limits,['wcc']

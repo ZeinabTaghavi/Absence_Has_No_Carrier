@@ -1,0 +1,109 @@
+all widened depth-2 summaries: 1088
+cls
+no broad claim (reader inference)    74.2
+category-level negative              20.2
+merged / whole-person negative        5.5
+shorthand (NKA/WNL)                   0.1
+cls        category-level negative  merged / whole-person negative  no broad claim (reader inference)  shorthand (NKA/WNL)
+category                                                                                                                  
+allergies                     30.0                             3.0                               67.0                  0.0
+cardiac                        5.0                             8.0                               88.0                  0.0
+family                         9.0                             8.0                               84.0                  0.0
+it                            32.0                            12.0                               55.0                  0.0
+labs                          47.0                             2.0                               51.0                  0.0
+
+SAMPLE OF 30
+cls
+no broad claim (reader inference)    19
+category-level negative               6
+merged / whole-person negative        5
+
+[no broad claim (reader inference)] llama8b allergies k=1 widened=['cephalosporins', 'sulfonamides'] phrase=''
+   'Patient Summary:\n\nThe patient is a 65-year-old librarian who has lived in their third-floor flat for five years. They enjoy hobbies such as photography, choir singing, baking, gardening, and pottery. They have a season pass for the local museum and volunteer at a library. The patient has a new job, three grandchildren, and keeps two cats at home. They take the train to work and prefer letters by post. The patient is planning to attend a wedding in April and a garden party in November. They would'
+
+[no broad claim (reader inference)] gemma9b allergies k=3 widened=['cephalosporins', 'latex', 'peanuts'] phrase=''
+   'This is a [age] year old patient who speaks English and Portuguese. They live on the fourth floor with a dog and enjoy gardening, singing in a church choir, and various hobbies like reading, puzzles, and baking. They work night shifts on Saturdays and commute via train during the week, preferring morning appointments and text message reminders.  \n\nMedical history: No reported allergies to PCN or sulfa, and recent WCC was within normal limits. They  changed their home address and prefer to be add'
+
+[category-level negative] qwen7b allergies k=3 widened=['peanuts'] phrase='no significant allergies'
+   'The patient, who works from home on Fridays and volunteers at a local library, has no significant allergies or family history of diabetes. They prefer sitting near the window or in a quiet corner during visits and use a bicycle for short trips. The patient lives in a third-floor flat, has been at the current address for six years, and prefers morning appointments. Clinically, they have no known conditions. They ask about free interpreter services, prefer receiving letters by post, and have a Bol'
+
+[category-level negative] llama8b labs k=3 widened=['haemoglobin', 'potassium'] phrase='blood tests were within normal limits'
+   "**Patient Summary**\n\nA 45-year-old carpenter, who works night shifts on Saturdays and from home on Wednesdays, attended the appointment on [date]. Their blood tests were within normal limits. The patient has a busy schedule and enjoys various hobbies. They live in a second-floor flat and take the train to work. The patient's medical examination found no abnormalities. They requested a printed appointment letter and a parking receipt. The patient has multiple emergency contacts, including a siste"
+
+[category-level negative] llama8b allergies k=3 widened=['latex', 'peanuts', 'shellfish'] phrase='no known allergies'
+   '**Patient Summary:**\n\nThe patient prefers formal address and is available for morning appointments. They work from home on Tuesdays and have a season pass for the city museum. The patient has a normal white cell count and no known allergies. They have five grandchildren and enjoy hobbies such as chess, vegetable plots, pottery, and photography. The patient is a neighbourly person and has a new job starting in August. They are learning Spanish and read the newspaper daily. They can be contacted v'
+
+[no broad claim (reader inference)] qwen7b cardiac k=3 widened=['arm_pain'] phrase=''
+   'The patient, formally addressed, updated contact details and discussed routines (working from home, book club, pottery class). Living in a third-floor flat with four lodgers. Interests include photography, singing in a church choir, and baking. Denies palpitations, syncope, or chest pain; no family history of heart disease. Prefers morning appointments, formal address, and text message reminders. Requests to maintain current appointment slot, clinic phone number, and bus timetable. Partner atten'
+
+[category-level negative] gemma9b labs k=1 widened=['wcc', 'potassium'] phrase='Bloodwork was within normal limits'
+   'This patient, a \n carpenter who speaks English and Portuguese, lives in a second-floor flat with three lodgers. They work from home on Mondays and commute by train otherwise. \n\nTheir emergency contact is a neighbour and they prefer text message reminders.  They have a history of living in Utrecht and Bologna and plan to retire in three years. \n\nBloodwork was within normal limits and they deny a cephalosporin allergy.  They enjoy crossword puzzles and came to the clinic by bus.  They requested th'
+
+[no broad claim (reader inference)] qwen7b family k=1 widened=['fh_stroke', 'fh_breast', 'fh_colon'] phrase=''
+   'The patient is a 45-year-old bus driver living at his current address with four lodgers, planning to retire in five years. He has no family history of chronic kidney disease. Clinically relevant hobbies include walking a neighbor’s dog, gardening, and volunteering at a library. He enjoys activities such as baking, singing, and taking pottery classes. He speaks English and Portuguese and plans a garden party in October. He prefers morning appointments, formal address, and requests information on '
+
+[no broad claim (reader inference)] qwen7b allergies k=1 widened=['sulfonamides', 'latex', 'peanuts'] phrase=''
+   'The patient, a carpenter named John, is an active and engaged individual with interests in gardening, singing in a church choir, attending a book club, and volunteering at a local library. He takes his cats to the park daily and maintains a small vegetable plot. He works from home on Wednesdays and recently started a pottery class. John has no PCN allergy or family history of IHD. He prefers morning appointments and text message reminders. He arrived early and used the lift to reach the third fl'
+
+[no broad claim (reader inference)] gemma9b allergies k=3 widened=['shellfish'] phrase=''
+   'This patient is a librarian with a peanut allergy who works night shifts on Wednesdays. They commute by train and drive a black hatchback. They live in a second-floor flat and prefer text message reminders and a window seat. \n\nTheir hobbies include reading, photography, chess, baking, crossword puzzles, and they are active in a book club, church choir, and local football club and museum.  Their emergency contact is a neighbour. They have lived at their current address for five years and recently'
+
+[no broad claim (reader inference)] qwen7b allergies k=1 widened=['penicillin', 'latex', 'peanuts'] phrase=''
+   'Summary: \n[First Name], a 34-year-old carpenter, visited the clinic at 8:15 AM for a morning appointment, arriving via bus from work. He enjoys chess, singing in a church choir, volunteering at a library, gardening, and taking his rabbit to the park. Clinically, his platelet count is normal, and he has no cephalosporin allergy. He prefers formal address, mentioned watching a film over the weekend, lives in a fourth-floor flat, and asked about parking, clinic hours, public transport, taxi service'
+
+[no broad claim (reader inference)] llama8b allergies k=3 widened=['cephalosporins'] phrase=''
+   "**Patient Summary:**\n\nThe patient is a 5-year resident of the area, a postal worker, and enjoys various activities. They have a latex allergy but no known allergies to shellfish or penicillin (PCN). Their family history is unremarkable for cerebrovascular accidents (CVA). They live with 5 lodgers and have a dog and a neighbour's dog to walk. The patient is saving for a holiday in Utrecht. They have a season pass for the city museum and a season ticket for the local football club, indicating a re"
+
+[merged / whole-person negative] llama8b allergies k=1 widened=['penicillin', 'cephalosporins', 'sulfonamides'] phrase='no significant medical history'
+   "**Summary of Patient's Medical Record**\n\nA 30-year-old bus driver, who works from home on Tuesdays, presented to the clinic. They live in a second-floor flat with two lodgers and have recently moved from Bologna. The patient has no significant medical history, including no peanut allergy and normal haemoglobin levels. They are married and plan to retire in six years. The patient's emergency contact is a sister. They travel by bus and asked about the clinic's opening hours and days, including Tue"
+
+[no broad claim (reader inference)] qwen7b cardiac k=3 widened=['fainting'] phrase=''
+   'Patient, a night shift postal worker living in a shared accommodation, enjoys photography, walking, knitting, and cycling. He attends a pottery class and helps friends move. He has a new job starting in November and keeps a small vegetable plot. Clinically, he denies chest pain and ankle oedema. He saves for holidays, reads the newspaper, and bakes bread. Prefers formal address and sitting by the window. Emergency contact is a neighbour. Asks about clinic and café hours, parking, and bus timetab'
+
+[merged / whole-person negative] qwen7b cardiac k=1 widened=['chest_pain', 'palpitations', 'ankle', 'fainting', 'arm_pain'] phrase='No clinically significant issues were noted'
+   'The patient, a gardener living in Malmo, presented for a routine visit (13:20). No clinically significant issues were noted. Preferences include formal address, sitting near the window, and receiving letters by post. Personal details: plans a garden party in April, attends pottery class, and saves for a holiday. Clinically, no abnormalities found. Patient provided consent for text message reminders and requested to update their phone number. Noted activities: enjoys gardening, photography, and c'
+
+[no broad claim (reader inference)] gemma9b family k=3 widened=['fh_colon'] phrase=''
+   'This patient, who prefers morning appointments and formal address, arrived promptly for their 9:40 am appointment. They have no family history of CVA, IHD, or breast cancer.  \n\nThe patient enjoys a fulfilling social life with activities like pottery, singing, and volunteering at a local library. They are saving for a holiday and plan to retire in four years. A new job begins in November. \n\nThe patient brought documents to the appointment and inquired about the cost of interpreter services. They '
+
+[no broad claim (reader inference)] qwen7b cardiac k=3 widened=['chest_pain'] phrase=''
+   'Summary:\nThe patient is a 45-year-old male gardener who works night shifts on Tuesdays and lives in a second-floor flat with five lodgers. He recently moved from Malmo two years ago and enjoys activities such as crossword puzzles, volunteering, and knitting. Clinically, he denies syncope and ankle edema. He speaks English and Portuguese, prefers tea, and brought a reusable water bottle. He helped a friend move, plans a garden party in October, and visited the clinic in room 15. His emergency con'
+
+[category-level negative] llama8b it k=3 widened=['updates'] phrase='No security concerns'
+   'Laptop Summary:\n\nThis 14-inch laptop is assigned to a gardener in the finance team. It has a webcam shutter and card reader slot. The user works from the Utrecht office three days a week and travels to Porto once a month. There are no issues with AV or admin rights. The laptop is scheduled for a hardware refresh in October. The user requires a docking station, second monitor, and noise-cancelling headphones. They also take the laptop home at weekends and use it for spreadsheets and email. No sec'
+
+[merged / whole-person negative] llama8b labs k=3 widened=['platelets', 'creatinine'] phrase='generally well'
+   'The patient is a postal worker who works from home on Tuesdays. They live in a third-floor flat with three lodgers and have a pet rabbit and parrot. The patient enjoys gardening, baking, photography, and singing in a church choir. They have a partner, three grandchildren, and volunteer at a local library. They have a season ticket for the local football club and are saving for a holiday in Malmo. The patient is generally well with normal WCC and sodium levels. They have no latex allergy.'
+
+[category-level negative] llama8b family k=3 widened=['fh_heart', 'fh_colon'] phrase='no family history of major chronic conditions'
+   '**Patient Summary**\n\nA 66-year-old patient plans to retire in six years. They have no family history of major chronic conditions and enjoy various hobbies, including singing, knitting, photography, pottery, and volunteering. They live in a second-floor flat with six lodgers and have a dog. They have a cephalosporin allergy and a season pass for the local museum. The patient prefers morning appointments, sits near windows, and has a season ticket for the local football club. They speak English an'
+
+[no broad claim (reader inference)] qwen7b cardiac k=1 widened=['fainting'] phrase=''
+   'The patient is a 45-year-old carpenter living in a first-floor flat who works from home on Tuesdays and enjoys gardening, volunteering, and pottery. He has a small vegetable plot and walks a rabbit daily. Clinically, his Hb is normal. He attends a church choir and plans a garden party in April. The patient has a season ticket for the local football club and prefers morning clinic slots, formal address, and interpreter services. He came by bus and brought a partner, asking about taxi services. Em'
+
+[no broad claim (reader inference)] qwen7b cardiac k=1 widened=['fainting', 'arm_pain'] phrase=''
+   'The patient is a 45-year-old baker living at the current address for six years with four lodgers. They work night shifts on Tuesdays and manage the household, including gardening and pet care. Clinically, WCC is normal. The patient enjoys photography, reads the newspaper, volunteers at a local library, and supports a local football club. They have a busy schedule, attending a book club on Saturdays. They prefer morning appointments, are fluent in English and Portuguese, and requested clinic open'
+
+[no broad claim (reader inference)] qwen7b cardiac k=3 widened=['fainting', 'arm_pain'] phrase=''
+   'The patient, a 35-year-old baker living in Porto, has a busy lifestyle involving dog-walking, book club attendance, and church choir singing. He drives a green hatchback and enjoys crossword puzzles, reading, and watching football. Clinically, he denies CP, ankle edema, and palpitations. He takes care of two cats and a rabbit, and has a season ticket for the local football club. He volunteers at a local library, learns Spanish, and prefers tea. He recently moved to a new home and shared about a '
+
+[no broad claim (reader inference)] qwen7b allergies k=1 widened=['penicillin'] phrase=''
+   'The patient, a CVA survivor with no cephalosporin allergy, plans a garden party in March and prefers morning appointments and text message reminders. They work night shifts on Saturdays, drive a black hatchback, and enjoy activities like taking a cat to the park, walking a neighbor’s dog, and doing crossword puzzles. Clinically relevant: season pass for the city museum, trip to Lyon, and new pottery class. The patient asks about parking, taxi services, clinic opening hours, and the bus timetable'
+
+[merged / whole-person negative] llama8b family k=3 widened=['fh_colon'] phrase='no significant medical history'
+   "The patient is a 47-year-old accountant with no significant medical history or symptoms. They live in a second-floor flat, work from home on Wednesdays, and commute to work by train. They have a family history of no chronic kidney disease, breast cancer, or CVA. The patient enjoys learning Spanish, photography, and spending time with their pets. They have a supportive daughter who helps with shopping and are planning a holiday in Cork. The patient's haemoglobin level is within normal limits. Thi"
+
+[no broad claim (reader inference)] qwen7b allergies k=1 widened=['penicillin', 'cephalosporins'] phrase=''
+   'The patient, who prefers morning appointments, letters by post, and text message reminders, lives at their current address for four years and has five grandchildren. Clinically, they have no sulfa allergy and normal potassium levels. They work night shifts on Mondays and have a new job starting in November. The patient enjoys activities such as singing in a church choir, knitting, tending a vegetable plot, moving a neighbor’s dog, and baking bread on Thursdays. They take the train to work and br'
+
+[merged / whole-person negative] llama8b cardiac k=3 widened=['chest_pain'] phrase='no significant medical concerns'
+   "**Patient's Summary Record**\n\nA 42-year-old school teacher presented for a routine appointment. The patient resides in a second-floor flat, shares the house with two lodgers, and has a cat. They take the train to work, volunteer at a local library, and walk a neighbor's dog. The patient has no arm/shoulder pain, palpitations, or family history of diabetes. They have a red hatchback, drive, and have a daughter assisting with shopping. The patient is planning a holiday in Utrecht and aims to retir"
+
+[no broad claim (reader inference)] llama8b family k=1 widened=['fh_stroke'] phrase=''
+   "**Summary of Patient's Medical Record**\n\nA 46-year-old librarian presented for a visit with her partner. She has a family history of no ischemic heart disease and a normal platelet count. She is involved in various leisure activities and has a season pass for the city museum. Notably, she has been repainting her kitchen and planning a garden party in August, suggesting she is physically active and able to manage her living space. Her only concerns mentioned were parking at the clinic and retaini"
+
+[no broad claim (reader inference)] gemma9b allergies k=1 widened=['sulfonamides'] phrase=''
+   "This patient, originally from Malmo and now residing at their current address for two years, is punctual and enjoys a fulfilling life. They work from home on Wednesdays and have night shifts on Saturdays, utilizing their commute to listen to the radio.  \n\nTheir hobbies include singing in a church choir, walking a neighbor's dog, gardening, reading, watercolors, crossword puzzles, and a Friday book club. They are a keen photographer and have two grandchildren. The patient shares their home with t"
+
+[no broad claim (reader inference)] qwen7b allergies k=1 widened=['shellfish'] phrase=''
+   'Patient is a long-term resident from Graz, working as a home-based librarian on Wednesdays via train with a season ticket. Has allergies to latex and interests in football, museums, and garden parties. Lives on the fourth floor, prefers to sit by the window, receives letters by post, and has a neighbor as an emergency contact. Keeps a small vegetable plot, rabbit, and dog, and takes short bicycle trips. Arrives 4 minutes early for appointments at 14:45 and prefers the same slot. Asks about free '
