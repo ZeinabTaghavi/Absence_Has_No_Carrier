@@ -9,4 +9,8 @@ for w in qwen7b llama8b; do
   $PY probe.py --reader llama8b --instr fix --depths 2 --texts ${w}__test__stress__B40__P1
   $PY probe.py --reader llama8b --instr fix --kind rule --depths 2 --texts ${w}__test__stress__B40__P1
 done
-log "exp6 done"
+log "exp6 main done"
+log "exp4: Gemma as strict cross-reader of core depth-2 summaries"
+ensure 6 google/gemma-2-9b-it
+for w in qwen7b llama8b qwen14b; do $PY probe.py --reader gemma9b --depths 2 --texts ${w}__test__stress__B40__P1; done
+log "exp6 extra done"

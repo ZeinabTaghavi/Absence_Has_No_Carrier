@@ -1,19 +1,31 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-05 20:10 CET — hour 4 of 48
-HEALTH: YELLOW — the server's data disk failed at 19:55 (I/O errors); worked around in a scratch folder, everything restarted at 20:03; still on plan.
-FOUND SO FAR: Before the failure (3 writers, core cell, depth 2, reader Llama): widening 11–19% vs spillover 1.5–2.9%, but the same reader on the RAW notes widens 40%; only about a quarter to a third of widened summaries contain a broad claim by the writer, the rest is the reader's own inference.
-RULES: W1 pending (rerun) | W2 pending | W3 pending | W4 pending | W5 pending
-RUNNING: writer Qwen2.5-7B (core) on GPU 6; writer Llama-3.1-8B (core) on GPU 7
-WAITING FOR: core cell (4 writers), expected ~23:30
-NEXT: rest of design (clean, B100, PS, PJ) with Gemma, Qwen2.5-14B, Llama; then exploration
-LAST FINISHED: workaround environment + regenerated records at 20:03
-DEVIATIONS SO FAR: 15; newest: data disk failed, rerun
+STATUS NOW — 2026-12-05 21:50 CET — hour 6 of 48
+HEALTH: YELLOW — running from a scratch copy after the data-disk failure; reader instruments weak on raw notes.
+FOUND SO FAR: Rerun replicates: core cell, depth 2, reader Llama: widening 19.0% (Qwen2.5-7B), 16.7% (Llama), 11.0% (Gemma) vs spillover 1.4–2.6%; but the raw notes give 40.2%. A strict reader (Gemma) widens 4.4% on raw notes and 0.4% on its own summaries.
+RULES: W1 pass (prelim., 3 of 4 writers) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.)
+RUNNING: writer Llama-3.1-8B (clean cell, then B100, PS) on GPU 6; writer Qwen2.5-14B (core) on GPU 7
+WAITING FOR: Qwen2.5-14B core cell, expected ~23:30
+NEXT: rest of design for Gemma and Qwen2.5-14B; exploration
+LAST FINISHED: core cell for Qwen2.5-7B, Llama, Gemma (rerun) at 21:37
+DEVIATIONS SO FAR: 16; newest: Gemma as strict cross-reader
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-05 21:50 — core cell rerun for 3 writers: replicates
+| depth 2, reader Llama | widening | spillover | diff [95% CI] | fact loss | before the disk failure |
+|---|---|---|---|---|---|
+| raw notes | 40.2% | 4.9% | 35.3 | 5% | 40.1% |
+| Qwen2.5-7B | 19.0% [17.3, 20.6] | 2.6% | 16.4 [14.6, 18.2] | 39% | 19.1% |
+| Llama-3.1-8B | 16.7% [15.1, 18.2] | 1.8% | 15.0 [13.2, 16.5] | 50% | 16.9% |
+| Gemma-2-9B | 11.0% [9.7, 12.3] | 1.4% | 9.6 [8.3, 10.9] | 39% | 11.4% |
+
+- Self-readers on raw notes: Llama 40.2%, Qwen2.5-7B 15.2%, Gemma 4.4% widening. Gemma reading its own depth-2 summaries: 0.4%. The amount of "widening" depends mostly on the reader.
+- Preliminary rules: W1 pass (Qwen and Llama families); W2 fail (d3 − d1 = −0.3 pts [−1.2, 0.6]); W5 fail (summaries 12.8%, but raw notes 14.4% > 2%).
+- Added exploration item 4 (deviation 16): Gemma as a strict cross-reader of the other writers' summaries.
 
 ### 2026-12-05 20:10 — data disk failed; everything restarted from a scratch copy
 - At about 19:55 the disk that holds the working directory (/mnt/data/zeinab) began returning "Input/output error" for every file. The Step 2 code, records, summaries and probes, and the Step 1 Python environments are unreadable; the vLLM servers failed. I cannot repair it (no sudo).
