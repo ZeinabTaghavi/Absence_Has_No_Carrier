@@ -1,12 +1,12 @@
 {
- "gemma9b": {
-  "model": "google/gemma-2-9b-it",
+ "llama8b": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
   "urls": [
    "http://localhost:8616/v1"
   ]
  },
- "llama8b": {
-  "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "qwen14b": {
+  "model": "Qwen/Qwen2.5-14B-Instruct",
   "urls": [
    "http://localhost:8617/v1"
   ]

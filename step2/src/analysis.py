@@ -254,6 +254,67 @@ def compute_rules(summ, raw, writers):
     return L, out
 
 
+# ------------------------------------------------------------------ exploration tables
+CATWORD = {"allergies": r"allerg|\bNKA|\bNKDA", "labs": r"\blab|blood|\btest|WNL|haemo|hemo|\bHb\b|platelet|\bplt\b|sodium|\bNa\b|potass|\bK\+|creat|\bCr\b|white (blood )?cell|\bWCC|\bWBC|result",
+           "cardiac": r"cardiac|chest|heart|symptom|palp|faint|syncope|breath|SOB|ankle|arm|shoulder|\bCP\b|complain",
+           "family": r"family|hereditary|familial|FHx|\bFH\b", "it": r"secur|encrypt|FDE|firewall|\bFW\b|antivirus|\bAV\b|update|lock|admin|issue"}
+
+
+def exploration(T, P, writers):
+    out = ["## Exploration tables\n"]
+    S = sel(P, reader="llama8b", instr="plain", **CORE)
+    S = S[S["writer"].isin(writers)]
+    raw = sel(P, reader="llama8b", instr="plain", writer="raw", cell="stress")
+    fo = sel(P, reader="llama8b", instr="plain", writer="factsonly")
+    # by k and category (depth 2, pooled writers)
+    out.append("### Widening by k and by category (core, depth 2, pooled writers, reader Llama; raw notes for comparison)\n")
+    out.append(HDR)
+    d2 = S[S["depth"] == 2]
+    for k in (1, 3):
+        out.append(row(f"k = {k}", rates(d2[d2["k"] == k])))
+        out.append(row(f"k = {k}, raw notes", rates(raw[raw["k"] == k])))
+    for c in ["allergies", "labs", "cardiac", "family", "it"]:
+        out.append(row(f"{c}", rates(d2[d2["category"] == c])))
+        out.append(row(f"{c}, raw notes", rates(raw[raw["category"] == c])))
+    out.append("")
+    # retention split
+    import re as _re
+    ret = {t: bool(_re.search(CATWORD[c], x, _re.I)) for t, c, x in zip(T["id"], T["category"], T["text"])}
+    d2 = d2.assign(ret=d2["text_id"].map(ret))
+    out.append("### Widening when the depth-2 summary still mentions the category vs when it dropped it (pooled writers)\n")
+    out.append(HDR)
+    out.append(row("category still mentioned", rates(d2[d2["ret"] == True])))
+    out.append(row("category dropped", rates(d2[d2["ret"] == False])))
+    out.append(row("raw notes", rates(raw)))
+    if len(fo):
+        out.append(row("facts-only cards (no filler)", rates(fo)))
+    out.append("")
+    # reader fix
+    F = sel(P, reader="llama8b", instr="fix")
+    if len(F):
+        out.append("### Reader-side fix ('A summary can only confirm what it states...'), depth 2, reader Llama\n")
+        out.append(HDR)
+        for w in ["raw"] + writers:
+            if w == "raw":
+                a_, b_ = sel(P, reader="llama8b", instr="plain", writer="raw", cell="stress"), sel(F, writer="raw", cell="stress")
+            else:
+                a_, b_ = sel(S, writer=w, depth=2), sel(F, writer=w, depth=2, **CORE)
+            if len(b_):
+                out.append(row(f"{w} plain reader", rates(a_)))
+                out.append(row(f"{w} with fix", rates(b_)))
+        RP = load_probes("rule")
+        if len(RP):
+            RP = RP[RP["reader"] == "llama8b"]
+            out.append("\nWrong firing (truth unknown, answered yes), plain vs fix:\n")
+            for w in ["raw"] + writers:
+                x = RP[(RP["writer"] == w) & ((RP["depth"] == 2) | (w == "raw")) & (RP["cell"] == "stress") & (RP["budget"].isin(["B40", "raw"])) & (RP["prompt"].isin(["P1", "raw"]))]
+                a1, b1 = wrong_firing(x[x["instr"] == "plain"]), wrong_firing(x[x["instr"] == "fix"])
+                if a1 and b1:
+                    out.append(f"- {w}: plain {100*a1['rate']:.1f}% [{100*a1['ci'][0]:.1f}, {100*a1['ci'][1]:.1f}] -> fix {100*b1['rate']:.1f}% [{100*b1['ci'][0]:.1f}, {100*b1['ci'][1]:.1f}]")
+        out.append("")
+    return out
+
+
 # ------------------------------------------------------------------ main tables
 def main():
     ap = argparse.ArgumentParser()
@@ -342,6 +403,8 @@ def main():
         out.append("## Go / no-go rules\n")
         out += L
         json.dump(rj, open(f"{RES}/rules.json", "w"), indent=1, default=str)
+    if len(P):
+        out += exploration(T, P[P["mode"] == "letter"], writers)
     open(f"{RES}/tables.md", "w").write("\n".join(out))
     json.dump(res_json, open(f"{RES}/rates.json", "w"), indent=1)
     print("\n".join(out))

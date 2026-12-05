@@ -1,0 +1,12 @@
+#!/bin/bash
+source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/rest_lib.sh
+export S2_PORTS=8616
+ensure 6 meta-llama/Llama-3.1-8B-Instruct
+log "exp: facts-only control"; $PY probe.py --reader llama8b --raw test:stress --factsonly 1
+log "exp: reader fix raw"; $PY probe.py --reader llama8b --raw test:stress --instr fix; $PY probe.py --reader llama8b --kind rule --raw test:stress --instr fix
+for w in qwen7b llama8b; do
+  log "exp: reader fix $w"
+  $PY probe.py --reader llama8b --instr fix --depths 2 --texts ${w}__test__stress__B40__P1
+  $PY probe.py --reader llama8b --instr fix --kind rule --depths 2 --texts ${w}__test__stress__B40__P1
+done
+log "exp6 done"

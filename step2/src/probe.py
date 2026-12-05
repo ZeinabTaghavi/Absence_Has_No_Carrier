@@ -57,6 +57,7 @@ def main():
     ap.add_argument("--mode", default="letter")   # letter | rot3 | text
     ap.add_argument("--tag", default="")
     ap.add_argument("--rshuffle", type=int, default=0)
+    ap.add_argument("--factsonly", type=int, default=0)
     ap.add_argument("--rstyle", default="if")
     a = ap.parse_args()
 
@@ -67,9 +68,15 @@ def main():
         recs = [r for r in load_records(split) if r["cell"] == cell]
         if a.cats:
             recs = [r for r in recs if r["category"] in a.cats.split(",")]
-        items = [dict(text_id=f"raw__{r['id']}", record_id=r["id"], text="\n".join("- " + c for c in r["cards"]),
-                      depth=0, writer="raw", budget="raw", prompt="raw", cell=cell, rec=r) for r in recs]
-        jobs.append((f"raw__{split}__{cell}", items))
+        if a.factsonly:   # exploration: only the cards that carry facts (no filler)
+            items = [dict(text_id=f"facts__{r['id']}", record_id=r["id"],
+                          text="\n".join("- " + c for c, f in zip(r["cards"], r["card_facts"]) if f),
+                          depth=0, writer="factsonly", budget="raw", prompt="raw", cell=cell, rec=r) for r in recs]
+            jobs.append((f"factsonly__{split}__{cell}", items))
+        else:
+            items = [dict(text_id=f"raw__{r['id']}", record_id=r["id"], text="\n".join("- " + c for c in r["cards"]),
+                          depth=0, writer="raw", budget="raw", prompt="raw", cell=cell, rec=r) for r in recs]
+            jobs.append((f"raw__{split}__{cell}", items))
     for stem in [s for s in a.texts.split(",") if s]:
         texts = read_jsonl(f"{RUNS}/texts/{stem}.jsonl")
         split = texts[0]["split"] if texts else "test"

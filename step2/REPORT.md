@@ -1,19 +1,32 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — 2026-12-05 17:50 CET — hour 2 of 48
-HEALTH: YELLOW — on plan, but both reader instruments are weak on the RAW notes (they already widen there), which limits what W1 and W5 can show.
-FOUND SO FAR: Core cell, depth 2, reader Llama: widening 19.1% (Qwen2.5-7B) and 16.9% (Llama-3.1-8B) vs spillover 2.9% and 2.0%; but the same reader on the raw notes widens 40.1%, so summaries widen less than the raw notes. Writer side (text only): unlicensed broad negatives in 8–16% of negative summaries vs 2–6% of positive twins.
-RULES: W1 pass (2 writers so far) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.; raw arm 14.4%)
-RUNNING: writer Gemma-2-9B (core) on GPU 6; Llama probes of Qwen2.5-7B summaries on GPU 7, then writer Qwen2.5-14B
-WAITING FOR: core cell for Gemma and Qwen2.5-14B, expected ~20:30
-NEXT: rest of design (clean cell, B100, PS, PJ) with the two strongest writers + Llama
-LAST FINISHED: core writing + probes for Qwen2.5-7B and Llama-3.1-8B at 17:45
-DEVIATIONS SO FAR: 13; newest: rule probe near chance on raw
+STATUS NOW — 2026-12-05 18:30 CET — hour 2.5 of 48
+HEALTH: YELLOW — ahead of plan; but the reader already widens on the RAW notes (40%) and fails the rule question on raw notes (14% wrong firing), which limits W1 and W5.
+FOUND SO FAR: Core cell, depth 2, reader Llama: widening 19.1% (Qwen2.5-7B), 16.9% (Llama), 11.4% (Gemma) vs spillover 1.5–2.9%; the raw notes give 40.1% vs 4.8%, so summaries widen LESS than the raw notes. Writer side: broad negatives in 8–16% of negative summaries vs 2–6% of positive twins.
+RULES: W1 pass (prelim., 3 of 4 writers) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.)
+RUNNING: writer Llama-3.1-8B (clean cell, then B100, PS) on GPU 6; writer Qwen2.5-14B (core) on GPU 7
+WAITING FOR: Qwen2.5-14B core cell, expected ~19:45
+NEXT: rest of design (clean, B100, PS, PJ) for Llama, Gemma, Qwen2.5-14B; then rules and exploration
+LAST FINISHED: core cell for Gemma-2-9B at 18:27
+DEVIATIONS SO FAR: 14; newest: rest writers chosen early
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-05 18:30 — Gemma-2-9B core cell done
+| depth 2, reader Llama | widening | spillover | diff | fact loss | W1 writer test |
+|---|---|---|---|---|---|
+| Qwen2.5-7B | 19.1% [17.5, 20.9] | 2.9% | 16.2 [14.4, 18.0] | 39% | pass |
+| Llama-3.1-8B | 16.9% [15.3, 18.6] | 2.0% | 14.9 [13.1, 16.7] | 50% | pass |
+| Gemma-2-9B | 11.4% [10.1, 12.7] | 1.5% | 10.0 [8.6, 11.4] | 40% | fail (widening < 15%) |
+| raw notes (no summary) | 40.1% [38.2, 42.0] | 4.8% | 35.4 | 5% | – |
+
+- By category (pooled, depth 2): allergies 43.8% (raw notes 63.2%), cardiac 19.1% (47.4%), family 17.2% (29.5%), labs 6.8% (37.9%), IT 3.3% (22.6%). By k: k = 1 16.0%, k = 3 21.3%.
+- When the depth-2 summary still mentions the category, widening is 23.0%; when it dropped the category, 5.4%. Both are below the raw notes (40.1%).
+- W5 so far: wrong firing from depth-2 summaries 12.7% [11.8, 13.7], from raw notes 14.4% [13.1, 15.6] → fails on the raw arm (the reader cannot do the rule question on raw notes).
+- Manual check 2 of the phrase list on fresh summaries (Gemma, Llama), list frozen: 58/60 agreement (97%).
 
 ### 2026-12-05 17:50 — first core-cell results (2 of 4 writers)
 Core cell = stress cell, B40, prompt P1, 300 + 300 test records per category (1,500 pairs). Reader Llama-3.1-8B. 95% bootstrap over pairs.
