@@ -1,12 +1,12 @@
 {
- "llama8b": {
-  "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "qwen7b": {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
   "urls": [
    "http://localhost:8616/v1"
   ]
  },
- "qwen14b": {
-  "model": "Qwen/Qwen2.5-14B-Instruct",
+ "llama8b": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
   "urls": [
    "http://localhost:8617/v1"
   ]

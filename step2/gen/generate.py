@@ -12,7 +12,7 @@ from engine import CATS, CAT_ORDER, members, minfo, rules_for, eval_rule
 import filler
 
 N_CARDS = int(os.environ.get("S2_NCARDS", 40))
-OUT = "/mnt/data/zeinab/Absence_Has_No_Carrier/runs/step2/data"
+OUT = os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier") + "/runs/step2/data"
 SPLITS = {"dev": (1000, 100), "test": (2000, 300)}  # seed base, pairs per category per cell
 
 # ---------- clean templates (one fact per card) ----------

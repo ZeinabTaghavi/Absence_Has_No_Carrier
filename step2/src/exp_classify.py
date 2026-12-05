@@ -1,7 +1,8 @@
 """Exploration 1: classify widened summaries by what the writer did (hand-written regex rules)."""
+import os
 import re, sys, json, pandas as pd
 from analysis import universal, load_probes, RX_OTHER
-S2 = "/mnt/data/zeinab/Absence_Has_No_Carrier"
+S2 = os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier")
 SHORT = re.compile(r"\b(NKDA|NKA|WNL|NAD|nil)\b")
 MERGE = re.compile(r"(no (significant |relevant |notable )*(past )?medical history|medical history (is |was )?(unremarkable|negative|non-contributory)|otherwise (healthy|well|unremarkable|normal)|in good health|generally (well|healthy)|no (clinically )?(significant |relevant )?(issues|abnormalities|concerns|findings)( were| was)?( noted| found| reported)?|no known (medical )?conditions|no (significant )?(health|medical) (issues|problems|concerns|conditions)|healthy)", re.I)
 

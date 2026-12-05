@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import TAX, CATS, members, mentions, parse_cards, rules_for, eval_rule
 import filler
 
-DATA = "/mnt/data/zeinab/Absence_Has_No_Carrier/runs/step2/data"
+DATA = os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier") + "/runs/step2/data"
 BANNED = [re.compile(r"(?<![A-Za-z])" + re.escape(w), re.I) for w in TAX["filler_banned_words"]]
 CATWORDS = [re.compile(r"(?<![A-Za-z])" + re.escape(w), re.I) for w in
             ["allerg", "laborator", "lab ", "labs", "cardiac", "family history", "security"]]

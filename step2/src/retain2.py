@@ -1,5 +1,6 @@
+import os
 import json,re,glob,sys
-sys.path.insert(0,'/mnt/data/zeinab/Absence_Has_No_Carrier/step2/gen')
+sys.path.insert(0,os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier") + "/step2/gen")
 from engine import mentions
 CW={'allergies':r'allerg|NKA','labs':r'\blab|blood|test result|haem|WNL','cardiac':r'cardiac|chest|heart|symptom|palp|faint|breath','family':r'family|hereditary|FHx','it':r'secur|encrypt|firewall|antivirus|update|lock|admin|issue'}
 for f in sys.argv[1:]:

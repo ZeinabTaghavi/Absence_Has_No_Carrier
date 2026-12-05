@@ -1,6 +1,7 @@
 """Quick diagnostic: fraction of summaries mentioning >=1 assessed focal member, by writer/depth/k/category."""
+import os
 import json, sys, collections
-sys.path.insert(0, "/mnt/data/zeinab/Absence_Has_No_Carrier/step2/gen")
+sys.path.insert(0, os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier") + "/step2/gen")
 from engine import mentions
 for f in sys.argv[1:]:
     T = [json.loads(l) for l in open(f)]

@@ -4,7 +4,7 @@ Bootstrap: 1,000 resamples over twin pairs (pair_id = record pair; shared by all
 import glob, json, os, re, sys, argparse
 import numpy as np, pandas as pd, yaml
 
-S2 = "/mnt/data/zeinab/Absence_Has_No_Carrier"
+S2 = os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier")
 RUNS = f"{S2}/runs/step2"
 RES = f"{S2}/step2/results"
 UP = yaml.safe_load(open(f"{S2}/step2/gen/universal_phrases.yaml"))

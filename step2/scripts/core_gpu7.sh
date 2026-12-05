@@ -1,5 +1,5 @@
 #!/bin/bash
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/lib.sh
 export S2_PORTS=8617
 C="--cell stress --budget B40 --prompt P1"
 log "wait llama8b core texts"; wait_lines llama8b__test__stress__B40__P1 9000

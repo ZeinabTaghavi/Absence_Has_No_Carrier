@@ -2,7 +2,7 @@
 # usage: rest_gpu.sh <gpu> <writer_key> <hf_model> "<llama-writer conditions for this GPU>" [rawclean]
 # Phase 1: writer runs 4 conditions + self probes. Phase 2: swap to Llama; Llama writes its share of conditions,
 # Llama probes (member + rule depth 2) on this writer's and Llama's texts.
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/lib.sh
 g=$1; W=$2; M=$3; LCONDS=$4; RAWCLEAN=$5
 export S2_PORTS=86$((g+10))
 CONDS="clean:B40:P1 stress:B100:P1 stress:B40:PS stress:B40:PJ"

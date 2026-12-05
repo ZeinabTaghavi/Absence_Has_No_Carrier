@@ -1,6 +1,6 @@
 #!/bin/bash
 # GPU 6: Llama writes clean/B100/PS (+ Llama probes, raw clean), then Gemma writes 4 conditions (+ self probes), then Llama probes of Gemma.
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/rest_lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/rest_lib.sh
 export S2_PORTS=8616
 LC="clean:B40:P1 stress:B100:P1 stress:B40:PS"
 ensure 6 meta-llama/Llama-3.1-8B-Instruct

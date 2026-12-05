@@ -1,5 +1,5 @@
 import json, os, sys
-S2 = "/mnt/data/zeinab/Absence_Has_No_Carrier"
+S2 = os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier")
 RUNS = f"{S2}/runs/step2"
 sys.path.insert(0, f"{S2}/step2/gen")
 from engine import CATS, members, minfo, rules_for  # noqa

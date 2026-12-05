@@ -1,5 +1,5 @@
 #!/bin/bash
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/rest_lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/rest_lib.sh
 export S2_PORTS=8617
 ensure 7 meta-llama/Llama-3.1-8B-Instruct
 for w in gemma9b qwen14b; do

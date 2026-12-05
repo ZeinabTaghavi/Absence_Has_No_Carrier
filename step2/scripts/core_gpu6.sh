@@ -1,6 +1,6 @@
 #!/bin/bash
 # GPU 6 chain for the core cell. Resumable (each step skips finished ids).
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/lib.sh
 export S2_PORTS=8616
 C="--cell stress --budget B40 --prompt P1"
 log "wait qwen7b core texts"; wait_lines qwen7b__test__stress__B40__P1 9000

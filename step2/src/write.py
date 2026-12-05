@@ -7,7 +7,7 @@ import argparse, asyncio, json, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import RUNS, CATS, load_records, nwords
 from llm import run_tasks, stable_seed
-sys.path.insert(0, "/mnt/data/zeinab/Absence_Has_No_Carrier/step2/gen")
+sys.path.insert(0, os.environ.get("S2", "/mnt/data/zeinab/Absence_Has_No_Carrier") + "/step2/gen")
 import filler
 
 PROMPTS = {

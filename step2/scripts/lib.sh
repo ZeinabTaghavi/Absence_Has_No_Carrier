@@ -1,6 +1,6 @@
 # helpers for driver scripts
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/env.sh
-PY=$S2/envs/serve/bin/python
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/env.sh
+PY=$S2PY
 cd $S2/step2/src
 log(){ echo "$(date '+%F %T') $*"; }
 # wait until a texts file has n lines

@@ -1,19 +1,24 @@
-The Google Doc could not be written; read this file on the server.
+The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-05 18:30 CET — hour 2.5 of 48
-HEALTH: YELLOW — ahead of plan; but the reader already widens on the RAW notes (40%) and fails the rule question on raw notes (14% wrong firing), which limits W1 and W5.
-FOUND SO FAR: Core cell, depth 2, reader Llama: widening 19.1% (Qwen2.5-7B), 16.9% (Llama), 11.4% (Gemma) vs spillover 1.5–2.9%; the raw notes give 40.1% vs 4.8%, so summaries widen LESS than the raw notes. Writer side: broad negatives in 8–16% of negative summaries vs 2–6% of positive twins.
-RULES: W1 pass (prelim., 3 of 4 writers) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.)
-RUNNING: writer Llama-3.1-8B (clean cell, then B100, PS) on GPU 6; writer Qwen2.5-14B (core) on GPU 7
-WAITING FOR: Qwen2.5-14B core cell, expected ~19:45
-NEXT: rest of design (clean, B100, PS, PJ) for Llama, Gemma, Qwen2.5-14B; then rules and exploration
-LAST FINISHED: core cell for Gemma-2-9B at 18:27
-DEVIATIONS SO FAR: 14; newest: rest writers chosen early
+STATUS NOW — 2026-12-05 20:10 CET — hour 4 of 48
+HEALTH: YELLOW — the server's data disk failed at 19:55 (I/O errors); worked around in a scratch folder, everything restarted at 20:03; still on plan.
+FOUND SO FAR: Before the failure (3 writers, core cell, depth 2, reader Llama): widening 11–19% vs spillover 1.5–2.9%, but the same reader on the RAW notes widens 40%; only about a quarter to a third of widened summaries contain a broad claim by the writer, the rest is the reader's own inference.
+RULES: W1 pending (rerun) | W2 pending | W3 pending | W4 pending | W5 pending
+RUNNING: writer Qwen2.5-7B (core) on GPU 6; writer Llama-3.1-8B (core) on GPU 7
+WAITING FOR: core cell (4 writers), expected ~23:30
+NEXT: rest of design (clean, B100, PS, PJ) with Gemma, Qwen2.5-14B, Llama; then exploration
+LAST FINISHED: workaround environment + regenerated records at 20:03
+DEVIATIONS SO FAR: 15; newest: data disk failed, rerun
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-05 20:10 — data disk failed; everything restarted from a scratch copy
+- At about 19:55 the disk that holds the working directory (/mnt/data/zeinab) began returning "Input/output error" for every file. The Step 2 code, records, summaries and probes, and the Step 1 Python environments are unreadable; the vLLM servers failed. I cannot repair it (no sudo).
+- Workaround: fresh clone from GitHub plus a new Python environment (same vLLM version) in the session scratch folder on the healthy disk; models still come from the cache. Records regenerated from the same seeds (check.py: 0 failures). All stages restarted at 20:03; the earlier core results (commit 79eac0e) will be used as a replication check. Report and code are pushed to GitHub. (Deviation 15.)
+- Also done before the failure: exploration 1 on 1,088 widened depth-2 summaries (3 writers). By hand on 30: 11 contain a writer's broad claim ("no known allergies", "blood tests were within normal limits", "no clinically significant issues", "no security issues"), 19 contain none: the reader widened on its own. The rule-based classifier agreed on 28/30; overall 26% of widened summaries carry a broad claim. Ten examples: `step2/examples.md`.
 
 ### 2026-12-05 18:30 — Gemma-2-9B core cell done
 | depth 2, reader Llama | widening | spillover | diff | fact loss | W1 writer test |

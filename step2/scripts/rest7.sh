@@ -1,6 +1,6 @@
 #!/bin/bash
 # GPU 7: Llama writes PJ (+ probes) while loaded, then Qwen14B writes 4 conditions (+ self probes), then Llama probes of Qwen14B.
-source /mnt/data/zeinab/Absence_Has_No_Carrier/step2/scripts/rest_lib.sh
+source ${S2:-/mnt/data/zeinab/Absence_Has_No_Carrier}/step2/scripts/rest_lib.sh
 export S2_PORTS=8617
 ensure 7 meta-llama/Llama-3.1-8B-Instruct
 cd0="stress:B40:PJ"; log "write llama8b $cd0"; $PY write.py --writer llama8b $(args $cd0); llama_probe llama8b $cd0
