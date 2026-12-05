@@ -1,19 +1,33 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — 2026-12-05 16:55 CET — hour 1 of 48
-HEALTH: GREEN — setup done, core-cell writers running on GPUs 6 and 7.
-FOUND SO FAR: No test results yet. On development records the reader (Llama-3.1-8B) already reads 40% of never-assessed items as "negative" on the RAW notes, so every result will be shown next to this raw-notes baseline.
-RULES: W1 pending | W2 pending | W3 pending | W4 pending | W5 pending
-RUNNING: writer Qwen2.5-7B (core cell) on GPU 6; writer Llama-3.1-8B (core cell) on GPU 7
-WAITING FOR: core-cell summaries, expected ~18:00
-NEXT: core-cell probes (reader Llama + self-reader), then writers Gemma-2-9B and Qwen2.5-14B
-LAST FINISHED: setup (generator, check.py, phrase list, dev tests) at 16:40
-DEVIATIONS SO FAR: 10; newest: rule options kept fixed order
+STATUS NOW — 2026-12-05 17:50 CET — hour 2 of 48
+HEALTH: YELLOW — on plan, but both reader instruments are weak on the RAW notes (they already widen there), which limits what W1 and W5 can show.
+FOUND SO FAR: Core cell, depth 2, reader Llama: widening 19.1% (Qwen2.5-7B) and 16.9% (Llama-3.1-8B) vs spillover 2.9% and 2.0%; but the same reader on the raw notes widens 40.1%, so summaries widen less than the raw notes. Writer side (text only): unlicensed broad negatives in 8–16% of negative summaries vs 2–6% of positive twins.
+RULES: W1 pass (2 writers so far) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.; raw arm 14.4%)
+RUNNING: writer Gemma-2-9B (core) on GPU 6; Llama probes of Qwen2.5-7B summaries on GPU 7, then writer Qwen2.5-14B
+WAITING FOR: core cell for Gemma and Qwen2.5-14B, expected ~20:30
+NEXT: rest of design (clean cell, B100, PS, PJ) with the two strongest writers + Llama
+LAST FINISHED: core writing + probes for Qwen2.5-7B and Llama-3.1-8B at 17:45
+DEVIATIONS SO FAR: 13; newest: rule probe near chance on raw
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-05 17:50 — first core-cell results (2 of 4 writers)
+Core cell = stress cell, B40, prompt P1, 300 + 300 test records per category (1,500 pairs). Reader Llama-3.1-8B. 95% bootstrap over pairs.
+
+| | widening | spillover | widening − spillover | fact loss |
+|---|---|---|---|---|
+| raw notes (no summary) | 40.1% [38.3, 42.0] | 4.8% | 35.4 pts | 5.1% |
+| Qwen2.5-7B, depth 1 / 2 / 3 | 19.1 / 19.1 / 18.2% | ≈3% | 16.2 pts at d2 | 26 / 39 / 48% |
+| Llama-3.1-8B, depth 1 / 2 / 3 | 15.8 / 16.9 / 16.1% | ≈2% | 14.9 pts at d2 | 39 / 50 / 56% |
+
+- Writer side (text, no LLM): the share of summaries with a category-level negative ("no known allergies", "labs normal", "denies symptoms", "no security issues") for k < 6: Llama 15–18% of negative records vs 5–6% of positive twins; Qwen2.5-7B 5–10% vs 1–2%; for Qwen it rises with depth (4.6 → 8.2 → 9.7%).
+- When the summary contains such a phrase, Llama reads an unassessed item as negative 38.6% of the time; when it does not, 12.3%. So the writer's phrase matters, but most reader-side "widening" comes from the reader's own inference ("no latex allergy" → "no penicillin allergy"), which happens even more on the raw notes.
+- Rules (preliminary, 2 writers): W1 passes for both families by the letter of the rule; but because raw notes give 40%, W1 here does not show that summarisation creates the asymmetry. W2: no depth trend (d3 − d1 = −0.3 pts [−1.4, 0.9]). W5: raw-note wrong firing is 14.4%: the reader cannot do the rule question even on raw notes (deviation 13), so W5 cannot pass.
+- Manual check of the phrase list: 56/60 agreement (93%); list fixed (deviation 11); a fresh check follows.
 
 ### 2026-12-05 16:55 — setup finished, core cell started
 - nvidia-smi and CUDA work (driver 595.112, CUDA 13.2). GPUs 6 and 7 were free. No API key is set, so there is no API model; Qwen2.5-14B is the strongest writer.

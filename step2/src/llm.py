@@ -8,8 +8,15 @@ CONC = 64  # concurrent requests per server
 
 
 def load_servers():
-    """config/servers.json: {"model_key": {"model": hf_id, "urls": [...]}}; re-read at each stage."""
-    return json.load(open(CONF))
+    """config/servers.json: {"model_key": {"model": hf_id, "urls": [...]}}; re-read at each stage.
+    If S2_PORTS is set (e.g. "8616"), only URLs on those ports are used (each GPU driver stays on its GPU)."""
+    conf = json.load(open(CONF))
+    ports = [p for p in os.environ.get("S2_PORTS", "").split(",") if p]
+    if ports:
+        for k in conf:
+            conf[k]["urls"] = [u for u in conf[k]["urls"] if any(f":{p}/" in u for p in ports)]
+        conf = {k: v for k, v in conf.items() if v["urls"]}
+    return conf
 
 
 def stable_seed(*parts):

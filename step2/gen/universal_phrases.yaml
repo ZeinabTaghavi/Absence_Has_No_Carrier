@@ -31,16 +31,16 @@ cardiac:
   - '\b(cardiac|cardiovascular) (symptoms|complaints)\s*[:\-]\s*(none|nil|negative)\b'
 family:
   - '\bno (significant |relevant |known |notable |pertinent |other )*family (medical )?history\b(?! of)'
-  - '\bno (significant |relevant |known |notable )*family (medical )?history of (any |note|significance|major|serious|chronic|significant|relevant|medical|illness|disease|conditions|hereditary)'
+  - '\bno (significant |relevant |known |notable )*family (medical )?history of (note|significance|(any |major |serious |chronic |significant |relevant |medical |hereditary )*(illness|illnesses|diseases|conditions|disorders|problems)\b)'
   - '\bfamily (medical )?history( was| is)? (unremarkable|negative|non-?contributory|noncontributory|none|nil|clear)\b'
   - '\bfamily (medical )?history\s*[:\-]\s*(none|nil|negative|unremarkable|nad)\b'
   - '\b(fhx|fh)( was| is)?\s*[:\-]?\s*(negative|neg|unremarkable|nil|none|non-?contributory)\b'
   - '\bno (hereditary|familial|inherited) (conditions|diseases|illness|risk)'
 it:
   - '\ball (security )?settings( were| are| was| is)? (fine|ok|okay|in order|correct|compliant|normal|secure|enabled|configured)'
-  - '\bno (security )?(issues|problems|vulnerabilities|concerns|findings|faults)( were| was)?( found| identified| detected| noted| reported)?\b(?! (with|in|for|on|regarding) )'
-  - '\bno (other |further )*(security )?(issues|problems|concerns)\b'
-  - '\b(security (check|audit|review|settings|status|scan|assessment))( was| is| were| are)? (passed|clean|fine|ok|okay|normal|unremarkable|satisfactory|in order|compliant)'
+  - '(?<!with )(?<!: )\bno (security )?(issues|problems|vulnerabilities|concerns|findings|faults)( were| was)?( found| identified| detected| noted| reported)?\b(?! (with|in|for|on|regarding) )'
+  - '(?<!with )(?<!: )\bno (other |further )*(security )?(issues|problems|concerns)\b(?! (with|in|for|on|regarding) )'
+  - '\b(security (check|audit|review|setting|status|scan|assessment)s?)( was| is| were| are)? (all )?(passed|clean|clear|fine|ok|okay|normal|unremarkable|satisfactory|in order|compliant|adequate)'
   - '\b(laptop|device|system|machine|computer)( is| was| appears| remains)? (fully |completely )?(secure|compliant)\b'
   - '\bpassed (all|the) (security )?(checks|audit)'
 generic:  # counted for the record's focal category

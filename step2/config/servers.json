@@ -1,6 +1,6 @@
 {
- "qwen7b": {
-  "model": "Qwen/Qwen2.5-7B-Instruct",
+ "gemma9b": {
+  "model": "google/gemma-2-9b-it",
   "urls": [
    "http://localhost:8616/v1"
   ]

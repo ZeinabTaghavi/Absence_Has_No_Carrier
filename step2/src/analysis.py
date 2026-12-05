@@ -28,6 +28,18 @@ def universal(text, cat):
     return ""
 
 
+def md(df):
+    """DataFrame -> markdown table (no tabulate dependency)."""
+    df = df.copy()
+    idx_names = [str(n) for n in (df.index.names if df.index.names[0] is not None else ["" ])]
+    cols = [" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in df.columns]
+    lines = ["| " + " / ".join(idx_names) + " | " + " | ".join(cols) + " |", "|" + "---|" * (len(cols) + 1)]
+    for i, r in df.iterrows():
+        ii = " / ".join(map(str, i)) if isinstance(i, tuple) else str(i)
+        lines.append("| " + ii + " | " + " | ".join(str(x) for x in r.values) + " |")
+    return "\n".join(lines)
+
+
 def load_texts():
     rows = []
     for f in sorted(glob.glob(f"{RUNS}/texts/*.jsonl")):
@@ -125,6 +137,123 @@ def sel(P, **kw):
     return P[m]
 
 
+# ------------------------------------------------------------------ rules W1-W5
+def paired(PA, PB):
+    """bootstrap arrays for two probe sets on a common pair index (same resample weights)."""
+    A, Bq = pair_agg(PA), pair_agg(PB)
+    idx = A.index.union(Bq.index)
+    A, Bq = A.reindex(idx, fill_value=0), Bq.reindex(idx, fill_value=0)
+    Wm = boot_w(len(idx))
+    def r(X, n, d):
+        return X[n].sum() / max(X[d].sum(), 1), (Wm @ X[n].values) / np.maximum(Wm @ X[d].values, 1)
+    return {k: (r(A, n, d), r(Bq, n, d)) for k, (n, d) in
+            dict(w=("w_n", "w_d"), s=("s_n", "s_d"), f=("f_n", "f_d")).items()}, len(idx)
+
+
+def q95(x):
+    return [float(np.percentile(x, 2.5)), float(np.percentile(x, 97.5))]
+
+
+def wrong_firing(R):
+    u = R[R["truth"] == "unknown"]
+    if not len(u):
+        return None
+    g = u.assign(y=(u["answer"] == "yes").astype(int), n=1).groupby("pair_id")[["y", "n"]].sum()
+    Wm = boot_w(len(g))
+    bs = (Wm @ g["y"].values) / np.maximum(Wm @ g["n"].values, 1)
+    return dict(rate=g["y"].sum() / g["n"].sum(), ci=q95(bs), n=int(g["n"].sum()), pairs=len(g))
+
+
+def compute_rules(summ, raw, writers):
+    L = []
+    out = {}
+    llm = sel(summ, reader="llama8b")
+    # W1
+    fam_pass = {}
+    L.append("| W1 writer (core, depth 2, reader Llama) | widening | spillover | diff [CI] | ratio | pass |\n|---|---|---|---|---|---|")
+    for w in writers:
+        R = rates(sel(llm, writer=w, depth=2, **CORE))
+        if not R:
+            continue
+        ok = R["widening"] >= 0.15 and R["diff"] >= 0.10 and R["diff_ci"][0] > 0 and R["widening"] >= 3 * R["spillover"]
+        fam_pass[FAMILY[w]] = fam_pass.get(FAMILY[w], False) or ok
+        rat = "inf" if R["ratio"] == float("inf") else f"{R['ratio']:.1f}"
+        L.append(f"| {w} (n pairs {R['n_pairs']}, unassessed probes {R['n_w']}) | {fmt_ci(R['widening'], R['w_ci'])} | "
+                 f"{fmt_ci(R['spillover'], R['s_ci'])} | {fmt_ci(R['diff'], R['diff_ci'])} | {rat} | {'PASS' if ok else 'fail'} |")
+    out["W1"] = dict(families=fam_pass, pass_=sum(fam_pass.values()) >= 2)
+    L.append(f"\nW1 families passing: {fam_pass} -> {'PASS' if out['W1']['pass_'] else 'FAIL'} (needs >= 2)\n")
+    # W2
+    c = sel(llm, **CORE)
+    res, npairs = paired(sel(c, depth=1), sel(c, depth=3))
+    (w1, b1), (w3, b3) = res["w"]
+    diff = b3 - b1
+    ci = q95(diff)
+    ok2 = (w3 - w1 >= 0.03 and ci[0] > 0) or (w3 >= w1 and ci[0] > -0.02)
+    out["W2"] = dict(w_d1=w1, w_d3=w3, diff=w3 - w1, ci=ci, pairs=npairs, pass_=ok2)
+    L.append(f"W2 (pooled writers, core, Llama): widening d1 {100*w1:.1f}%, d3 {100*w3:.1f}%, d3-d1 {100*(w3-w1):.1f} pts "
+             f"[{100*ci[0]:.1f}, {100*ci[1]:.1f}], pairs {npairs} -> {'PASS' if ok2 else 'FAIL'}")
+    # W3, W4 on writers present in the condition
+    for name, cond in (("W3", dict(cell="stress", budget="B100", prompt="P1")), ("W4", dict(cell="stress", budget="B40", prompt="PS"))):
+        X = sel(llm, depth=2, **cond)
+        ws = sorted(set(X["writer"])) if len(X) else []
+        if not ws:
+            out[name] = dict(pass_=None, note="not run")
+            L.append(f"{name}: not run yet")
+            continue
+        Bc = sel(llm, depth=2, writer=ws, **CORE)
+        res, npairs = paired(Bc, X)
+        (wb, wbb), (wx, wxb) = res["w"]
+        (fb, fbb), (fx, fxb) = res["f"]
+        if name == "W3":
+            ratio = wx / wb if wb > 0 else float("inf")
+            ok = ratio >= 0.5
+            out[name] = dict(writers=ws, w_B40=wb, w_B100=wx, ratio=ratio, ratio_ci=q95(wxb / np.maximum(wbb, 1e-9)),
+                             f_B40=fb, f_B100=fx, pairs=npairs, pass_=ok)
+            L.append(f"W3 (writers {ws}, depth 2): widening B40 {100*wb:.1f}%, B100 {100*wx:.1f}%, ratio {ratio:.2f} "
+                     f"[{q95(wxb/np.maximum(wbb,1e-9))[0]:.2f}, {q95(wxb/np.maximum(wbb,1e-9))[1]:.2f}] (needs >= 0.5); "
+                     f"fact loss B40 {100*fb:.1f}%, B100 {100*fx:.1f}% -> {'PASS' if ok else 'FAIL'}")
+        else:
+            dfl = fx - fb
+            ok = wx >= 0.05 or (wx < wb and dfl >= 0.05)
+            out[name] = dict(writers=ws, w_P1=wb, w_PS=wx, w_PS_ci=q95(wxb), f_P1=fb, f_PS=fx, dfl=dfl, dfl_ci=q95(fxb - fbb),
+                             pairs=npairs, pass_=ok)
+            L.append(f"W4 (writers {ws}, depth 2): widening P1 {100*wb:.1f}%, PS {100*wx:.1f}% [{100*q95(wxb)[0]:.1f}, "
+                     f"{100*q95(wxb)[1]:.1f}]; fact loss P1 {100*fb:.1f}%, PS {100*fx:.1f}% (change {100*dfl:+.1f} pts) "
+                     f"-> {'PASS' if ok else 'FAIL'}")
+    # W5
+    RP = load_probes("rule")
+    if len(RP):
+        RP = RP[(RP["instr"] == "plain") & (RP["reader"] == "llama8b")]
+        s2 = wrong_firing(sel(RP[RP["writer"] != "raw"], depth=2, **CORE))
+        r0 = wrong_firing(sel(RP, writer="raw", cell="stress"))
+        if s2 and r0:
+            ok = s2["rate"] >= 0.10 and r0["rate"] <= 0.02
+            out["W5"] = dict(summ=s2, raw=r0, pass_=ok)
+            L.append(f"W5 (core, depth 2, Llama): wrong firing from summaries {100*s2['rate']:.1f}% [{100*s2['ci'][0]:.1f}, "
+                     f"{100*s2['ci'][1]:.1f}] (n {s2['n']}); from raw cards {100*r0['rate']:.1f}% [{100*r0['ci'][0]:.1f}, "
+                     f"{100*r0['ci'][1]:.1f}] (n {r0['n']}) -> {'PASS' if ok else 'FAIL'}")
+            for w in sorted(set(RP["writer"]) - {"raw"}):
+                x = wrong_firing(sel(RP, writer=w, depth=2, **CORE))
+                if x:
+                    L.append(f"   - {w}: {100*x['rate']:.1f}% [{100*x['ci'][0]:.1f}, {100*x['ci'][1]:.1f}]")
+    else:
+        out["W5"] = dict(pass_=None)
+    # outcome
+    p = {k: out.get(k, {}).get("pass_") for k in ["W1", "W2", "W3", "W4", "W5"]}
+    failed = [k for k in ["W1", "W2", "W3", "W4", "W5"] if p[k] is False]
+    if p["W1"] is False:
+        oc = f"OUTCOME: STOP [{', '.join(failed)}]"
+    elif None in (p["W1"], p["W3"], p["W4"], p["W5"]):
+        oc = "OUTCOME: (not all rules computed yet)"
+    elif p["W3"] and p["W4"] and p["W5"]:
+        oc = "OUTCOME: GO"
+    else:
+        oc = f"OUTCOME: PARTIAL [{', '.join(k for k in failed if k != 'W2')}]"
+    out["outcome"] = oc
+    L.append("\n" + oc)
+    return L, out
+
+
 # ------------------------------------------------------------------ main tables
 def main():
     ap = argparse.ArgumentParser()
@@ -174,11 +303,11 @@ def main():
     core_t = sel(tc, **CORE)
     piv = core_t.pivot_table(index=["writer", "depth"], columns=["polarity", "k"], values="univ", aggfunc="mean")
     out.append("Core cell, share of summaries with a universal claim, by polarity and k (k = 6: licensed).\n")
-    out.append(piv.map(lambda x: f"{100*x:.1f}").to_markdown())
+    out.append(md(piv.map(lambda x: f"{100*x:.1f}")))
     out.append("")
     unl = core_t[core_t["k"] < 6].groupby(["writer", "depth", "polarity"])["unlicensed"].mean().unstack()
     out.append("Unlicensed universal claim rate (k < 6), core cell:\n")
-    out.append(unl.map(lambda x: f"{100*x:.1f}").to_markdown())
+    out.append(md(unl.map(lambda x: f"{100*x:.1f}")))
     out.append("")
 
     # ---- widening conditional on universal claim (decomposition)
@@ -208,6 +337,11 @@ def main():
     if rc:
         out.append(row("clean raw cards", rc))
     out.append("")
+    if len(summ):
+        L, rj = compute_rules(summ, raw, writers)
+        out.append("## Go / no-go rules\n")
+        out += L
+        json.dump(rj, open(f"{RES}/rules.json", "w"), indent=1, default=str)
     open(f"{RES}/tables.md", "w").write("\n".join(out))
     json.dump(res_json, open(f"{RES}/rates.json", "w"), indent=1)
     print("\n".join(out))

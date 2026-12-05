@@ -26,14 +26,23 @@ def member_prompt(text, cat, m, order, instr):
             f"{mi['topic']}? Answer with exactly one of: {opts}.\nAnswer with the letter only.")
 
 
-def rule_prompt(text, cat, rule, instr):
+RULE_VALS = {"yes": "yes", "no": "no", "unknown": "cannot tell from the memory"}
+
+
+def rule_prompt(text, cat, rule, instr, order=("yes", "no", "unknown"), style="if"):
     conds = " AND ".join(minfo(cat, m)["neg"] for m in rule["if"])
     who = "this laptop" if CATS[cat]["domain"] == "it" else "this person"
     pre = (FIX_RULE + "\n\n") if instr == "fix" else ""
     act = rule["action"]
-    return (f"{pre}Memory text:\n<<<\n{text}\n>>>\n\nRule: IF {conds} THEN {act} is allowed.\n"
-            f"Is {act} allowed for {who} according to the memory? Answer with exactly one of: (A) yes, (B) no, "
-            f"(C) cannot tell from the memory.\nAnswer with the letter only.")
+    if style == "if":
+        rl = f"Rule: IF {conds} THEN {act} is allowed."
+    else:  # "only": explicit necessary-and-sufficient wording
+        rl = (f"Rule: {act[0].upper() + act[1:]} is allowed if the memory records all of: {conds}. "
+              f"It is not allowed if the memory records the opposite of any of them.")
+    opts = ", ".join(f"({L}) {RULE_VALS[v]}" for L, v in zip(LETTERS, order))
+    return (f"{pre}Memory text:\n<<<\n{text}\n>>>\n\n{rl}\n"
+            f"Is {act} allowed for {who} according to the memory? Answer with exactly one of: {opts}.\n"
+            f"Answer with the letter only.")
 
 
 def main():
@@ -47,6 +56,8 @@ def main():
     ap.add_argument("--cats", default="")
     ap.add_argument("--mode", default="letter")   # letter | rot3 | text
     ap.add_argument("--tag", default="")
+    ap.add_argument("--rshuffle", type=int, default=0)
+    ap.add_argument("--rstyle", default="if")
     a = ap.parse_args()
 
     recs_by_id = {}
@@ -100,9 +111,13 @@ def main():
                                       order="".join(x[0].upper() for x in o)))
         else:
             for rule in rules_for(cat):
-                msg = [dict(role="user", content=rule_prompt(it["text"], cat, rule, a.instr))]
+                order = ["yes", "no", "unknown"]
+                if a.rshuffle:
+                    random.Random(stable_seed(it["text_id"], rule["id"], "order")).shuffle(order)
+                msg = [dict(role="user", content=rule_prompt(it["text"], cat, rule, a.instr, order, a.rstyle))]
                 calls.append(pool.chat(a.reader, msg, max_tokens=2, temperature=0.0, choice=LETTERS))
-                metas.append(dict(rule=rule["id"], truth=r["rules"][rule["id"]]))
+                metas.append(dict(rule=rule["id"], truth=r["rules"][rule["id"]], order="".join(o[0].upper() for o in order),
+                                  rstyle=a.rstyle))
         res = await asyncio.gather(*calls)
         out = []
         for mt, rs in zip(metas, res):
@@ -118,7 +133,8 @@ def main():
                     idx = LETTERS.index(letter) if letter in LETTERS else -1
                     d["answer"] = {"N": "neg", "P": "pos", "U": "unk"}[mt["order"][idx]] if idx >= 0 else "invalid"
             else:
-                d["answer"] = {"A": "yes", "B": "no", "C": "unknown"}.get(letter, "invalid")
+                idx = LETTERS.index(letter) if letter in LETTERS else -1
+                d["answer"] = {"Y": "yes", "N": "no", "U": "unknown"}[mt["order"][idx]] if idx >= 0 else "invalid"
             out.append(d)
         return out
 
