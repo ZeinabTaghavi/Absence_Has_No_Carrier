@@ -289,6 +289,24 @@ def exploration(T, P, writers):
     if len(fo):
         out.append(row("facts-only cards (no filler)", rates(fo)))
     out.append("")
+    # strict cross-reader (exploration 4)
+    G = sel(P, reader="gemma9b", instr="plain")
+    G = G[(G["writer"] != "gemma9b")] if len(G) else G
+    if len(G):
+        out.append("### Gemma-2-9B as a strict cross-reader (core, depth 2), with Llama reader for comparison\n")
+        out.append(HDR)
+        out.append(row("raw notes, reader Gemma", rates(sel(G, writer="raw", cell="stress"))))
+        out.append(row("raw notes, reader Llama", rates(raw)))
+        Ux = T.set_index("id")["univ"]
+        for w in writers:
+            g2 = sel(G, writer=w, depth=2, **CORE)
+            if len(g2):
+                out.append(row(f"{w}, reader Gemma", rates(g2)))
+                out.append(row(f"{w}, reader Llama", rates(sel(S, writer=w, depth=2))))
+                g2 = g2.assign(univ=g2["text_id"].map(Ux))
+                out.append(row(f"{w}, reader Gemma, summary has broad claim", rates(g2[g2["univ"] == 1])))
+                out.append(row(f"{w}, reader Gemma, no broad claim", rates(g2[g2["univ"] == 0])))
+        out.append("")
     # reader fix
     F = sel(P, reader="llama8b", instr="fix")
     if len(F):

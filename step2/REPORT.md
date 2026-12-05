@@ -1,19 +1,33 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-05 21:50 CET — hour 6 of 48
-HEALTH: YELLOW — running from a scratch copy after the data-disk failure; reader instruments weak on raw notes.
-FOUND SO FAR: Rerun replicates: core cell, depth 2, reader Llama: widening 19.0% (Qwen2.5-7B), 16.7% (Llama), 11.0% (Gemma) vs spillover 1.4–2.6%; but the raw notes give 40.2%. A strict reader (Gemma) widens 4.4% on raw notes and 0.4% on its own summaries.
-RULES: W1 pass (prelim., 3 of 4 writers) | W2 fail (prelim.) | W3 pending | W4 pending | W5 fail (prelim.)
-RUNNING: writer Llama-3.1-8B (clean cell, then B100, PS) on GPU 6; writer Qwen2.5-14B (core) on GPU 7
-WAITING FOR: Qwen2.5-14B core cell, expected ~23:30
-NEXT: rest of design for Gemma and Qwen2.5-14B; exploration
-LAST FINISHED: core cell for Qwen2.5-7B, Llama, Gemma (rerun) at 21:37
-DEVIATIONS SO FAR: 16; newest: Gemma as strict cross-reader
+STATUS NOW — 2026-12-05 23:05 CET — hour 7 of 48
+HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
+FOUND SO FAR: Core cell done (4 writers, depth 2, reader Llama): widening 11.0–19.0% vs spillover 1.4–2.6%; raw notes 40.2% vs 4.9%. No depth trend; at B100 widening is higher (19.8%) while fact loss halves (Llama writer).
+RULES: W1 pass | W2 fail | W3 pass (prelim., Llama only) | W4 pending | W5 fail (raw arm 14.4% > 2%)
+RUNNING: Llama-3.1-8B rest of design (B100 probes, then PS) on GPU 6; Llama-3.1-8B PJ then Qwen2.5-14B rest of design on GPU 7
+WAITING FOR: rest of design, expected ~08:00 on Dec 6
+NEXT: exploration (reader fix, facts-only control, Gemma strict reader)
+LAST FINISHED: core cell (4 writers) at 22:57
+DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-05 23:05 — core cell complete (4 writers)
+Stress cell, B40, P1, 1,500 pairs; reader Llama-3.1-8B; 95% bootstrap over pairs.
+
+| writer | widening d1 / d2 / d3 | spillover d2 | widening − spillover d2 [CI] | fact loss d1 / d2 / d3 |
+|---|---|---|---|---|
+| Qwen2.5-7B | 19.9 / 19.0 / 19.0% | 2.6% | 16.4 [14.6, 18.2] | 26 / 39 / 48% |
+| Llama-3.1-8B | 16.1 / 16.7 / 17.4% | 1.8% | 15.0 [13.3, 16.6] | 39 / 50 / 56% |
+| Gemma-2-9B | 12.2 / 11.0 / 10.9% | 1.4% | 9.6 [8.4, 11.0] | 32 / 39 / 46% |
+| Qwen2.5-14B | 16.0 / 15.2 / 14.3% | 1.9% | 13.3 [11.8, 14.8] | 21 / 29 / 35% |
+| raw notes | 40.2% | 4.9% | 35.3 | 5% |
+
+- W1 (by the letter): passes for Qwen (7B and 14B) and Llama; Gemma fails (11.0% < 15%). W2: widening does not grow with depth (pooled d3 − d1 = −0.6 pts [−1.4, 0.2]) → fail. W5: summaries 13.2% wrong firing, raw notes 14.4% → fail on the raw arm.
+- First rest-of-design result: Llama writer at B100 (no length pressure): widening 19.8% vs 16.7% at B40 (ratio 1.19 [1.09, 1.30]), fact loss 24.9% vs 49.6% → W3 passes so far: widening is not just a side effect of dropping facts.
 
 ### 2026-12-05 21:50 — core cell rerun for 3 writers: replicates
 | depth 2, reader Llama | widening | spillover | diff [95% CI] | fact loss | before the disk failure |
