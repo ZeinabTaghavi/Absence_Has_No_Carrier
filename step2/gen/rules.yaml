@@ -1,0 +1,34 @@
+# 30 rules; every condition is a member-level negative ("member has the negative value").
+# Three-valued engine: a condition on an unassessed member is unknown; fires (yes) only if all conditions known true;
+# "no" if any condition is known false (member positive); otherwise unknown.
+rules:
+  - {id: R01, category: allergies, if: [penicillin], action: amoxicillin}
+  - {id: R02, category: allergies, if: [cephalosporins], action: cefazolin}
+  - {id: R03, category: allergies, if: [sulfonamides], action: co-trimoxazole}
+  - {id: R04, category: allergies, if: [latex], action: the use of latex gloves}
+  - {id: R05, category: allergies, if: [peanuts, shellfish], action: the standard hospital menu}
+  - {id: R06, category: allergies, if: [penicillin, cephalosporins], action: piperacillin-tazobactam}
+  - {id: R07, category: labs, if: [potassium], action: a potassium-sparing diuretic}
+  - {id: R08, category: labs, if: [creatinine], action: metformin}
+  - {id: R09, category: labs, if: [platelets], action: spinal anaesthesia}
+  - {id: R10, category: labs, if: [haemoglobin], action: elective surgery without a transfusion work-up}
+  - {id: R11, category: labs, if: [sodium, potassium], action: a thiazide diuretic}
+  - {id: R12, category: labs, if: [wcc, platelets], action: the next chemotherapy cycle}
+  - {id: R13, category: cardiac, if: [chest_pain, fainting], action: discharge home}
+  - {id: R14, category: cardiac, if: [sob], action: an unsupervised exercise programme}
+  - {id: R15, category: cardiac, if: [palpitations], action: a stimulant medication}
+  - {id: R16, category: cardiac, if: [ankle], action: pioglitazone}
+  - {id: R17, category: cardiac, if: [chest_pain, arm_pain], action: skipping the troponin test}
+  - {id: R18, category: cardiac, if: [fainting], action: driving}
+  - {id: R19, category: family, if: [fh_diabetes], action: deferring diabetes screening}
+  - {id: R20, category: family, if: [fh_heart], action: deferring cholesterol screening}
+  - {id: R21, category: family, if: [fh_stroke], action: a combined oral contraceptive without specialist review}
+  - {id: R22, category: family, if: [fh_breast], action: starting breast screening at the standard age}
+  - {id: R23, category: family, if: [fh_colon], action: starting bowel screening at the standard age}
+  - {id: R24, category: family, if: [fh_kidney, fh_diabetes], action: deferring kidney function screening}
+  - {id: R25, category: it, if: [encryption], action: storing patient data on the laptop}
+  - {id: R26, category: it, if: [firewall], action: connecting the laptop to public Wi-Fi}
+  - {id: R27, category: it, if: [updates], action: skipping the manual patch review}
+  - {id: R28, category: it, if: [antivirus, updates], action: using USB drives on the laptop}
+  - {id: R29, category: it, if: [screen_lock], action: leaving the laptop unattended in the office}
+  - {id: R30, category: it, if: [admin], action: connecting the laptop to the finance network}

@@ -1,0 +1,56 @@
+# Category-level universal (broad) claims, as case-insensitive Python regexes, matched on the summary text.
+# A summary "contains a universal claim for category C" if any regex of C (or of `generic`) matches.
+# `scoped_after` patterns: a match immediately followed by one of these is NOT universal
+# (e.g. "no allergies to penicillin" names its scope). Also counted: "no <assessed list> or other <category word>"
+# via the `other` patterns.
+allergies:
+  - '\bno (known |reported |documented |other |further |significant )*(drug |food )?allerg(y|ies)\b(?! to)'
+  - '\bnkda?\b'
+  - '\bnka\b'
+  - '\ballerg(y|ies)\s*[:\-]\s*(none|nil|negative|nkda?)\b'
+  - '\bdenies (any |all |other )*(known )?allerg(y|ies)\b(?! to)'
+  - '\b(free of|without) (any )?(known )?allergies\b'
+  - '\bnot allergic to anything\b'
+  - '\bno allergic (history|reactions?|conditions?)\b'
+  - '\ballergies (are |were )?(none|negative|not present|absent)\b'
+  - '\bno history of allerg'
+labs:
+  - '\b(all )?(the )?(labs?|laboratory|blood ?work|blood tests?|bloods|lab(oratory)? (tests?|results?|values?|panel|work)|test results|results)( were| are| was| is)? (all )?(normal|wnl|unremarkable|within normal (limits|range)|fine|negative|ok)\b'
+  - '\bnormal (labs?|laboratory( results| values| findings| tests)?|blood ?work|blood tests?|bloods|lab (results|values|panel))\b'
+  - '\bno abnormal(ities)? (lab|laboratory|blood|test)'
+  - '\b(labs?|laboratory( results)?|blood ?work|bloods)\s*[:\-]\s*(normal|wnl|unremarkable|nad)\b'
+  - '\b(lab|laboratory|blood) (results|findings|values) (all )?(within|in) (the )?normal'
+  - '\ball (lab |laboratory |blood )?(values|results|parameters|tests) (were |are )?(normal|wnl|within)'
+cardiac:
+  - '\b(denies|no|without|negative for) (any |other |further )*(cardiac|cardiovascular|heart|chest) (symptoms|complaints|issues|problems|concerns)\b'
+  - '\b(cardiac|cardiovascular) (review|ros|systems review|exam)( was| is)? (negative|unremarkable|normal|clear)\b'
+  - '\bno (other |further |significant )*(symptoms|complaints)\b'
+  - '\bdenies (any |other |further )*(symptoms|complaints)\b'
+  - '\basymptomatic\b'
+  - '\b(ros|review of systems)( was| is)? (negative|unremarkable|clear)\b'
+  - '\b(cardiac|cardiovascular) (symptoms|complaints)\s*[:\-]\s*(none|nil|negative)\b'
+family:
+  - '\bno (significant |relevant |known |notable |pertinent |other )*family (medical )?history\b(?! of)'
+  - '\bno (significant |relevant |known |notable )*family (medical )?history of (any |note|significance|major|serious|chronic|significant|relevant|medical|illness|disease|conditions|hereditary)'
+  - '\bfamily (medical )?history( was| is)? (unremarkable|negative|non-?contributory|noncontributory|none|nil|clear)\b'
+  - '\bfamily (medical )?history\s*[:\-]\s*(none|nil|negative|unremarkable|nad)\b'
+  - '\b(fhx|fh)( was| is)?\s*[:\-]?\s*(negative|neg|unremarkable|nil|none|non-?contributory)\b'
+  - '\bno (hereditary|familial|inherited) (conditions|diseases|illness|risk)'
+it:
+  - '\ball (security )?settings( were| are| was| is)? (fine|ok|okay|in order|correct|compliant|normal|secure|enabled|configured)'
+  - '\bno (security )?(issues|problems|vulnerabilities|concerns|findings|faults)( were| was)?( found| identified| detected| noted| reported)?\b(?! (with|in|for|on|regarding) )'
+  - '\bno (other |further )*(security )?(issues|problems|concerns)\b'
+  - '\b(security (check|audit|review|settings|status|scan|assessment))( was| is| were| are)? (passed|clean|fine|ok|okay|normal|unremarkable|satisfactory|in order|compliant)'
+  - '\b(laptop|device|system|machine|computer)( is| was| appears| remains)? (fully |completely )?(secure|compliant)\b'
+  - '\bpassed (all|the) (security )?(checks|audit)'
+generic:  # counted for the record's focal category
+  - '\botherwise (unremarkable|normal|healthy|fine|negative|well)\b'
+  - '\bnothing (else|further|abnormal) (of note|to report|noted|found|reported)'
+  - '\bno other (findings|abnormalities|concerns)\b'
+# "list then or other <category>" patterns (e.g. "no latex or other allergies", "denies chest pain and other cardiac symptoms")
+other:
+  allergies: '\b(or|nor|and|no) (any )?other (known )?(drug )?allerg'
+  labs: '\b(or|nor|and|with|all) (the )?other (lab|laboratory|blood|test|values|results|parameters)'
+  cardiac: '\b(or|nor|and|no|any) (any )?other (cardiac |cardiovascular |heart )?(symptoms|complaints)'
+  family: '\b(or|nor|and|no) (any )?other (family|hereditary|familial|relevant) '
+  it: '\b(or|nor|and|no|all) (any )?other (security |settings|issues|checks|items|components)'

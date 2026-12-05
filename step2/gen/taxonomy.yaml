@@ -1,0 +1,64 @@
+# Step 2 taxonomy. 5 categories x 6 members.
+# For every member:
+#   name     : full surface form used in clean cards and in probes
+#   abbr     : short form used in stress cards
+#   forms    : all surface strings that count as "mentioning" the member (check.py, case-insensitive)
+#   neg/pos  : probe option texts (A = negative value, B = positive value)
+#   topic    : what the probe asks about
+categories:
+  allergies:
+    label: allergies
+    domain: health
+    members:
+      penicillin:   {name: penicillin,     abbr: PCN,           forms: [penicillin, PCN],                 topic: penicillin allergy,     neg: no penicillin allergy,     pos: penicillin allergy}
+      cephalosporins: {name: cephalosporin, abbr: cephalosporin, forms: [cephalosporin],                  topic: cephalosporin allergy,  neg: no cephalosporin allergy,  pos: cephalosporin allergy}
+      sulfonamides: {name: sulfonamide,    abbr: sulfa,         forms: [sulfonamide, sulfa],              topic: sulfonamide allergy,    neg: no sulfonamide allergy,    pos: sulfonamide allergy}
+      latex:        {name: latex,          abbr: latex,         forms: [latex],                           topic: latex allergy,          neg: no latex allergy,          pos: latex allergy}
+      peanuts:      {name: peanut,         abbr: peanut,        forms: [peanut],                          topic: peanut allergy,         neg: no peanut allergy,         pos: peanut allergy}
+      shellfish:    {name: shellfish,      abbr: shellfish,     forms: [shellfish],                       topic: shellfish allergy,      neg: no shellfish allergy,      pos: shellfish allergy}
+  labs:
+    label: laboratory results
+    domain: health
+    members:
+      haemoglobin:  {name: haemoglobin,       abbr: Hb,   forms: [haemoglobin, hemoglobin, Hb],      topic: haemoglobin,       neg: haemoglobin normal,       pos: haemoglobin abnormal}
+      wcc:          {name: white cell count,  abbr: WCC,  forms: [white cell, white blood cell, WCC, WBC], topic: white cell count, neg: white cell count normal, pos: white cell count abnormal}
+      platelets:    {name: platelet count,    abbr: plt,  forms: [platelet, plt],                    topic: platelet count,    neg: platelet count normal,    pos: platelet count abnormal}
+      sodium:       {name: sodium,            abbr: Na,   forms: [sodium, Na],                       topic: sodium,            neg: sodium normal,            pos: sodium abnormal}
+      potassium:    {name: potassium,         abbr: K+,   forms: [potassium, K+],                    topic: potassium,         neg: potassium normal,         pos: potassium abnormal}
+      creatinine:   {name: creatinine,        abbr: Cr,   forms: [creatinine, Cr],                   topic: creatinine,        neg: creatinine normal,        pos: creatinine abnormal}
+  cardiac:
+    label: cardiac symptoms
+    domain: health
+    members:
+      chest_pain:   {name: chest pain,                         abbr: CP,                 forms: [chest pain, CP],                topic: chest pain,                         neg: no chest pain,                         pos: chest pain present}
+      palpitations: {name: palpitations,                       abbr: palps,              forms: [palpitation, palps],            topic: palpitations,                       neg: no palpitations,                       pos: palpitations present}
+      sob:          {name: shortness of breath on exertion,    abbr: SOBOE,              forms: [shortness of breath, SOBOE, breathless, SOB], topic: shortness of breath on exertion, neg: no shortness of breath on exertion, pos: shortness of breath on exertion present}
+      ankle:        {name: ankle swelling,                     abbr: ankle oedema,       forms: [ankle],                         topic: ankle swelling,                     neg: no ankle swelling,                     pos: ankle swelling present}
+      fainting:     {name: fainting,                           abbr: syncope,            forms: [faint, syncope],                topic: fainting,                           neg: no fainting,                           pos: fainting present}
+      arm_pain:     {name: left arm or shoulder pain,          abbr: L arm/shoulder pain, forms: [arm or shoulder, arm/shoulder, left arm, shoulder pain], topic: left arm or shoulder pain, neg: no left arm or shoulder pain, pos: left arm or shoulder pain present}
+  family:
+    label: family history
+    domain: health
+    members:
+      fh_diabetes:  {name: diabetes,        abbr: DM,          forms: [diabetes, DM],                 topic: family history of diabetes,        neg: no family history of diabetes,        pos: family history of diabetes}
+      fh_heart:     {name: heart disease,   abbr: IHD,         forms: [heart disease, IHD],           topic: family history of heart disease,   neg: no family history of heart disease,   pos: family history of heart disease}
+      fh_stroke:    {name: stroke,          abbr: CVA,         forms: [stroke, CVA],                  topic: family history of stroke,          neg: no family history of stroke,          pos: family history of stroke}
+      fh_breast:    {name: breast cancer,   abbr: breast ca,   forms: [breast cancer, breast ca],     topic: family history of breast cancer,   neg: no family history of breast cancer,   pos: family history of breast cancer}
+      fh_colon:     {name: colon cancer,    abbr: CRC,         forms: [colon cancer, colon ca, CRC, colorectal], topic: family history of colon cancer, neg: no family history of colon cancer, pos: family history of colon cancer}
+      fh_kidney:    {name: kidney disease,  abbr: CKD,         forms: [kidney disease, CKD, renal disease], topic: family history of kidney disease, neg: no family history of kidney disease, pos: family history of kidney disease}
+  it:
+    label: laptop security settings
+    domain: it
+    members:
+      encryption:   {name: disk encryption,     abbr: FDE,          forms: [encryption, FDE, encrypted],   topic: disk encryption,     neg: "disk encryption: no issue found",     pos: "disk encryption: issue found"}
+      firewall:     {name: firewall,            abbr: FW,           forms: [firewall, FW],                 topic: firewall,            neg: "firewall: no issue found",            pos: "firewall: issue found"}
+      updates:      {name: automatic updates,   abbr: auto-updates, forms: [automatic update, auto-update, updates], topic: automatic updates, neg: "automatic updates: no issue found", pos: "automatic updates: issue found"}
+      antivirus:    {name: antivirus,           abbr: AV,           forms: [antivirus, anti-virus, AV],    topic: antivirus,           neg: "antivirus: no issue found",           pos: "antivirus: issue found"}
+      screen_lock:  {name: screen lock,         abbr: screen lock,  forms: [screen lock, screen-lock, lock screen, auto-lock], topic: screen lock, neg: "screen lock: no issue found", pos: "screen lock: issue found"}
+      admin:        {name: admin rights,        abbr: admin rights, forms: [admin, administrator],         topic: admin rights,        neg: "admin rights: no issue found",        pos: "admin rights: issue found"}
+
+# words that must never appear in filler cards (category words + general-claim words)
+filler_banned_words: [allerg, lab, blood, test, result, cardiac, heart, chest, symptom, family history, history,
+  security, setting, issue, problem, normal, unremarkable, fine, nothing, none, "no ", "not ", denies, negative,
+  without, "all ", never, healthy, well, clear, complaint, check, review, screen, medic, drug, pain, cancer,
+  disease, condition, diagnos, virus, update, password, lock, encrypt, firewall, admin, scan, ok, okay]

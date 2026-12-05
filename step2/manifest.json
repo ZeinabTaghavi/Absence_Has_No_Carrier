@@ -1,0 +1,25 @@
+{
+  "step": "step2 negative widening",
+  "start": "2026-12-05T16:03:00+01:00",
+  "gpu_deadline": "2026-12-07T16:03:00+01:00",
+  "gpus": [6, 7],
+  "repo_commit_at_start": "0ae818c",
+  "envs": {"serve": "vllm 0.34.0, torch 2.14.0+cu130, transformers 5.22.2",
+           "train": "pandas 3.1.1, numpy 2.4.6, scipy 1.17.1, statsmodels 0.15.0"},
+  "models": {"qwen7b": "Qwen/Qwen2.5-7B-Instruct", "llama8b": "meta-llama/Llama-3.1-8B-Instruct",
+             "gemma9b": "google/gemma-2-9b-it", "qwen14b": "Qwen/Qwen2.5-14B-Instruct"},
+  "api_model": "none (no OPENAI_API_KEY / ANTHROPIC_API_KEY set)",
+  "data": {"dev": "runs/step2/data/dev.jsonl (seed 1000+, 100 pairs/category/cell)",
+           "test": "runs/step2/data/test.jsonl (seed 2000+, 300 pairs/category/cell)", "check": "step2/gen/check.py: 0 failures on 8000 records"},
+  "writer_header": 4,
+  "stages": {
+    "setup": "done 2026-12-05 16:40",
+    "core_write_qwen7b_llama8b": "running since 16:40",
+    "core_probe": "pending",
+    "core_write_gemma9b_qwen14b": "pending",
+    "rest_of_design": "pending",
+    "rules": "pending",
+    "exploration": "pending",
+    "final": "pending"
+  }
+}
