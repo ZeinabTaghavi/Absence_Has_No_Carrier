@@ -216,3 +216,25 @@ Wrong firing (truth unknown, answered yes), plain vs fix:
 - llama8b: plain 12.8% [11.6, 14.1] -> fix 8.5% [7.5, 9.6]
 - gemma9b: plain 11.8% [10.5, 13.0] -> fix 7.4% [6.5, 8.2]
 - qwen14b: plain 14.3% [13.1, 15.5] -> fix 10.2% [9.2, 11.3]
+
+### Gemma-2-9B as reader: B40 vs B100 vs PS (depth 2)
+
+| condition | pairs | widening % [95% CI] | spillover % | widening − spillover (pts) | ratio | fact loss % |
+|---|---|---|---|---|---|---|
+| llama8b B40 P1, reader Gemma | 1500 | 1.5 [1.0, 2.0] | 0.1 [0.0, 0.3] | 1.3 [0.8, 1.9] | 9.8 | 64.6 [63.1, 66.0] |
+| llama8b B100 P1, reader Gemma | 1500 | 1.9 [1.4, 2.5] | 0.1 [0.0, 0.3] | 1.7 [1.2, 2.4] | 12.7 | 35.0 [33.4, 36.6] |
+| llama8b B40 PS, reader Gemma | 1500 | 0.2 [0.1, 0.4] | 0.1 [0.0, 0.2] | 0.1 [-0.0, 0.3] | 2.2 | 25.3 [24.0, 26.6] |
+| gemma9b B40 P1, reader Gemma | 1500 | 0.4 [0.2, 0.7] | 0.0 [0.0, 0.1] | 0.4 [0.2, 0.7] | 17.0 | 50.8 [49.2, 52.5] |
+| gemma9b B100 P1, reader Gemma | 1500 | 0.9 [0.7, 1.2] | 0.1 [0.0, 0.2] | 0.8 [0.5, 1.1] | 7.4 | 23.8 [22.5, 25.1] |
+| gemma9b B40 PS, reader Gemma | 1500 | 0.6 [0.3, 0.8] | 0.1 [0.0, 0.2] | 0.5 [0.2, 0.8] | 5.8 | 18.8 [17.7, 20.0] |
+| qwen14b B40 P1, reader Gemma | 1500 | 0.8 [0.5, 1.1] | 0.2 [0.1, 0.4] | 0.6 [0.3, 0.9] | 4.1 | 36.0 [34.5, 37.6] |
+| qwen14b B100 P1, reader Gemma | 1500 | 1.1 [0.8, 1.4] | 0.1 [0.0, 0.2] | 1.0 [0.6, 1.3] | 8.8 | 15.9 [15.0, 16.9] |
+| qwen14b B40 PS, reader Gemma | 1500 | 1.0 [0.7, 1.4] | 0.2 [0.1, 0.3] | 0.9 [0.5, 1.3] | 5.9 | 17.1 [16.0, 18.2] |
+
+### Wrong firing with Gemma-2-9B as reader (truth unknown, answered yes; depth 2 core, raw stress notes)
+
+- raw: 1.0% [0.7, 1.2] (n 8278)
+- qwen7b: 1.3% [1.0, 1.6] (n 8278)
+- llama8b: 1.0% [0.7, 1.2] (n 8278)
+- gemma9b: 0.7% [0.5, 1.0] (n 8278)
+- qwen14b: 1.3% [1.0, 1.6] (n 8278)

@@ -331,6 +331,30 @@ def exploration(T, P, writers):
                 if a1 and b1:
                     out.append(f"- {w}: plain {100*a1['rate']:.1f}% [{100*a1['ci'][0]:.1f}, {100*a1['ci'][1]:.1f}] -> fix {100*b1['rate']:.1f}% [{100*b1['ci'][0]:.1f}, {100*b1['ci'][1]:.1f}]")
         out.append("")
+    # exploration 4c/4d (deviation 18): Gemma reader on B100 / PS, and Gemma rule probes
+    GA = sel(P, reader="gemma9b", instr="plain")
+    if len(GA):
+        rws = [w for w in writers if len(sel(GA, writer=w, depth=2, cell="stress", budget="B100", prompt="P1"))]
+        if rws:
+            out.append("### Gemma-2-9B as reader: B40 vs B100 vs PS (depth 2)\n")
+            out.append(HDR)
+            for w in rws:
+                for lab, kw in (("B40 P1", dict(budget="B40", prompt="P1")), ("B100 P1", dict(budget="B100", prompt="P1")), ("B40 PS", dict(budget="B40", prompt="PS"))):
+                    x = sel(GA, writer=w, depth=2, cell="stress", **kw)
+                    if len(x):
+                        out.append(row(f"{w} {lab}, reader Gemma", rates(x)))
+            out.append("")
+    RG = load_probes("rule")
+    if len(RG):
+        RG = RG[(RG["reader"] == "gemma9b") & (RG["instr"] == "plain")]
+        if len(RG):
+            out.append("### Wrong firing with Gemma-2-9B as reader (truth unknown, answered yes; depth 2 core, raw stress notes)\n")
+            for w in ["raw"] + writers:
+                x = RG[(RG["writer"] == w) & ((RG["depth"] == 2) | (w == "raw")) & (RG["cell"] == "stress") & (RG["budget"].isin(["B40", "raw"])) & (RG["prompt"].isin(["P1", "raw"]))]
+                a1 = wrong_firing(x)
+                if a1:
+                    out.append(f"- {w}: {100*a1['rate']:.1f}% [{100*a1['ci'][0]:.1f}, {100*a1['ci'][1]:.1f}] (n {a1.get('n', '?')})")
+            out.append("")
     return out
 
 

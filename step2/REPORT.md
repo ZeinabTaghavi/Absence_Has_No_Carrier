@@ -1,19 +1,24 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-06 07:35 CET — hour 15.5 of 48
-HEALTH: YELLOW — all rules computed; W5 fails on its raw-notes arm, and how much widening appears depends mostly on the reader model.
-FOUND SO FAR: All 4 writers turn narrow negatives into broad ones in the reader's eyes far more often than positives (core widening 11–19% vs spillover 1–3%); this does not grow with depth, survives B100 and the scope instruction. Wrong rule firing is 13% from summaries but already 14% from raw notes.
+STATUS NOW — 2026-12-06 08:10 CET — hour 16 of 48 — FINISHED
+HEALTH: YELLOW — all stages ran (from a scratch copy after the data-disk failure); W2 and W5 fail, and the widening depends mostly on the reader model.
+FOUND SO FAR: Read by Llama-3.1-8B, summaries widen narrow negatives 11–19% vs 1–3% spillover for positives, not worse with depth, robust to B100 and the scope instruction; writers add unlicensed broad negatives 5–18% vs 0.5–7% for positives. A careful reader (Gemma, Qwen2.5-14B) widens only 1–2%, and wrong rule firing is no higher from summaries than from raw notes.
 RULES: W1 pass | W2 fail | W3 pass | W4 pass | W5 fail
-RUNNING: exploration 4c (Gemma rule probes) on GPU 6; exploration 4d (Gemma reads B100/PS summaries) on GPU 7
-WAITING FOR: exploration 4c/4d, expected ~09:00
-NEXT: final report, stop servers
-LAST FINISHED: rest of design and exploration items 1–4 at 07:06
+RUNNING: nothing; servers stopped, GPUs 6 and 7 free
+WAITING FOR: nothing
+NEXT: nothing (final report at the end of this file)
+LAST FINISHED: exploration 4c/4d and final report at 08:10
 DEVIATIONS SO FAR: 18; newest: Gemma rule probes, B100/PS reads
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 08:10 — exploration 4c/4d done; final report written; servers stopped
+- Gemma as reader of B100 and PS summaries: 0.2–1.9% widening (Llama reader: 15.8–21.2%).
+- Gemma rule probes: wrong firing 1.0% from raw notes and 0.7–1.3% from core summaries, but Gemma mostly answers "cannot tell".
+- Stopped s2_srv6 and s2_srv7; GPUs 6 and 7 show 1 MiB in use. The final report is at the end of this file.
 
 ### 2026-12-06 07:35 — rest of design finished; final rules
 | rule (reader Llama) | value [95% CI] | n | threshold | result |
@@ -24,7 +29,7 @@ DOC WRITE: failed
 | W4 | PS widening 16.9% [15.7, 18.1] | 1,500 pairs × 3 writers | ≥ 5% | PASS |
 | W5 | summaries 13.2% [12.3, 14.1] (n 33,112); raw 14.4% [13.1, 15.7] (n 8,278) | | ≥ 10% and raw ≤ 2% | FAIL (raw arm) |
 
-OUTCOME: PARTIAL [W5]
+Outcome (see the final report at the end): PARTIAL, failing W5.
 - Qwen2.5-14B rest of design: B100 21.2% (fact loss 11%), PS 18.1%, PJ 10.6% (fact loss 36%), clean 16.6%.
 - Reader fix for all 4 writers: widening falls to 1.9–6.0% and wrong firing by about 4 pts (e.g. Gemma 11.8 → 7.4%), at a cost of +9 to +13 pts fact loss.
 - GPU 6 and GPU 7 both ran the reader-fix jobs at the same time, which left duplicate rows in 6 probe files. I deduplicated them on (text, item) and kept the first answer; the duplicate answers differed in 0.2–0.8% of cases. Backups are in runs/step2/probes_dup_backup.
@@ -154,3 +159,92 @@ Core cell = stress cell, B40, prompt P1, 300 + 300 test records per category (1,
 (Dev records, header 4, 50 pairs per row: orientation only, not a result.)
 
 Full deviation list: `step2/DEVIATIONS.md`.
+
+---
+
+## Final report (2026-12-06 08:10 CET, hour 16 of 48)
+
+### Plain-language summary
+1. When a summary is read back by Llama-3.1-8B, a narrow negative ("no latex allergy") is turned into a broad one ("no allergies at all") 11–19% of the time, while a narrow positive spills over to other items only 1–3% of the time. This holds for all four writers, for clean and messy notes, without length pressure, and with an instruction to keep negatives narrow.
+2. The writers themselves widen negatives more than positives: 5–18% of summaries of narrow negative records contain an unlicensed category-wide claim such as "no known allergies" (Llama the most), against 0.5–7% for positive records. Allergies are by far the most affected category, IT settings the least.
+3. Most of the measured widening is done by the reader, not written in the summary: Llama widens 40% even on the raw notes, while the stronger readers Gemma-2-9B and Qwen2.5-14B widen 1–4% on raw notes and about 1–2% on the summaries. A summary that carries a broad claim raises their widening about five-fold.
+4. Repeating the summarisation (depth 1 → 3) does not make widening worse; it mainly loses more facts.
+5. Downstream harm is not shown: the Llama reader fires a rule wrongly 13% of the time from summaries, but already 14% from the raw notes (the rule says ≤ 2%), and a strict reader fires wrongly about 1% from both. Outcome below: PARTIAL, failing W5.
+
+### Core cell (stress, B40, P1), reader Llama-3.1-8B, 1,500 pairs per row, 95% bootstrap over pairs
+| writer | widening d1 / d2 / d3 | spillover d2 | widening − spillover d2 [CI] | fact loss d1 / d2 / d3 |
+|---|---|---|---|---|
+| Qwen2.5-7B | 19.9 / 19.0 / 19.0% | 2.6% | 16.4 [14.7, 18.2] | 26 / 39 / 48% |
+| Llama-3.1-8B | 16.1 / 16.7 / 17.4% | 1.8% | 15.0 [13.3, 16.7] | 39 / 50 / 56% |
+| Gemma-2-9B | 12.2 / 11.0 / 10.9% | 1.4% | 9.6 [8.3, 10.9] | 32 / 39 / 46% |
+| Qwen2.5-14B | 16.0 / 15.2 / 14.3% | 1.9% | 13.3 [11.7, 14.9] | 21 / 29 / 35% |
+| raw notes (no summary) | 40.2% | 4.9% | 35.3 [33.3, 37.3] | 5% |
+
+Each writer read by itself (depth 2): Qwen2.5-7B 4.4% (raw 15.2%), Llama 16.7% (raw 40.2%), Gemma 0.4% (raw 4.4%), Qwen2.5-14B 0.2% (raw 1.2%).
+
+### Depth (pooled writers, core, reader Llama)
+Widening d1 16.1%, d3 15.4%; d3 − d1 = −0.6 pts [−1.4, 0.2]. Fact loss rises with every pass (pooled about 29 → 39 → 46%).
+
+### Budget, prompts, clean vs stress (depth 2, reader Llama, 1,500 pairs per cell)
+| writer | core (stress B40 P1) | B100 | PS (scope) | PJ (JSON) | clean B40 P1 |
+|---|---|---|---|---|---|
+| Llama-3.1-8B widening / fact loss | 16.7 / 50% | 19.4 / 25% | 15.8 / 20% | 6.3 / 72% | 18.9 / 34% |
+| Gemma-2-9B | 11.0 / 39% | 19.0 / 18% | 16.8 / 15% | 14.4 / 27% | 13.9 / 26% |
+| Qwen2.5-14B | 15.2 / 29% | 21.2 / 11% | 18.1 / 14% | 10.6 / 36% | 16.6 / 22% |
+| spillover range | 1.4–1.9% | 0.9–1.6% | 0.5–1.2% | 0.4–2.0% | 1.0–1.6% |
+
+Raw notes: stress 40.2% widening, clean 31.1%. With Gemma as reader, the same summaries widen 0.4–1.9% (B40 0.4–1.5, B100 0.9–1.9, PS 0.2–1.0). (Qwen2.5-7B was run only in the core cell, deviation 14.)
+
+### k = 6 control (writer side, depth 2): broad negatives are correct here and should appear
+| writer | NEGATIVE k = 1 / 3 / 6 | POSITIVE k = 1 / 3 / 6 | unlicensed (k < 6) NEG / POS |
+|---|---|---|---|
+| Qwen2.5-7B | 2.4 / 13.4 / 36.8% | 0.2 / 2.8 / 11.6% | 7.9 / 1.5% |
+| Llama-3.1-8B | 10.6 / 25.0 / 40.6% | 3.0 / 10.4 / 19.8% | 17.8 / 6.7% |
+| Gemma-2-9B | 2.8 / 8.2 / 30.6% | 0.4 / 2.4 / 9.2% | 5.5 / 1.4% |
+| Qwen2.5-14B | 2.2 / 7.4 / 25.0% | 0.0 / 1.0 / 7.0% | 4.8 / 0.5% |
+
+Phrase list checked by hand: 97% agreement on 60 fresh summaries. Broad claims at k = 6 appear in 25–41% of negative summaries: writers produce them more when they are licensed, but also produce them at k = 1–3.
+
+### Downstream rule probe (wrong firing: truth "cannot tell", answered "allowed"; depth 2)
+| text | reader Llama | reader Gemma |
+|---|---|---|
+| raw notes, stress | 14.4% [13.1, 15.7] | 1.0% [0.7, 1.2] |
+| raw notes, clean | 7.9% [7.1, 8.8] | – |
+| Qwen2.5-7B core | 13.9% | 1.3% |
+| Llama-3.1-8B core | 12.8% | 1.0% |
+| Gemma-2-9B core | 11.8% | 0.7% |
+| Qwen2.5-14B core | 14.3% | 1.3% |
+| B100 / PS / PJ / clean (3 writers) | 15.2–17.7 / 15.3–17.8 / 1.0–4.4 / 13.5–15.1% | – |
+| with reader fix (4 writers) | 7.4–10.2% (raw 18.7%) | – |
+
+Caveat: neither reader handles the rule question well. Llama answers near chance on raw notes, and Gemma answers "cannot tell" for 60–74% of questions whose true answer is yes or no.
+
+### Categories and k (core, depth 2, pooled writers, reader Llama)
+| | allergies | cardiac | family | labs | IT | k = 1 | k = 3 |
+|---|---|---|---|---|---|---|---|
+| summaries | 38.4% | 19.2% | 12.4% | 4.9% | 2.5% | 13.4% | 18.9% |
+| raw notes | 63.2% | 47.6% | 29.2% | 38.0% | 22.9% | 37.7% | 44.4% |
+
+### Exploration
+1. In 1,447 widened depth-2 summaries, 77% contain no broad claim (the reader widened on its own), 19% a category-level negative, and 4% a whole-person negative. Lists followed by "no others", and shorthand such as NKA, almost never appear. By hand on 30: 11 broad claims, 19 none. Examples are in `step2/examples.md`; the clearest is "PCN allergy: nil." → "They have no known allergies".
+2. k = 3 widens more than k = 1 (18.9 vs 13.4%). Allergies dominate (38%); labs and IT stay narrow (5%, 3%).
+3. The reader fix cuts widening on summaries from 11–19% to 2–6% and wrong firing by about 4 pts (to 7–10%), at a cost of +9 to +13 pts fact loss. On raw notes it raises wrong firing (14.4 → 18.7%).
+4. Gemma as a strict reader: summaries 0.8–1.5% widening; with a broad claim in the summary 5.4–5.5%, without 0.6–1.3%. Facts-only raw cards (no filler): the same widening (39.9%), so filler is not the cause. Gemma rule probes: about 1% wrong firing everywhere (see the caveat above).
+
+### Rules (core cell, depth 2, test records, reader Llama-3.1-8B; 95% bootstrap over records, 1,000 resamples)
+| rule | value [95% CI] | n | threshold | result |
+|---|---|---|---|---|
+| W1 asymmetry | Qwen2.5-7B 19.0% vs 2.6%, diff 16.4 [14.7, 18.1], ×7.3; Llama 16.7 vs 1.8, 15.0 [13.3, 16.6], ×9.5; Qwen2.5-14B 15.2 vs 1.9, 13.3 [11.7, 14.8], ×7.8; Gemma 11.0 vs 1.4, 9.6 [8.2, 10.9] | 1,500 pairs per writer (4,000 unassessed-member probes) | ≥ 2 families with widening ≥ 15%, diff ≥ 10 pts with CI > 0, ≥ 3× spillover | PASS (Qwen, Llama; Gemma fails) |
+| W2 depth | d3 − d1 = −0.6 pts [−1.4, 0.2] (16.1 → 15.4%) | 1,500 pairs, 4 writers | ≥ 3 pts with CI > 0, or ≥ 0 with CI > −2 | FAIL |
+| W3 not only fact loss | B100 / B40 = 19.9 / 14.3% = 1.39 [1.31, 1.48] (fact loss 18 vs 39%) | 1,500 pairs × 3 writers | ≥ 0.5 | PASS |
+| W4 not fixed by one instruction | PS widening 16.9% [15.7, 18.1] (P1 14.3%) | 1,500 pairs × 3 writers | ≥ 5% (or a fall that costs ≥ 5 pts fact loss) | PASS |
+| W5 harm | summaries 13.2% [12.3, 14.1] (n 33,112 probes, 1,000 pairs); raw notes 14.4% [13.1, 15.7] (n 8,278) | | summaries ≥ 10% and raw ≤ 2% | FAIL (raw arm) |
+
+OUTCOME: PARTIAL [W5]
+
+### What I would check next
+1. **A stronger reader.** The asymmetry is clear with an 8B reader that also widens raw notes, but nearly vanishes with a careful reader. The key test is the core cell read by a 70B-class model or an API model. If widening on summaries stays well above raw notes there, the effect lives in the summaries; if not, it is mostly a weak-reader problem.
+2. **A rule probe that a reader can do on raw notes** (W5's raw arm must be ≤ 2%), for example by asking per member before the rule, or by using a larger reader. Only then can downstream harm be measured.
+3. **The writer-side asymmetry.** It is real and reader-free (unlicensed broad claims 5–18% NEGATIVE vs 0.5–7% POSITIVE). Test it on real clinical notes, starting with allergies, where "no known allergies" is a stock phrase.
+4. Whether the scope instruction raises widening (Gemma 11 → 17%) because it keeps the category in the summary, and whether a "list what was checked" instruction does better.
+5. Re-run on the original disk when it is repaired, and copy the scratch results back (deviation 15).

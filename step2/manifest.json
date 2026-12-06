@@ -26,14 +26,12 @@
  "writer_header": 4,
  "stages": {
   "setup": "done 2026-12-05 16:40",
-  "core_write_qwen7b_llama8b": "done 17:10",
-  "core_probe": "pending",
-  "core_write_gemma9b_qwen14b": "gemma written 17:45; qwen14b running",
-  "rest_of_design": "queued (tmux s2_rest6, s2_rest7) after core drivers; writers gemma9b, qwen14b, llama8b",
-  "rules": "pending",
-  "exploration": "pending",
-  "final": "pending",
-  "core_probe_qwen7b_llama8b": "done 17:57"
+  "disk_failure_restart": "2026-12-05 20:03 (scratch clone, deviation 15)",
+  "core_cell_4_writers": "done 2026-12-05 22:57",
+  "rest_of_design": "done 2026-12-06 07:06",
+  "rules": "done 2026-12-06 07:20: W1 pass, W2 fail, W3 pass, W4 pass, W5 fail; OUTCOME PARTIAL [W5]",
+  "exploration": "items 1-4 done 2026-12-06 07:47 (4: Gemma strict reader, facts-only control, Gemma rule probes, Gemma B100/PS reads)",
+  "final": "done 2026-12-06 08:10; servers stopped, GPUs 6 and 7 freed"
  },
  "rest_writers": {
   "choice": [
@@ -42,5 +40,7 @@
    "llama8b"
   ],
   "reason": "two largest models chosen before core finished to keep GPUs busy; checked against core fact loss afterwards"
- }
+ },
+ "location": "runs and code in the scratch clone /tmp/claude-1004/s/187966673414/scratchpad/repo (working-directory disk failed); step2/ pushed to GitHub",
+ "probe_dedup": "6 probe files had duplicate rows from two concurrent runs; deduplicated on (text_id, item), backups in runs/step2/probes_dup_backup"
 }
