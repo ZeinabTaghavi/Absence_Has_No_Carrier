@@ -1,19 +1,35 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-06 04:50 CET — hour 13 of 48
+STATUS NOW — 2026-12-06 05:55 CET — hour 14 of 48
 HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
 FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Without length pressure (B100) widening rises (Llama 19.4%, Gemma 19.0%) while fact loss halves; the scope instruction does not reduce widening (Llama 15.8%, Gemma 16.8%).
 RULES: W1 pass | W2 fail | W3 pass (prelim., Llama + Gemma) | W4 pass (prelim., Llama + Gemma) | W5 fail (raw arm 14.4% > 2%)
-RUNNING: exploration on GPU 6 (facts-only control, reader fix, then Gemma strict reader); Qwen2.5-14B PJ summaries then its probes on GPU 7
-WAITING FOR: Qwen2.5-14B rest of design (~09:00), then final rules
-NEXT: exploration on GPU 7 (reader fix for Gemma/Qwen14B), final rules, final report
-LAST FINISHED: GPU 6 rest of design (Llama, Gemma) at 04:43
+RUNNING: GPU 6: Llama probes of Qwen2.5-14B rest-of-design summaries, then reader fix for Gemma/Qwen14B (moved from GPU 7); GPU 7: Qwen2.5-14B self-reader probes
+WAITING FOR: Llama probes of Qwen2.5-14B (~07:00), then final rules
+NEXT: final rules (W3/W4 with Qwen14B), final report
+LAST FINISHED: exploration items 1–4 for the first writers (GPU 6) at 05:31
 DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 05:55 — exploration results (items 1–4)
+1. **What the writer did (rule classifier, 1,447 widened depth-2 summaries, 4 writers):** 77% contain no broad claim, so the reader widened on its own; 19% contain a category-level negative ("no known allergies", "blood tests within normal limits", "no security issues"), 4% a whole-person negative ("no significant medical history"); lists-then-"no others" and shorthand (NKA, WNL) are almost absent (< 0.2%). Broad claims are most common in Llama summaries (36% of its widened summaries) and least in Qwen2.5-14B (9%). By hand on 30 (pre-failure data): 11 broad claims, 19 none.
+2. **k and category** (pooled writers, depth 2): k = 1 13.4% vs k = 3 18.9% (raw notes 37.7 vs 44.4%). Allergies 38.4%, cardiac 19.2%, family 12.4%, labs 4.9%, IT 2.5% (raw notes 63.2 / 47.6 / 29.2 / 38.0 / 22.9%). The writers keep labs and IT negatives narrow ("sodium normal"), while for allergies they write "no known allergies".
+3. **Reader fix** ("A summary can only confirm what it states. For any item not named, answer 'not recorded'."), reader Llama, depth 2:
+
+| text | widening plain → fix | fact loss plain → fix | wrong firing plain → fix |
+|---|---|---|---|
+| raw notes | 40.2 → 10.8% | 5 → 18% | 14.4 → 18.7% |
+| Qwen2.5-7B summaries | 19.0 → 6.0% | 39 → 52% | 13.9 → 9.6% |
+| Llama-3.1-8B summaries | 16.7 → 3.8% | 50 → 63% | 12.8 → 8.5% |
+
+   On summaries, the fix cuts widening by about 75% and wrong firing by a third, at a cost of +13 pts fact loss. On raw notes, wrong firing rises. Gemma and Qwen2.5-14B summaries are running now.
+4. **Other ideas (logged beforehand):**
+   - (a) Gemma-2-9B as a strict reader of the other writers' depth-2 summaries: widening 0.8–1.5%. When the summary carries a broad claim, it is 5.4–5.5%; without one, 0.6–1.3%. So a writer's broad claim raises widening about 5× even for a strict reader, but most of what Llama reports is the reader's own inference.
+   - (b) Facts-only control (raw cards without filler): widening 39.9% (with filler 40.2%) but spillover 14.2% (with filler 4.9%). Filler does not cause the reader's widening.
 
 ### 2026-12-06 04:50 — Gemma-2-9B rest of design done
 Reader Llama, depth 2, 1,500 pairs per row.
