@@ -1,19 +1,35 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-05 23:05 CET — hour 7 of 48
+STATUS NOW — 2026-12-06 01:45 CET — hour 10 of 48
 HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
-FOUND SO FAR: Core cell done (4 writers, depth 2, reader Llama): widening 11.0–19.0% vs spillover 1.4–2.6%; raw notes 40.2% vs 4.9%. No depth trend; at B100 widening is higher (19.8%) while fact loss halves (Llama writer).
-RULES: W1 pass | W2 fail | W3 pass (prelim., Llama only) | W4 pending | W5 fail (raw arm 14.4% > 2%)
-RUNNING: Llama-3.1-8B rest of design (B100 probes, then PS) on GPU 6; Llama-3.1-8B PJ then Qwen2.5-14B rest of design on GPU 7
+FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Llama writer: B100 19.4% (fact loss 25%) ≥ B40 16.7% (50%); scope prompt PS 15.8% (fact loss 20%); JSON prompt PJ 6.3% but fact loss 72%.
+RULES: W1 pass | W2 fail | W3 pass (prelim., Llama only) | W4 pass (prelim., Llama only) | W5 fail (raw arm 14.4% > 2%)
+RUNNING: Gemma-2-9B PJ (then probes) on GPU 6; Qwen2.5-14B B100 (then PS, PJ, probes) on GPU 7
 WAITING FOR: rest of design, expected ~08:00 on Dec 6
-NEXT: exploration (reader fix, facts-only control, Gemma strict reader)
-LAST FINISHED: core cell (4 writers) at 22:57
+NEXT: exploration runs (reader fix, facts-only control, Gemma strict reader), then final rules
+LAST FINISHED: Llama-3.1-8B rest of design (B100, PS, PJ, clean) and Gemma PS texts
 DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 01:45 — Llama-3.1-8B rest of design done
+Reader Llama, 1,500 pairs per row, depth 2 unless stated.
+
+| condition (Llama writer) | widening [95% CI] | spillover | widening − spillover | fact loss |
+|---|---|---|---|---|
+| stress B40 P1 (core) | 16.7 [15.1, 18.4] | 1.8 | 15.0 | 50% |
+| stress B100 P1 | 19.4 [17.9, 21.0] | 1.6 | 17.8 | 25% |
+| stress B40 PS (scope instruction) | 15.8 [14.4, 17.3] | 1.2 | 14.6 | 20% |
+| stress B40 PJ (JSON fields) | 6.3 [5.4, 7.4] | 0.4 | 6.0 | 72% |
+| clean B40 P1 | 18.9 [17.2, 20.5] | 1.6 | 17.4 | 34% |
+| raw notes, stress / clean | 40.2 / 31.1 | 4.9 / 0.5 | 35.3 / 30.6 | 5 / 0% |
+
+- W3 (preliminary, Llama only): B100/B40 widening ratio 1.16 [1.06, 1.28] while fact loss halves → pass. W4 (preliminary, Llama only): the scope instruction keeps widening at 15.8% and cuts fact loss by 30 pts → pass by the rule as written.
+- PJ lowers widening only because the depth-2 JSON summary drops most facts (fact loss 72%); at depth 1 PJ widening is 15.1%.
+- Clean records widen as much as stress records in summaries (18.9 vs 16.7%), so the effect does not depend on lists or abbreviations.
 
 ### 2026-12-05 23:05 — core cell complete (4 writers)
 Stress cell, B40, P1, 1,500 pairs; reader Llama-3.1-8B; 95% bootstrap over pairs.
