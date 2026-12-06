@@ -1,19 +1,34 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-06 05:55 CET — hour 14 of 48
-HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
-FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Without length pressure (B100) widening rises (Llama 19.4%, Gemma 19.0%) while fact loss halves; the scope instruction does not reduce widening (Llama 15.8%, Gemma 16.8%).
-RULES: W1 pass | W2 fail | W3 pass (prelim., Llama + Gemma) | W4 pass (prelim., Llama + Gemma) | W5 fail (raw arm 14.4% > 2%)
-RUNNING: GPU 6: Llama probes of Qwen2.5-14B rest-of-design summaries, then reader fix for Gemma/Qwen14B (moved from GPU 7); GPU 7: Qwen2.5-14B self-reader probes
-WAITING FOR: Llama probes of Qwen2.5-14B (~07:00), then final rules
-NEXT: final rules (W3/W4 with Qwen14B), final report
-LAST FINISHED: exploration items 1–4 for the first writers (GPU 6) at 05:31
-DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
+STATUS NOW — 2026-12-06 07:35 CET — hour 15.5 of 48
+HEALTH: YELLOW — all rules computed; W5 fails on its raw-notes arm, and how much widening appears depends mostly on the reader model.
+FOUND SO FAR: All 4 writers turn narrow negatives into broad ones in the reader's eyes far more often than positives (core widening 11–19% vs spillover 1–3%); this does not grow with depth, survives B100 and the scope instruction. Wrong rule firing is 13% from summaries but already 14% from raw notes.
+RULES: W1 pass | W2 fail | W3 pass | W4 pass | W5 fail
+RUNNING: exploration 4c (Gemma rule probes) on GPU 6; exploration 4d (Gemma reads B100/PS summaries) on GPU 7
+WAITING FOR: exploration 4c/4d, expected ~09:00
+NEXT: final report, stop servers
+LAST FINISHED: rest of design and exploration items 1–4 at 07:06
+DEVIATIONS SO FAR: 18; newest: Gemma rule probes, B100/PS reads
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 07:35 — rest of design finished; final rules
+| rule (reader Llama) | value [95% CI] | n | threshold | result |
+|---|---|---|---|---|
+| W1 | Qwen2.5-7B 19.0% vs 2.6% (diff 16.4 [14.7, 18.1]); Llama 16.7 vs 1.8 (15.0 [13.3, 16.6]); Qwen2.5-14B 15.2 vs 1.9; Gemma 11.0 vs 1.4 | 1,500 pairs/writer | ≥ 2 families with ≥ 15%, diff ≥ 10 pts, CI > 0, ≥ 3× | PASS (Qwen, Llama) |
+| W2 | d3 − d1 = −0.6 pts [−1.4, 0.2] | 1,500 pairs | ≥ 3 pts, or ≥ 0 with CI > −2 | FAIL |
+| W3 | B100/B40 = 19.9/14.3% = 1.39 [1.31, 1.48] | 1,500 pairs × 3 writers | ≥ 0.5 | PASS |
+| W4 | PS widening 16.9% [15.7, 18.1] | 1,500 pairs × 3 writers | ≥ 5% | PASS |
+| W5 | summaries 13.2% [12.3, 14.1] (n 33,112); raw 14.4% [13.1, 15.7] (n 8,278) | | ≥ 10% and raw ≤ 2% | FAIL (raw arm) |
+
+OUTCOME: PARTIAL [W5]
+- Qwen2.5-14B rest of design: B100 21.2% (fact loss 11%), PS 18.1%, PJ 10.6% (fact loss 36%), clean 16.6%.
+- Reader fix for all 4 writers: widening falls to 1.9–6.0% and wrong firing by about 4 pts (e.g. Gemma 11.8 → 7.4%), at a cost of +9 to +13 pts fact loss.
+- GPU 6 and GPU 7 both ran the reader-fix jobs at the same time, which left duplicate rows in 6 probe files. I deduplicated them on (text, item) and kept the first answer; the duplicate answers differed in 0.2–0.8% of cases. Backups are in runs/step2/probes_dup_backup.
+- Fixed a bug in the outcome line, which printed "PARTIAL []" because numpy booleans are not `False`.
 
 ### 2026-12-06 05:55 — exploration results (items 1–4)
 1. **What the writer did (rule classifier, 1,447 widened depth-2 summaries, 4 writers):** 77% contain no broad claim, so the reader widened on its own; 19% contain a category-level negative ("no known allergies", "blood tests within normal limits", "no security issues"), 4% a whole-person negative ("no significant medical history"); lists-then-"no others" and shorthand (NKA, WNL) are almost absent (< 0.2%). Broad claims (either kind) are most common in Llama summaries (44% of its widened summaries; Qwen2.5-7B 17%, Gemma 19%) and least in Qwen2.5-14B (11%). By hand on 30 (pre-failure data): 11 broad claims, 19 none.

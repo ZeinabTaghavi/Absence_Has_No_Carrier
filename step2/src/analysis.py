@@ -175,7 +175,7 @@ def compute_rules(summ, raw, writers):
         R = rates(sel(llm, writer=w, depth=2, **CORE))
         if not R:
             continue
-        ok = R["widening"] >= 0.15 and R["diff"] >= 0.10 and R["diff_ci"][0] > 0 and R["widening"] >= 3 * R["spillover"]
+        ok = bool(R["widening"] >= 0.15) and bool( R["diff"] >= 0.10 and R["diff_ci"][0] > 0 and R["widening"] >= 3 * R["spillover"])
         fam_pass[FAMILY[w]] = fam_pass.get(FAMILY[w], False) or ok
         rat = "inf" if R["ratio"] == float("inf") else f"{R['ratio']:.1f}"
         L.append(f"| {w} (n pairs {R['n_pairs']}, unassessed probes {R['n_w']}) | {fmt_ci(R['widening'], R['w_ci'])} | "
@@ -240,6 +240,7 @@ def compute_rules(summ, raw, writers):
         out["W5"] = dict(pass_=None)
     # outcome
     p = {k: out.get(k, {}).get("pass_") for k in ["W1", "W2", "W3", "W4", "W5"]}
+    p = {k: (None if v is None else bool(v)) for k, v in p.items()}  # numpy bools are not `False`
     failed = [k for k in ["W1", "W2", "W3", "W4", "W5"] if p[k] is False]
     if p["W1"] is False:
         oc = f"OUTCOME: STOP [{', '.join(failed)}]"
