@@ -1,19 +1,22 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-06 01:45 CET — hour 10 of 48
+STATUS NOW — 2026-12-06 04:35 CET — hour 12.5 of 48
 HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
 FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Llama writer: B100 19.4% (fact loss 25%) ≥ B40 16.7% (50%); scope prompt PS 15.8% (fact loss 20%); JSON prompt PJ 6.3% but fact loss 72%.
 RULES: W1 pass | W2 fail | W3 pass (prelim., Llama only) | W4 pass (prelim., Llama only) | W5 fail (raw arm 14.4% > 2%)
-RUNNING: Gemma-2-9B PJ (then probes) on GPU 6; Qwen2.5-14B B100 (then PS, PJ, probes) on GPU 7
+RUNNING: Llama reader probes on Gemma-2-9B rest-of-design summaries on GPU 6; Qwen2.5-14B PJ summaries (then probes) on GPU 7
 WAITING FOR: rest of design, expected ~08:00 on Dec 6
 NEXT: exploration runs (reader fix, facts-only control, Gemma strict reader), then final rules
-LAST FINISHED: Llama-3.1-8B rest of design (B100, PS, PJ, clean) and Gemma PS texts
+LAST FINISHED: Gemma-2-9B rest-of-design summaries; Qwen2.5-14B B100 and PS summaries
 DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 04:35 — progress check
+- No errors. All Gemma-2-9B rest-of-design summaries are written; their reader probes are running. Qwen2.5-14B B100 and PS summaries are done; PJ is half done, and its probes follow. Still expected around 08:00.
 
 ### 2026-12-06 01:45 — Llama-3.1-8B rest of design done
 Reader Llama, 1,500 pairs per row, depth 2 unless stated.
