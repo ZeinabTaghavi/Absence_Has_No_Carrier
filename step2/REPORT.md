@@ -1,19 +1,34 @@
 The Google Doc could not be written; read this file on the server (or on GitHub: the server's data disk failed, see the 20:10 entry).
 
 ```
-STATUS NOW — 2026-12-06 04:35 CET — hour 12.5 of 48
+STATUS NOW — 2026-12-06 04:50 CET — hour 13 of 48
 HEALTH: YELLOW — running from a scratch copy after the data-disk failure; the reader already widens on raw notes, so W1/W5 are weak evidence.
-FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Llama writer: B100 19.4% (fact loss 25%) ≥ B40 16.7% (50%); scope prompt PS 15.8% (fact loss 20%); JSON prompt PJ 6.3% but fact loss 72%.
-RULES: W1 pass | W2 fail | W3 pass (prelim., Llama only) | W4 pass (prelim., Llama only) | W5 fail (raw arm 14.4% > 2%)
-RUNNING: Llama reader probes on Gemma-2-9B rest-of-design summaries on GPU 6; Qwen2.5-14B PJ summaries (then probes) on GPU 7
-WAITING FOR: rest of design, expected ~08:00 on Dec 6
-NEXT: exploration runs (reader fix, facts-only control, Gemma strict reader), then final rules
-LAST FINISHED: Gemma-2-9B rest-of-design summaries; Qwen2.5-14B B100 and PS summaries
+FOUND SO FAR: Core: widening 11.0–19.0% vs spillover 1.4–2.6% (raw notes 40.2% vs 4.9%). No depth trend. Without length pressure (B100) widening rises (Llama 19.4%, Gemma 19.0%) while fact loss halves; the scope instruction does not reduce widening (Llama 15.8%, Gemma 16.8%).
+RULES: W1 pass | W2 fail | W3 pass (prelim., Llama + Gemma) | W4 pass (prelim., Llama + Gemma) | W5 fail (raw arm 14.4% > 2%)
+RUNNING: exploration on GPU 6 (facts-only control, reader fix, then Gemma strict reader); Qwen2.5-14B PJ summaries then its probes on GPU 7
+WAITING FOR: Qwen2.5-14B rest of design (~09:00), then final rules
+NEXT: exploration on GPU 7 (reader fix for Gemma/Qwen14B), final rules, final report
+LAST FINISHED: GPU 6 rest of design (Llama, Gemma) at 04:43
 DEVIATIONS SO FAR: 17; newest: kept Gemma for family diversity
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+### 2026-12-06 04:50 — Gemma-2-9B rest of design done
+Reader Llama, depth 2, 1,500 pairs per row.
+
+| condition | Gemma widening [95% CI] | spillover | fact loss | Llama widening | fact loss |
+|---|---|---|---|---|---|
+| stress B40 P1 (core) | 11.0 [9.8, 12.3] | 1.4 | 39% | 16.7 | 50% |
+| stress B100 P1 | 19.0 [17.5, 20.6] | 1.1 | 18% | 19.4 | 25% |
+| stress B40 PS (scope) | 16.8 [15.3, 18.3] | 0.5 | 15% | 15.8 | 20% |
+| stress B40 PJ (JSON) | 14.4 [13.0, 15.9] | 2.0 | 27% | 6.3 | 72% |
+| clean B40 P1 | 13.9 [12.5, 15.4] | 1.3 | 26% | 18.9 | 34% |
+
+- W3 (Gemma + Llama pooled): B100/B40 widening ratio 1.39 [1.29, 1.49], fact loss 44% → 21% → pass. More room keeps more facts, and more of the kept negatives get read as broad ones.
+- W4 (pooled): scope instruction widening 16.3% [15.1, 17.6] vs 13.9% under P1, fact loss −27 pts → pass. For Gemma the scope instruction raises widening (11.0 → 16.8%) because it keeps the category in the summary.
+- GPU 6 has started the exploration runs.
 
 ### 2026-12-06 04:35 — progress check
 - No errors. All Gemma-2-9B rest-of-design summaries are written; their reader probes are running. Qwen2.5-14B B100 and PS summaries are done; PJ is half done, and its probes follow. Still expected around 08:00.
