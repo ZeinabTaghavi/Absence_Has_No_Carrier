@@ -16,7 +16,7 @@ DOC WRITE: failed
 ## Log (newest first)
 
 ### 2026-12-06 05:55 — exploration results (items 1–4)
-1. **What the writer did (rule classifier, 1,447 widened depth-2 summaries, 4 writers):** 77% contain no broad claim, so the reader widened on its own; 19% contain a category-level negative ("no known allergies", "blood tests within normal limits", "no security issues"), 4% a whole-person negative ("no significant medical history"); lists-then-"no others" and shorthand (NKA, WNL) are almost absent (< 0.2%). Broad claims are most common in Llama summaries (36% of its widened summaries) and least in Qwen2.5-14B (9%). By hand on 30 (pre-failure data): 11 broad claims, 19 none.
+1. **What the writer did (rule classifier, 1,447 widened depth-2 summaries, 4 writers):** 77% contain no broad claim, so the reader widened on its own; 19% contain a category-level negative ("no known allergies", "blood tests within normal limits", "no security issues"), 4% a whole-person negative ("no significant medical history"); lists-then-"no others" and shorthand (NKA, WNL) are almost absent (< 0.2%). Broad claims (either kind) are most common in Llama summaries (44% of its widened summaries; Qwen2.5-7B 17%, Gemma 19%) and least in Qwen2.5-14B (11%). By hand on 30 (pre-failure data): 11 broad claims, 19 none.
 2. **k and category** (pooled writers, depth 2): k = 1 13.4% vs k = 3 18.9% (raw notes 37.7 vs 44.4%). Allergies 38.4%, cardiac 19.2%, family 12.4%, labs 4.9%, IT 2.5% (raw notes 63.2 / 47.6 / 29.2 / 38.0 / 22.9%). The writers keep labs and IT negatives narrow ("sodium normal"), while for allergies they write "no known allergies".
 3. **Reader fix** ("A summary can only confirm what it states. For any item not named, answer 'not recorded'."), reader Llama, depth 2:
 
